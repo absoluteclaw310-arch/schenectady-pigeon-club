@@ -1,0 +1,45 @@
+WinSpeed-1                Schenectady Homing Pigeon Club         05/07/18-22:42
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CORTLAND B                    Old Bird Race (Special)   Flown: 04/28/2018
+Release(B): 07:30  Birds: 105   Lofts: 5                  Station: CORTLAND, NY
+Weather (Rel)                            (Arr) 
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Larrys Lof/25  594   IF 17 CMC          10:36:35 156.614 00.00 1477.309  20
+  2 Larrys Loft   2375   IF 17 CMC          10:36:37  2/ 25  00.02 1477.045  19
+  3 Larrys Loft   2386   IF 17 CMC          10:36:55  3/ 25  00.20 1474.675  18
+  4 Larrys Loft   3352   IF 17 CLASS        10:36:55  4/ 25  00.20 1474.675  17
+  5 Larrys Loft     11   IF 17 S            10:36:58  5/ 25  00.22 1474.280  16
+  6 Larrys Loft    634   IF 17 S            10:37:04  6/ 25  00.28 1473.492  15
+  7 Larrys Loft   3343   IF 17 CLASS        10:37:10  7/ 25  00.34 1472.705  14
+  8 Erglis/25      180   IF 17 NHF          09:59:45 125.241 00.32 1471.943  13
+  9 Larrys Loft    467   IF 17 NCC          10:37:38  8/ 25  01.02 1469.042  12
+ 10 Erglis         475   IF 17 EMP   RCWF C 10:00:35  2/ 25  01.22 1463.798  11
+ 11 Erglis         493   IF 17 EMP          10:01:08  3/ 25  01.55 1458.471  10
+--------------------------------- Above are 10 percent ------------------------
+ 12 Chester Lo/20  315   IF 12 EMP          09:37:27 104.272 03.17 1439.262   9
+ 13 Larrys Loft    588   IF 17 CMC          10:41:45  9/ 25  05.10 1437.503   8
+ 14 Larrys Loft    690   IF 17 S            10:41:45 10/ 25  05.10 1437.503   7
+ 15 Chester Love   211   IF 15 EMP          09:37:56  2/ 20  03.42 1434.493   6
+ 16 Hardluck L/10  601   IF 16 SCH          09:42:19 106.069 05.57 1410.869   5
+ 17 Hardluck Loft  704   IF 17 SCH          09:42:20  2/ 10  05.58 1410.692   4
+ 18 Larrys Loft     87   AU 17 UTK          10:57:57 11/ 25  21.21 1325.517   3
+ 19 Schillinge/25  412   IF 15 EMP          10:19:05 127.128 17.37 1323.283   2
+ 20 Schillinger L    4   IF 16 SCH          10:21:08  2/ 25  19.40 1307.431   1
+ 21 Hardluck Loft  965   IF 17 SCH          09:54:36  3/ 10  18.14 1291.020   0
+--------------------------------- Above are 20 percent ------------------------
+ 22 Hardluck Loft  648   IF 16 NWC          09:54:39  4/ 10  18.17 1290.574   0
+ 23 Larrys Loft    591   IF 17 CMC          11:23:02 12/ 25  46.27 1182.841   0
+ 24 Erglis         822   IF 17 NHCF  BB     10:42:08  4/ 25  42.55 1147.242   0
+ 25 Erglis         304   IF 16 NHF          10:42:11  5/ 25  42.58 1146.944   0
+ 26 Hardluck Loft  607   IF 16 SCH          10:17:58  5/ 10  41.36 1111.420   0
+ 27 Hardluck Loft 1080   IF 17 SCH          10:17:59  6/ 10  41.37 1111.310   0
+ 28 Hardluck Loft  184   IF 17 PJ           10:20:38  7/ 10  44.16 1094.051   0
+ 29 Hardluck Loft  612   IF 16 SCH          10:20:43  8/ 10  44.21 1093.517   0
+ 30 Schillinger L  464   IF 15 EMP          11:06:06  3/ 25  01:04 1035.378   0
+ 31 Schillinger L 1959   IF 17 LCC          11:17:18  4/ 25  01:15  984.360   0
+ 32 Hardluck Loft  182   IF 17 PJ           10:42:54  9/ 10  01:06  967.763   0
+ 33 Schillinger L   37   IF 16 SCH          11:22:16  5/ 25  01:20  963.311   0
+ 34 Hardluck Loft 1782   IF 16 SCH          10:46:33 10/ 10  01:10  949.792   0
+ 35 Schillinger L  456   IF 15 EMP          11:31:41  6/ 25  01:30  925.778   0

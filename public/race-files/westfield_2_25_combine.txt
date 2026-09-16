@@ -1,0 +1,61 @@
+WinSpeed-1                    NCC - SCH - UTK COMBINE             06/25/25-20:33
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD NY 25               Old Bird Race             Flown: 06/16/2025
+Release(A): 06:30  Birds: 72    Lofts: 7               Station: WESTFIELD NY 25
+Weather (Rel) SUNNY, SE 9 MPH, 60 degrees  (Arr) SUNNY, SOUTH 9MPH, 74 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Lopez Loft/25 1325   AU 24 UTK   BC   H 11:22:05 219.259 00.00 1321.186  20
+  2 Lopez Loft    1369   AU 24 UTK   BCWF H 12:09:43  2/ 25  47.37 1135.936  19
+  3 Lopez Loft    1133   AU 24 UTK   DGRZ C 12:09:54  3/ 25  47.48 1135.324  18
+  4 BUTTON HIL/12   75   IF 24 SCH   BBWF H 13:12:28 256.737 01:00 1122.719  17
+  5 BUTTON HILL L   28   AU 23 NCC   BB   H 13:15:44  2/ 12  01:03 1113.680  16
+  6 HARDLUCK LO/4  153   IF 24 SCH   PNWF H 13:58:09 280.308 01:14 1100.843  15
+  7 Lopez Loft    1308   AU 24 UTK   GRIZ C 12:22:03  4/ 25  59.57 1096.141  14
+  8 Lopez Loft    1356   AU 24 UTK   LBC  C 12:22:41  5/ 25  01:00 1094.173  13
+--------------------------------- Above are 10 percent ------------------------
+  9 Lopez Loft    1318   AU 24 UTK   BCWF H 12:23:18  6/ 25  01:01 1092.263  12
+ 10 CHESTER LOV/4 1242   IF 23 SCH   BC   C 14:00:43 278.551 01:19 1087.713  11
+ 11 GEIGER BROS/4    5   IF 24 NCC   BWSP C 14:02:01 278.047 01:21 1082.622  10
+ 12 GEIGER BROS L    7   AU 24 NCC   BB   H 14:02:27  2/  4  01:22 1081.585   9
+ 13 Lopez Loft    1315   AU 24 UTK   BC   C 12:27:13  7/ 25  01:05 1080.287   8
+ 14 HARDLUCK LOFT  558   IF 24 SCH   BB   C 14:06:49  2/  4  01:23 1079.958   7
+ 15 BAJOR FAML/22  414   IF 24 SCH   BB   H 13:45:19 265.227 01:21 1072.321   6
+--------------------------------- Above are 20 percent ------------------------
+ 16 Lopez Loft    1368   AU 24 UTK   DC   C 12:29:57  8/ 25  01:07 1072.084   5
+ 17 BUTTON HILL L  793   IF 24 SCH   BC   H 13:37:04  3/ 12  01:25 1058.048   4
+ 18 BUTTON HILL L   97   IF 24 SCH   BB   H 13:37:07  4/ 12  01:25 1057.924   3
+ 19 Lopez Loft    1259   AU 24 UTK   BB   C 12:37:50  9/ 25  01:15 1049.107   2
+ 20 BUTTON HILL L 1509   AU 24 UTK   BB   H 13:43:14  5/ 12  01:31 1042.988   1
+ 21 BUTTON HILL L  120   IF 24 SCH   BC   H 13:43:58  6/ 12  01:31 1041.225   0
+ 22 BAJOR FAMLY L  936   IF 21 GEF   BC     14:02:59  2/ 22  01:39 1030.500   0
+ 23 BAJOR FAMLY L  805   IF 24 SCH   BB   H 14:08:54  3/ 22  01:45 1017.213   0
+ 24 BUTTON HILL L  236   AU 22 NCC   GRIZ H 14:01:11  7/ 12  01:49 1001.493   0
+ 25 CHESTER LOVE  1252   IF 23 SCH   BB   C 14:43:51  2/  4  02:02  992.711   0
+ 26 BAJOR FAMLY L  321   IF 21 NCC   BB   C 14:46:05  4/ 22  02:22  940.969   0
+ 27 Lopez Loft    1234   AU 23 UTK   BC   C 13:41:15 10/ 25  02:19  894.833   0
+ 28 Lopez Loft    1324   AU 24 UTK   BC   C 13:46:30 11/ 25  02:24  884.070   0
+ 29 Lopez Loft    1333   AU 24 UTK   BCSP H 13:46:33 12/ 25  02:24  883.969   0
+ 30 Lopez Loft    1348   AU 24 UTK   BB   H 13:46:41 13/ 25  02:24  883.699   0
+ 31 Lopez Loft    1354   AU 24 UTK   BC   H 13:47:04 14/ 25  02:24  882.924   0
+ 32 Lopez Loft    1335   AU 24 UTK   DC   C 13:47:08 15/ 25  02:25  882.789   0
+ 33 HARDLUCK LOFT   59   IF 24 SCH   BB   C 15:51:23  3/  4  03:07  878.798   0
+ 34 BAJOR FAMLY L  359   IF 21 NCC   BBWF H 15:23:24  5/ 22  03:00  875.139   0
+ 35 BAJOR FAMLY L  310   IF 21 NCC   BBWF C 15:26:07  6/ 22  03:02  870.704   0
+ 36 BAJOR FAMLY L 1027   AU 24 SPO   BB   H 15:26:10  7/ 22  03:02  870.623   0
+ 37 BAJOR FAMLY L  825   IF 24 SCH   BBWF H 15:41:27  8/ 22  03:18  846.494   0
+ 38 BAJOR FAMLY L  849   IF 24 SCH   BBSP H 16:10:03  9/ 22  03:46  804.757   0
+ 39 GEIGER BROS L   74   IF 24 NCC   BB   H 16:41:01  3/  4  04:00  800.900   0
+ 40 Lopez Loft    1344   AU 24 UTK   BC   C 15:00:12 16/ 25  03:38  756.363   0
+ 41 HARDLUCK LOFT   33   AU 24 NCC   BB   C 17:40:23  4/  4  04:56  735.911   0
+ 42 GEIGER BROS L    6   IF 24 NCC   BB   H 18:53:35  4/  4  06:13  658.115   0
+ 43 Lopez Loft    1131   AU 24 UTK   GRIZ C 16:40:12 17/ 25  05:18  632.410   0
+ 44 Lopez Loft    1338   AU 24 UTK   BC   H 16:46:16 18/ 25  05:24  626.184   0
+ 45 Lopez Loft    1306   AU 24 UTK   BCWF C 16:56:08 19/ 25  05:34  616.317   0
+ 46 Lopez Loft    1303   AU 24 UTK   GRIZ H 16:56:21 20/ 25  05:34  616.104   0
+ 47 Lopez Loft    1129   AU 24 UTK   WGRZ C 17:30:50 21/ 25  06:08  583.954   0
+ 48 Lopez Loft      49   AU 24 SYR   BBSP H 17:39:11 22/ 25  06:17  576.668   0
+-------------------------------------------------------------------------------
+No clockings were reported from International Loft out of 1 entries.

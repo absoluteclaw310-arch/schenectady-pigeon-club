@@ -1,0 +1,204 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/31/20-18:04
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ITHACA A                     Young Bird Race            Flown: 08/30/2020
+Release(A): 07:30  Birds: 230   Lofts: 12                    Station: ITHACA NY
+Weather (Rel) SUNNY, NW 16 MPH, 55 degrees  (Arr) SUNNY, NW 10 MPH, 73 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 LARRYS LOF/25   20   IF 20 SCH   BB     10:41:12 173.745 00.00 1599.331  20
+  2 LARRYS LOFT    899   IF 20 T     BB     10:41:12  2/ 25  00.00 1599.331  19
+  3 LARRYS LOFT   6505   IF 20 CLAS  BB     10:41:13  3/ 25  00.01 1599.191  18
+  4 LARRYS LOFT   10300  IF 20 S     BB     10:41:14  4/ 25  00.02 1599.052  17
+  5 LARRYS LOFT   10285  IF 20 S     BB     10:41:16  5/ 25  00.04 1598.773  16
+  6 LARRYS LOFT   6506   IF 20 CLAS  BB     10:41:16  6/ 25  00.04 1598.773  15
+  7 LARRYS LOFT   10292  IF 20 S     BB     10:41:23  7/ 25  00.11 1597.799  14
+  8 LARRYS LOFT    341   IF 20 SCH   SIL    10:41:24  8/ 25  00.12 1597.660  13
+  9 LARRYS LOFT   6503   IF 20 CLAS  RC     10:41:25  9/ 25  00.13 1597.520  12
+ 10 LARRYS LOFT   10295  IF 20 S     BC     10:41:28 10/ 25  00.15 1597.103  11
+ 11 LARRYS LOFT    616   IF 20 SCH   BC     10:41:29 11/ 25  00.17 1596.964  10
+ 12 LARRYS LOFT   10284  IF 20 S     BB     10:41:32 12/ 25  00.20 1596.547   9
+ 13 LARRYS LOFT    290   IF 20 SCH   BB     10:41:34 13/ 25  00.22 1596.270   8
+ 14 LARRYS LOFT    617   IF 20 SCH   BB     10:41:40 14/ 25  00.28 1595.437   7
+ 15 LARRYS LOFT    357   IF 20 SCH   BB     10:41:41 15/ 25  00.28 1595.298   6
+ 16 LARRYS LOFT   6508   IF 20 CLAS  BB     10:41:41 16/ 25  00.28 1595.298   5
+ 17 LARRYS LOFT   10286  IF 20 S     BB     10:41:46 17/ 25  00.34 1594.605   4
+ 18 Sho-Time L/25  522   IF 20 SCH   BB   H 10:00:43 136.016 01.02 1588.284   3
+ 19 Sho-Time Loft  163   IF 20 SCH   PEN  H 10:00:44  2/ 25  01.03 1588.056   2
+ 20 LARRYS LOFT    333   IF 20 SCH   BC     10:42:53 18/ 25  01.41 1585.373   1
+ 21 Szady/25      1333   IF 20 SCH   BBSP H 09:54:19 129.933 01.20 1584.538   0
+ 22 Szady         1972   IF 20 SCH   BB   H 09:54:22  2/ 25  01.23 1583.989   0
+ 23 Sho-Time Loft  960   IF 20 SCH   BB   H 10:01:11  3/ 25  01.30 1583.434   0
+--------------------------------- Above are 10 percent ------------------------
+ 24 Sho-Time Loft  530   IF 20 SCH   BB   H 10:01:11  4/ 25  01.30 1583.382   0
+ 25 Szady         1308   IF 20 SCH   BB   H 09:54:28  3/ 25  01.29 1582.892   0
+ 26 Sho-Time Loft  527   IF 20 SCH   BC   H 10:01:14  5/ 25  01.33 1582.771   0
+ 27 Sho-Time Loft  140   IF 20 SCH   DCWF H 10:01:15  6/ 25  01.34 1582.736   0
+ 28 Szady          199   IF 20 SCH   BC   H 09:54:30  4/ 25  01.31 1582.418   0
+ 29 Szady          963   IF 20 SCH   BB   H 09:54:32  5/ 25  01.33 1582.053   0
+ 30 Sho-Time Loft  967   IF 20 SCH   BB   H 10:01:23  7/ 25  01.42 1581.203   0
+ 31 Sho-Time Loft  526   IF 20 SCH   RC   H 10:01:43  8/ 25  02.02 1577.816   0
+ 32 Szady         1352   IF 20 SCH   BB   H 09:54:58  6/ 25  01.59 1577.288   0
+ 33 Szady         1350   IF 20 SCH   BB   H 09:55:03  7/ 25  02.04 1576.364   0
+ 34 Szady         1311   IF 20 SCH   BB   H 09:55:58  8/ 25  02.59 1566.626   0
+ 35 LARRYS LOFT    334   IF 20 SCH   BC     10:45:22 19/ 25  04.10 1565.221   0
+ 36 LARRYS LOFT    898   IF 20 T     BB     10:45:22 20/ 25  04.10 1565.221   0
+ 37 LARRYS LOFT   10299  IF 20 S     BBWF   10:45:23 21/ 25  04.11 1565.088   0
+ 38 Sho-Time Loft 1917   IF 20 SCH   BC   H 10:03:22  9/ 25  03.41 1560.858   0
+ 39 Sho-Time Loft  716   IF 20 SCH   BB   H 10:03:22 10/ 25  03.41 1560.774   0
+ 40 Sho-Time Loft  168   IF 20 SCH   BB   H 10:03:24 11/ 25  03.43 1560.536   0
+ 41 Sho-Time Loft   18   IF 20 SCH   BC   H 10:03:41 12/ 25  04.00 1557.659   0
+ 42 Sho-Time Loft   12   IF 20 SCH   BC   H 10:03:44 13/ 25  04.03 1557.169   0
+ 43 Sho-Time Loft  714   IF 20 SCH   BB   H 10:03:45 14/ 25  04.04 1557.001   0
+ 44 Sho-Time Loft  429   IF 20 SCH   BC   H 10:03:48 15/ 25  04.07 1556.376   0
+ 45 Sho-Time Loft  582   IF 20 SCH   BC   H 10:04:02 16/ 25  04.21 1554.069   0
+ 46 Schillinge/22   19   IF 20 EMP   DC   H 10:16:27 143.663 08.22 1518.924   0
+--------------------------------- Above are 20 percent ------------------------
+ 47 Schillinger l   59   IF 20 EMP   DC   H 10:16:27  2/ 22  08.22 1518.924   0
+ 48 LARRYS LOFT   10294  IF 20 S     BCWF   10:52:09 22/ 25  10.57 1512.699   0
+ 49 DEAN LOFT/14     1   IF 20 CMC   BC     10:52:59 174.280 11.11 1511.127   0
+ 50 DEAN LOFT     2161   IF 20 CMC   BB     10:53:12  2/ 14  11.24 1509.515   0
+ 51 Szady         1317   IF 20 SCH   SLTE H 10:02:30  9/ 25  09.31 1499.511   0
+ 52 Szady          738   IF 20 NCC   BB   H 10:04:13 10/ 25  11.14 1482.804   0
+ 53 KAZIK/25      10128  AU 20 JEDDS BB     10:03:57 127.862 13.14 1461.750   0
+ 54 KAZIK         1547   IF 20 SCH   BB     10:03:57  2/ 25  13.14 1461.750   0
+ 55 KAZIK          451   IF 20 SCH   SIL    10:04:02  3/ 25  13.19 1460.959   0
+ 56 Hardluck L/25  266   IF 20 SCH   RC   C 10:00:36 125.005 13.03 1460.738   0
+ 57 Hardluck Loft  762   IF 20 SCH   WHTE C 10:00:38  2/ 25  13.05 1460.415   0
+ 58 Hardluck Loft   93   IF 20 SCH   SIL  C 10:00:59  3/ 25  13.26 1457.030   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/31/20-18:04
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ITHACA A                     Young Bird Race            Flown: 08/30/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Hardluck Loft 1807   IF 20 SCH   GRIZ C 10:01:22  4/ 25  13.49 1453.340   0
+ 60 KAZIK           25   IF 20 SCH   BBWF   10:05:13  4/ 25  14.30 1449.821   0
+ 61 Hardluck Loft 1824   IF 20 SCH   RC   C 10:01:46  5/ 25  14.12 1449.589   0
+ 62 DEAN LOFT     2158   IF 20 CMC   BB     11:01:43  3/ 14  19.55 1448.793   0
+ 63 ERGLIS/23      219   IF 20 SCH   BCH  H 10:25:08 143.658 17.03 1443.609   0
+ 64 Sho-Time Loft  531   IF 20 SCH   BB   H 10:17:19 17/ 25  17.38 1430.710   0
+ 65 Chesterlov/14 1474   IF 20 SCH   BC     10:01:34 123.200 15.59 1430.600   0
+ 66 Sho-Time Loft   46   IF 20 SCH   BB   H 10:17:22 18/ 25  17.41 1430.212   0
+ 67 Schillinger l   43   IF 20 EMP   BB   H 10:26:49  3/ 22  18.43 1429.958   0
+ 68 Schillinger l   22   IF 20 EMP   BC   H 10:26:50  4/ 22  18.45 1429.743   0
+ 69 Schillinger l   28   IF 20 EMP   DC   H 10:26:53  5/ 22  18.47 1429.420   0
+ 70 Sho-Time Loft 1912   IF 20 SCH   BC   H 10:17:28 19/ 25  17.47 1429.386   0
+ 71 Schillinger l   17   IF 20 EMP   BCWF H 10:27:16  6/ 22  19.10 1426.288   0
+ 72 Sho-Time Loft 1918   IF 20 SCH   RC   H 10:18:22 20/ 25  18.41 1421.760   0
+ 73 KAZIK          979   IF 20 SCH   BB     10:08:57  5/ 25  18.14 1415.769   0
+ 74 Hardluck Loft  264   IF 20 SCH   SIL  C 10:05:27  6/ 25  17.54 1415.182   0
+ 75 Hardluck Loft   94   IF 20 SCH   BBSP C 10:05:31  7/ 25  17.57 1414.636   0
+ 76 Hardluck Loft 1855   IF 20 SCH   SIL  C 10:05:32  8/ 25  17.58 1414.439   0
+ 77 Szady         1829   IF 20 SCH   BB   H 10:11:57 11/ 25  18.58 1411.971   0
+ 78 Szady         1951   IF 20 SCH   SIL  H 10:12:06 12/ 25  19.07 1410.592   0
+ 79 Szady         1323   IF 20 SCH   SBB  H 10:13:54 13/ 25  20.55 1395.216   0
+ 80 Szady          749   IF 20 SCH   BB   H 10:14:07 14/ 25  21.08 1393.374   0
+ 81 Schillinger l   11   IF 20 EMP   BB   H 10:32:24  7/ 22  24.18 1386.150   0
+ 82 Szady         1347   IF 20 SCH   BB   H 10:23:18 15/ 25  30.19 1319.501   0
+ 83 RONS LOFT/14   579   IF 20 SCH   BB   H 10:06:04 116.445 27.55 1313.105   0
+ 84 ERGLIS          70   IF 20 SCH   BBWF H 10:42:39  2/ 23  34.34 1312.310   0
+ 85 ERGLIS         545   IF 20 SCH   BCH  H 10:42:42  3/ 23  34.37 1312.015   0
+ 86 ERGLIS         201   IF 20 SCH   BCH  H 10:42:45  4/ 23  34.40 1311.618   0
+ 87 RONS LOFT      247   IF 20 SCH   BB   H 10:06:16  2/ 14  28.08 1311.396   0
+ 88 Schillinger l   38   IF 20 EMP   BB   H 10:43:19  8/ 22  35.13 1307.945   0
+ 89 Schillinger l   42   IF 20 EMP   BC   H 10:43:32  9/ 22  35.26 1306.470   0
+ 90 Chesterlove    446   IF 20 SCH   BLK    10:17:04  2/ 14  31.29 1297.873   0
+ 91 Sho-Time Loft  961   IF 20 SCH   BC   H 10:34:30 21/ 25  34.49 1297.501   0
+ 92 Sho-Time Loft  712   IF 20 SCH   BB   H 10:34:43 22/ 25  35.02 1295.955   0
+ 93 KAZIK          789   IF 20 SCH   BC     10:24:34  6/ 25  33.51 1289.115   0
+ 94 Szady         1385   IF 20 SCH   SIL  H 10:28:45 16/ 25  35.46 1279.272   0
+ 95 Szady         1309   IF 20 SCH   BB   H 10:28:52 17/ 25  35.53 1278.426   0
+ 96 Szady          728   IF 20 GE    BB   H 10:28:54 18/ 25  35.56 1278.128   0
+ 97 Szady          727   IF 20 SCH   BB   H 10:29:56 19/ 25  36.58 1270.789   0
+ 98 Button Hil/11 1082   IF 20 SCH   BB   H 09:50:41 100.778 29.47 1260.670   0
+ 99 Button Hill L 1868   IF 20 SCH   BB   H 09:50:52  2/ 11  29.58 1258.999   0
+100 Button Hill L 1862   IF 20 SCH   SIL  H 09:51:02  3/ 11  30.08 1257.541   0
+101 Button Hill L 1081   IF 20 SCH   BB   H 09:51:04  4/ 11  30.10 1257.289   0
+102 Button Hill L 1091   IF 20 SCH   RC   H 09:51:06  5/ 11  30.12 1256.992   0
+103 ERGLIS         306   IF 20 SCH   BLKC H 10:56:18  5/ 23  48.12 1225.556   0
+104 ERGLIS         204   IF 20 EMPR  DCWF H 10:56:22  6/ 23  48.16 1225.150   0
+105 ERGLIS         479   IF 20 EMPR  BLK  H 10:56:26  7/ 23  48.20 1224.764   0
+106 Schillinger l   16   IF 20 EMP   BC   H 10:58:59 10/ 22  50.53 1209.826   0
+107 Creekside l/7  255   IF 20 SCH   BC     10:43:46 131.936 48.34 1198.389   0
+108 Creekside lof    3   IF 20 SCH   BB     10:43:51  2/  7  48.39 1197.874   0
+109 ERGLIS         456   IF 20 EMPR  INDW H 11:02:01  8/ 23  53.56 1192.493   0
+110 ERGLIS         301   IF 20 SCH   BLKC H 11:02:05  9/ 23  54.00 1192.071   0
+111 ERGLIS         310   IF 20 SCH   REDB H 11:02:50 10/ 23  54.45 1187.871   0
+112 KAZIK          450   IF 20 SCH   GRIZ   10:41:15  7/ 25  50.32 1176.661   0
+113 Hardluck Loft  268   IF 20 SCH   SIL  H 10:37:48  9/ 25  50.14 1171.443   0
+114 Hardluck Loft  267   IF 20 SCH   SIL  H 10:37:49 10/ 25  50.15 1171.339   0
+115 Hardluck Loft 1809   IF 20 SCH   BBWF H 10:37:58 11/ 25  50.25 1170.353   0
+116 Hardluck Loft  520   IF 20 SCH   SIL  C 10:38:04 12/ 25  50.31 1169.730   0
+117 Hardluck Loft 1825   IF 20 SCH   RC   H 10:38:16 13/ 25  50.43 1168.488   0
+118 Hardluck Loft  765   IF 20 SCH   SIL  H 10:38:27 14/ 25  50.53 1167.403   0
+119 Szady         1383   IF 20 SCH   BBWF H 10:46:01 20/ 25  53.02 1166.609   0
+120 Hardluck Loft  772   IF 20 NCC   BBWF H 10:38:43 15/ 25  51.09 1165.753   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/31/20-18:04
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: ITHACA A                     Young Bird Race            Flown: 08/30/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+121 Hardluck Loft 1821   IF 20 SCH   SIL  C 10:38:46 16/ 25  51.13 1165.393   0
+122 Hardluck Loft 1848   IF 20 SCH   GRIZ H 10:38:55 17/ 25  51.21 1164.519   0
+123 Szady          775   IF 20 NCC   BC   H 10:46:29 21/ 25  53.30 1163.789   0
+124 RONS LOFT     66217  AU 20 ARPU  WHTE H 10:26:53  3/ 14  48.44 1158.611   0
+125 RONS LOFT      274   IF 20 SCH   BC   H 10:27:50  4/ 14  49.41 1152.400   0
+126 RONS LOFT      561   IF 20 SCH   DC   H 10:28:10  5/ 14  50.01 1150.287   0
+127 RONS LOFT      272   IF 20 SCH   BB   H 10:28:18  6/ 14  50.09 1149.373   0
+128 RONS LOFT      226   IF 20 SCH   BB   H 10:28:22  7/ 14  50.13 1148.997   0
+129 Hardluck Loft 1846   IF 20 SCH   BCSP H 10:41:29 18/ 25  53.56 1148.871   0
+130 Hardluck Loft  770   IF 20 SCH   BCSP H 10:41:56 19/ 25  54.22 1146.227   0
+131 Hardluck Loft 1818   IF 20 SCH   SIL  H 10:42:12 20/ 25  54.38 1144.627   0
+132 Hardluck Loft  766   IF 20 SCH   BBSP H 10:44:11 21/ 25  56.38 1132.897   0
+133 Creekside lof  238   IF 20 SCH   RC     10:58:23  3/  7  01:03 1114.330   0
+134 Creekside lof   42   IF 20 SCH   BB     10:58:57  4/  7  01:03 1111.308   0
+135 KAZIK         1523   IF 20 SCH   BC     10:55:08  8/ 25  01:04 1097.025   0
+136 ERGLIS         199   IF 20 PJM   REDB H 11:20:33 11/ 23  01:12 1096.595   0
+137 KAZIK          623   IF 20 SCH   BC     10:55:17  9/ 25  01:04 1096.224   0
+138 KAZIK         1545   IF 20 SCH   WHT    10:55:58 10/ 25  01:05 1092.587   0
+139 KAZIK         1525   IF 20 SCH   BC     10:59:28 11/ 25  01:08 1074.331   0
+140 KAZIK         1550   IF 20 SCH   BB     10:59:29 12/ 25  01:08 1074.245   0
+141 KAZIK         1573   IF 20 SCH   BLK    10:59:35 13/ 25  01:08 1073.732   0
+142 Hardluck Loft 1823   IF 20 SCH   GRIZ H 10:56:29 22/ 25  01:08 1065.408   0
+143 Sho-Time Loft  439   IF 20 SCH   BB   H 11:15:42 23/ 25  01:16 1060.604   0
+144 Schillinger l   46   IF 20 EMP   BBWF H 11:30:11 11/ 22  01:22 1052.662   0
+145 Chesterlove   1466   IF 20 SCH   RC     11:00:30  3/ 14  01:14 1030.077   0
+146 Szady         1375   IF 20 SCH   RC   H 11:12:15 22/ 25  01:19 1028.904   0
+147 Hardluck Loft  767   IF 20 SCH   RC   H 11:05:21 23/ 25  01:17 1021.538   0
+148 LARRYS LOFT   2101   IF 20 CMC   BC     12:33:30 23/ 25  01:52 1007.552   0
+149 Chesterlove    373   IF 20 SCH   BB     11:05:49  4/ 14  01:20 1004.701   0
+150 RONS LOFT      119   IF 20 SCH   BBSP H 10:55:25  8/ 14  01:17  997.629   0
+151 Chesterlove    335   IF 20 SCH   BCWF   11:08:47  5/ 14  01:23  991.078   0
+152 Hardluck Loft  383   IF 20 SCH   SISP H 11:12:08 24/ 25  01:24  990.383   0
+153 ERGLIS         544   IF 20 SCH   BCH  H 11:45:22 12/ 23  01:37  990.060   0
+154 Chesterlove   1453   IF 20 SCH   BB     11:20:03  6/ 14  01:34  942.540   0
+155 Schillinger l   45   IF 20 EMP   BB   H 12:14:00 12/ 22  02:05  890.277   0
+156 Chesterlove   1455   IF 20 SCH   BB     11:34:08  7/ 14  01:48  888.168   0
+157 Chesterlove     90   IF 20 SCH   BB     11:34:12  8/ 14  01:48  887.925   0
+158 RONS LOFT      232   IF 20 SCH   BB   H 11:24:07  9/ 14  01:45  875.375   0
+159 Schillinger l   44   IF 20 EMP   BC   H 12:39:07 13/ 22  02:31  817.968   0
+160 Chesterlove     89   IF 20 SCH   BLK    12:17:56  9/ 14  02:32  753.061   0
+161 KAZIK           54   IF 20 SCH   BC     12:34:35 14/ 25  02:43  738.834   0
+162 KAZIK          625   IF 20 SCH   BB     12:34:36 15/ 25  02:43  738.793   0
+163 ERGLIS         460   IF 20 EMPR  INDB H 13:34:16 13/ 23  03:26  694.063   0
+164 RONS LOFT       21   IF 20 SCH   RC   H 12:36:25 10/ 14  02:58  668.837   0
+165 RONS LOFT      248   IF 20 SCH   DC   H 12:36:35 11/ 14  02:58  668.448   0
+166 Chesterlove   1454   IF 20 SCH   BB     12:54:44 10/ 14  03:09  667.721   0
+167 ERGLIS         226   IF 20 EMPR  BB   H 14:16:19 14/ 23  04:08  622.237   0
+168 Chesterlove    106   IF 20 SCH   SIL    13:20:17 11/ 14  03:34  619.017   0
+169 RONS LOFT      862   AU 20 UTK   GRIZ H 13:15:23 12/ 14  03:37  593.361   0
+170 ERGLIS         457   IF 20 EMPR  BLKC H 15:12:23 15/ 23  05:04  546.804   0
+171 Szady         1334   IF 20 SCH   BC   H 14:32:50 23/ 25  04:39  540.811   0
+172 LARRYS LOFT   10290  IF 20 S     BB     17:08:29 24/ 25  06:27  528.610   0
+173 ERGLIS         471   IF 20 EMPR  ANDA H 15:31:28 16/ 23  05:23  525.124   0
+174 ERGLIS         465   IF 20 EMPR  ANDA H 16:05:46 17/ 23  05:57  490.204   0
+175 Hardluck Loft  972   IF 20 SCH   BBSP H 15:06:39 25/ 25  05:19  481.778   0
+176 KAZIK         1504   IF 20 SCH   BBWF   15:32:06 16/ 25  05:41  466.784   0
+177 KAZIK         1557   IF 20 SCH   BLK    16:21:16 17/ 25  06:30  423.585   0
+178 ERGLIS        1558   IF 20 SCH   RED  H 18:28:59 18/ 23  08:20  383.667   0
+179 ERGLIS         474   IF 20 EMPR  BCWF H 19:16:04 19/ 23  09:07  358.083   0
+180 ERGLIS         459   IF 20 EMPR  ANDA H-09:29:25 20/ 23  13:31  260.810   0
+181 KAZIK          104   IF 20 SCH   BB    -08:59:38 18/ 25  13:18  239.494   0
+182 KAZIK         1532   IF 20 SCH   BB    -10:16:20 19/ 25  14:35  221.420   0

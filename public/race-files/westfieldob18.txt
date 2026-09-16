@@ -1,0 +1,129 @@
+WinSpeed-1                Schenectady Homing Pigeon Club         05/30/18-14:56
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD                     Old Bird Race             Flown: 05/25/2018
+Release(A): 07:00  Birds: 165   Lofts: 9                 Station: WESTFIELD, NY
+Weather (Rel) SUNNY, WSW 3 MPH, 65 degrees  (Arr) SUNNY, WSW 10 MPH, 75 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Dessingue /17 1575   AU 15 VIPE  BC   C 12:41:11 306.796 00.00 1582.577  20
+  2 Erglis/24      188   IF 17 NHF   BC   H 12:36:55 300.526 02.42 1569.845  19
+  3 Hardluck L/14   34   IF 17 EMP          12:17:06 280.727 04.54 1558.064  18
+  4 Hardluck Loft  601   IF 16 SCH          12:17:14  2/ 14  05.03 1557.369  17
+  5 Chester Lo/25  467   IF 10 EMP          12:15:47 278.961 05.32 1554.772  16
+  6 Chester Love   180   IF 13 EMP          12:17:08  2/ 25  06.53 1548.153  15
+  7 Dessingue Lof  673   IF 15 SVN   BCWF H 12:49:52  2/ 17  08.41 1543.248  14
+  8 Hardluck Loft  101   IF 15 PJ           12:21:50  3/ 14  09.39 1535.118  13
+  9 Hardluck Loft  502   IF 17 SCH          12:22:04  4/ 14  09.53 1534.006  12
+ 10 Chester Love   174   IF 17 EMP          12:22:00  3/ 25  11.45 1524.754  11
+ 11 Chester Love   214   IF 15 EMP          12:22:47  4/ 25  12.32 1521.054  10
+ 12 Kazik/25      2362   IF 17 CMC   BB     12:29:06 283.581 13.43 1516.570   9
+ 13 Hardluck Loft  639   IF 16 SCH          12:27:36  5/ 14  15.24 1508.112   8
+ 14 Chester Love   229   IF 15 EMP          12:25:38  5/ 25  15.23 1507.742   7
+ 15 Larrys Lof/25  690   IF 17 S     RC     13:28:06 331.864 19.01 1504.977   6
+ 16 Chester Love   275   IF 16 EMP          12:26:39  6/ 25  16.24 1503.049   5
+ 17 Chester Love   291   IF 16 EMP          12:27:27  7/ 25  17.12 1499.377   4
+--------------------------------- Above are 10 percent ------------------------
+ 18 Erglis          10   IF 15 EMP          12:53:27  2/ 24  19.14 1496.435   3
+ 19 Erglis         200   IF 16 EMP   RC   H 12:53:34  3/ 24  19.21 1495.941   2
+ 20 Creekside L/8 1108   IF 16 SCH   BB   H 12:40:13 288.118 19.47 1490.483   1
+ 21 Larrys Loft     87   AU 17 UTK   BC     13:32:22  2/ 25  23.17 1488.611   0
+ 22 Larrys Loft   1047   IF 16 NWC   BB     13:32:30  3/ 25  23.25 1488.106   0
+ 23 Kazik           66   IF 17 NCC   BRWN   12:36:43  2/ 25  21.20 1482.265   0
+ 24 Erglis         312   IF 16 NHF   BC   H 12:56:58  4/ 24  22.45 1481.652   0
+ 25 Creekside Lof  627   AU 16 CAP   BB   H 12:42:30  2/  8  22.04 1480.547   0
+ 26 Dessingue Lof 87011  IF 13 E     BB   H 13:04:58  3/ 17  23.47 1479.435   0
+ 27 Kazik         1654   IF 17 SCH   BB     12:37:57  3/ 25  22.34 1476.855   0
+ 28 Kazik            9   IF 16 EMP   BLK    12:39:14  4/ 25  23.51 1471.268   0
+ 29 Kazik            4   IF 16 EMP   BC     12:40:47  5/ 25  25.24 1464.577   0
+ 30 Hardluck Loft 1079   IF 17 SCH          12:37:32  6/ 14  25.21 1463.717   0
+ 31 Dessingue Lof 1198   IF 14 SCH   BBWF C 13:09:25  4/ 17  28.14 1461.621   0
+ 32 Chester Love   197   IF 16 PJ           12:36:27  8/ 25  26.12 1459.269   0
+ 33 Erglis         100   IF 15 EMP          13:05:31  5/ 24  31.18 1447.008   0
+--------------------------------- Above are 20 percent ------------------------
+ 34 Hardluck Loft  607   IF 16 SCH          12:42:22  7/ 14  30.10 1443.096   0
+ 35 Erglis         475   IF 17 EMPR  RCWF H 13:06:46  6/ 24  32.33 1442.070   0
+ 36 Dessingue Lof  796   IF 16 SCH          13:21:55  5/ 17  40.44 1413.746   0
+ 37 Kazik         1869   IF 16 SCH   RC     12:53:36  6/ 25  38.13 1411.491   0
+ 38 Larrys Loft    509   AU 17 NCC   BC     14:08:04  4/ 25  58.59 1364.464   0
+ 39 Dessingue Lof 1547   IF 16 SCH   BC   H 13:54:40  6/ 17  01:13 1302.131   0
+ 40 Kazik         1645   IF 17 SCH   YLW    13:33:44  7/ 25  01:18 1267.618   0
+ 41 Chester Love   262   IF 16 EMP          13:34:47  9/ 25  01:24 1243.647   0
+ 42 Chester Love   349   IF 12 EMP          13:36:57 10/ 25  01:26 1236.858   0
+ 43 Larrys Loft   2378   IF 17 CMC   BC     14:55:22  5/ 25  01:46 1228.697   0
+ 44 Larrys Loft   26251  IF 16 BBR   BC     14:55:25  6/ 25  01:46 1228.567   0
+ 45 Erglis         322   IF 17 EMPR  BC   H 14:12:15  7/ 24  01:38 1223.593   0
+ 46 Thanks to /11  156   AU 17 NCC          14:02:49 293.462 01:36 1221.553   0
+ 47 Erglis         316   IF 16 NHF   INDI H 14:18:07  8/ 24  01:43 1207.246   0
+ 48 Dessingue Lof   99   IF 09 SCOR  BB   H 14:37:30  7/ 17  01:56 1180.220   0
+ 49 Erglis         315   IF 16 NHF   BC     14:28:50  9/ 24  01:54 1178.404   0
+ 50 Erglis          70   IF 15 EMPR  BB   H 14:28:55 10/ 24  01:54 1178.185   0
+WinSpeed-1                Schenectady Homing Pigeon Club         05/30/18-14:56
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD                     Old Bird Race             Flown: 05/25/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 S&J Mulino/16 1019   IF 16 SCH   BBSP C 14:36:11 305.115 01:56 1177.115   0
+ 52 Erglis         212   IF 16 EMP   RED  H 14:39:40 11/ 24  02:05 1150.653   0
+ 53 Dessingue Lof  740   IF 15 LHC   BC   C 14:49:33  8/ 17  02:08 1149.912   0
+ 54 Erglis         488   IF 17 EMPR  BBWF H 14:41:11 12/ 24  02:06 1146.869   0
+ 55 Kazik         1630   IF 17 SCH   BBWF   14:15:31  8/ 25  02:00 1146.003   0
+ 56 Kazik         1611   IF 17 SCH   BLK    14:15:39  9/ 25  02:00 1145.652   0
+ 57 Chester Love   276   IF 16 EMP          14:09:45 11/ 25  01:59 1142.457   0
+ 58 Hardluck Loft  182   IF 17 PJL   VELV C 14:15:15  8/ 14  02:03 1135.131   0
+ 59 Chester Love   372   IF 12 EMP          14:12:49 12/ 25  02:02 1134.362   0
+ 60 Larrys Loft    449   IF 16 NWC   BB     15:35:07  7/ 25  02:26 1133.882   0
+ 61 Chester Love   297   IF 16 EMP          14:20:24 13/ 25  02:10 1114.830   0
+ 62 Erglis         180   IF 17 NHF          15:01:51 13/ 24  02:27 1097.649   0
+ 63 Larrys Loft   1058   IF 16 SCH   BB     15:54:23  8/ 25  02:45 1093.001   0
+ 64 Kazik         1197   IF 17 SCH   BB     14:37:07 10/ 25  02:21 1091.851   0
+ 65 Chester Love   285   IF 16 EMP          14:37:52 14/ 25  02:27 1072.301   0
+ 66 Chester Love   286   IF 16 EMP          14:42:26 15/ 25  02:32 1061.712   0
+ 67 S&J Mulino     437   IF 16 SCH   DC   H 15:26:10  2/ 16  02:46 1060.886   0
+ 68 Chester Love   155   IF 13 EMP          14:46:51 16/ 25  02:36 1051.667   0
+ 69 Hardluck Loft  704   IF 17 SCH          14:50:21  9/ 14  02:38 1050.397   0
+ 70 Creekside Lof  611   IF 15 SCH   BC   H 15:11:16  3/  8  02:50 1032.204   0
+ 71 Creekside Lof  740   IF 17 SRI   BCSP H 15:12:19  4/  8  02:51 1030.002   0
+ 72 Larrys Loft   1057   IF 16 SCH   BC     16:31:26  9/ 25  03:22 1022.134   0
+ 73 Erglis         203   IF 16 EMP   BB   H 15:40:07 14/ 24  03:05 1016.917   0
+ 74 Dessingue Lof  482   IF 16 SCH   BB   C 16:01:21  9/ 17  03:20  997.402   0
+ 75 S&J Mulino     348   AU 13 SYR   BB   H 15:58:45  3/ 16  03:19  996.717   0
+ 76 Chester Love   237   IF 15 EMP          15:21:41 17/ 25  03:11  978.647   0
+ 77 Hardluck Loft  962   IF 17 SCH          15:36:36 10/ 14  03:24  956.364   0
+ 78 Larrys Loft   1044   IF 16 NWC   BB     17:10:53 10/ 25  04:01  956.126   0
+ 79 Erglis          84   IF 15 EMP   BC   C 16:14:35 15/ 24  03:40  953.695   0
+ 80 Creekside Lof  474   IF 16 BID   BB   H 15:56:55  5/  8  03:36  944.443   0
+ 81 Larrys Loft   1001   IF 16 NWC   GRIZ   17:20:55 11/ 25  04:11  940.676   0
+ 82 Chester Love   152   IF 17 EMP          15:55:19 18/ 25  03:45  917.160   0
+ 83 Larrys Loft   1046   IF 16 NWC   BC     17:38:31 12/ 25  04:29  914.747   0
+ 84 Larrys Loft    393   AU 17 NCC   SIL    17:53:07 13/ 25  04:44  894.299   0
+ 85 Creekside Lof  519   IF 17 SCH   BB   H 16:35:44  6/  8  04:15  880.768   0
+ 86 Larrys Loft   3345   IF 17 CLASS BC     18:11:15 14/ 25  05:02  870.140   0
+ 87 S&J Mulino    1085   IF 16 SCH   RED  C 17:25:31  4/ 16  04:46  858.480   0
+ 88 Hardluck Loft  951   IF 17 SCH   BB   H 16:41:07 11/ 14  04:28  850.210   0
+ 89 Chester Love   204   IF 15 EMP          16:46:20 19/ 25  04:36  837.358   0
+ 90 S&J Mulino     805   IF 17 PGC   BC   H 17:44:16  5/ 16  05:04  833.485   0
+ 91 Erglis         407   IF 17 EMPR  BC   H 17:39:13 16/ 24  05:05  827.439   0
+ 92 Kazik         40124  AU 17 AA    BLK    17:03:54 11/ 25  04:48  826.467   0
+ 93 Dessingue Lof  799   IF 16 SCH   RC   C 17:54:07 10/ 17  05:12  825.458   0
+ 94 Erglis         462   IF 17 EMPR  BB   H 17:41:03 17/ 24  05:06  825.071   0
+ 95 Kazik         1629   IF 17 SCH   BRWN   17:12:55 12/ 25  04:57  814.309   0
+ 96 Hardluck Loft  968   IF 17 SCH          17:16:36 12/ 14  05:04  801.279   0
+ 97 Erglis         323   IF 16 NHF   BCWF H 18:17:13 18/ 24  05:43  781.001   0
+ 98 Kazik         1624   IF 17 SCH   CHSP   18:04:32 13/ 25  05:49  751.058   0
+ 99 Erglis         464   IF 17 EMPR  BLKC H 18:51:30 19/ 24  06:17  743.384   0
+100 Erglis         402   IF 17 EMPR         19:01:39 20/ 24  06:27  732.930   0
+101 Thanks to Jim  156   IF 17 NCC          18:46:47  2/ 11  06:20  730.765   0
+102 Erglis           8   IF 15 EMPI  BCSP H 19:07:41 21/ 24  06:33  726.851   0
+103 Thanks to Jim  740   AU 17 SYR          18:56:24  3/ 11  06:30  720.956   0
+104 Chester Love    50   IF 15 EMP          19:00:56 20/ 25  06:50  681.021   0
+WinSpeed-1                Schenectady Homing Pigeon Club         05/30/18-14:56
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: WESTFIELD                     Old Bird Race             Flown: 05/25/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+105 Hardluck Loft  310   IF 16 SCH   RCSP H 19:35:40 13/ 14  07:23  653.820   0
+106 Larrys Loft   1032   IF 16 NWC   GRIZ  -07:41:35 15/ 25  10:21  589.634   0
+107 Erglis          82   IF 15 EMP   RC   H-08:26:44 22/ 24  11:41  510.668   0

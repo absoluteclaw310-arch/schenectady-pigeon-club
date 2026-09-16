@@ -1,0 +1,119 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/04/22-18:41
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DUNDEE                        Old Bird Race             Flown: 05/01/2022
+Release(A): 07:00  Birds: 179   Lofts: 9                        Station: DUNDEE
+Weather (Rel) CLEAR, 0, 36 degrees       (Arr) PRTLY CLDY, ESE 7 MPH, 50 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck Lo/9 2574   IF 21 SCH   SIL  H 10:34:40 147.129 00.00 1206.256 100
+  2 Hardluck Loft 2146   IF 21 SCH   BB   C 10:34:42  2/  9  00.02 1206.041  99
+  3 Chesterlov/25  335   IF 20 SCH   BCWF   10:33:05 145.341 01.01 1200.469  98
+  4 Hardluck Loft 2137   IF 21 SCH   RC   C 10:38:46  3/  9  04.06 1183.650  97
+  5 Chesterlove     90   IF 20 SCH   BB     10:36:50  2/ 25  04.46 1179.708  96
+  6 Chesterlove   2509   IF 21 SCH   BB     10:37:33  3/ 25  05.29 1175.821  95
+  7 LaDuke & S/24 15209  AU 21 FOYS  GRIZ C 11:14:58 169.521 07.38 1170.103  94
+  8 LaDuke & Son  2472   IF 21 SCH   BB   H 11:16:11  2/ 24  08.51 1164.531  93
+  9 LaDuke & Son  15203  AL 21 FOYS  BB   H 11:17:40  3/ 24  10.20 1157.873  92
+ 10 Northcrest /4 2285   IF 21 SCH   BB   H 11:00:39 153.559 16.36 1122.992  91
+ 11 Hardluck Loft 21846  AU 21 ARPU  SIL  H 10:59:40  4/  9  25.00 1080.424  90
+ 12 Hardluck Loft  232   AU 21 NCC   BB   C 10:59:54  5/  9  25.14 1079.351  89
+ 13 Chesterlove   1476   IF 21 SCH   BB     10:57:57  4/ 25  25.53 1075.016  88
+ 14 Chesterlove    446   IF 20 SCH   BLK    10:58:47  5/ 25  26.43 1071.264  87
+ 15 LaDuke & Son  1408   IF 21 SCH   BB   H 11:38:33  4/ 24  31.13 1071.048  86
+ 16 LaDuke & Son  2474   IF 21 SCH   GRIZ H 11:38:34  5/ 24  31.14 1070.959  85
+ 17 LaDuke & Son  15208  AU 21 FOYS  DC   H 11:38:35  6/ 24  31.15 1070.895  84
+ 18 Kazik/34      1555   IF 20 SCH   BC     11:06:43 149.943 27.56 1069.647  83
+--------------------------------- Above are 10 percent ------------------------
+ 19 Kazik         1556   IF 20 SCH   BB     11:06:46  2/ 34  27.59 1069.430  82
+ 20 Chesterlove   1453   IF 20 SCH   BB     11:00:47  6/ 25  28.43 1062.366  81
+ 21 Chesterlove   1477   IF 20 SCH   CHOC   11:00:47  7/ 25  28.43 1062.366  80
+ 22 Chesterlove    286   IF 16 EMP   BB   H 11:01:34  8/ 25  29.30 1058.921  79
+ 23 Chesterlove     24   AU 19 SYR   BC   H 11:05:43  9/ 25  33.39 1041.036  78
+ 24 LaDuke & Son  15204  AU 21 FOYS  GRIZ H 11:48:34  7/ 24  41.14 1033.890  77
+ 25 LaDuke & Son  34486  AU 20 AA    BCWF H 11:51:09  8/ 24  43.49 1024.682  76
+ 26 LaDuke & Son   160   AU 21 NCC   BB   H 11:52:14  9/ 24  44.54 1020.872  75
+ 27 Hardluck Loft 2573   IF 21 SCH   BC   H 11:14:29  6/  9  39.49 1017.487  74
+ 28 Hardluck Loft 21875  AU 21 ARPU  BBWF C 11:14:33  7/  9  39.53 1017.214  73
+ 29 Bajor Fami/40 1252   IF 20 SCH   BC     10:48:23 131.961 35.50 1016.937  72
+ 30 ERGLIS/34      542   IF 20 SCH   INDC H 11:49:08 166.495 46.12 1013.482  71
+ 31 Chesterlove   1454   IF 20 SCH   BB     11:13:26 10/ 25  41.22 1009.338  70
+ 32 Hardluck Loft 2214   IF 21 SCH   PEN  H 11:16:49  8/  9  42.09 1008.243  69
+ 33 Chesterlove    152   IF 17 EMP   BB   H 11:15:36 11/ 25  43.32 1000.782  68
+ 34 Kazik          621   IF 20 SCH   BC     11:24:17  3/ 34  45.30  998.549  67
+ 35 Chesterlove   1907   IF 19 SCH   BB   H 11:16:21 12/ 25  44.17  997.854  66
+ 36 Kazik         1517   IF 20 SCH   BB     11:24:44  4/ 34  45.57  996.851  65
+--------------------------------- Above are 20 percent ------------------------
+ 37 Hardluck Loft 2141   IF 21 SCH   RC   C 11:24:26  9/  9  49.46  979.197  64
+ 38 Bajor Family   310   IF 21 NCC   BBWF C 10:59:28  2/ 40  46.56  969.836  63
+ 39 Bajor Family   302   IF 21 NCC   BCWF C 10:59:28  3/ 40  46.56  969.815  62
+ 40 Bajor Family   515   IF 20 NCC   BC   H 10:59:29  4/ 40  46.57  969.741  61
+ 41 Kazik          622   IF 18 SCH   BC     11:39:13  5/ 34  01:00  945.143  60
+ 42 Bajor Family   528   IF 20 NCC   BC   H 11:06:30  5/ 40  53.58  942.145  59
+ 43 Chesterlove    258   AU 18 SYR          11:34:27 13/ 25  01:02  932.046  58
+ 44 Chesterlove    425   IF 19 SCH   BC   H 11:35:05 14/ 25  01:03  929.900  57
+ 45 Bajor Family   959   IF 20 NWJ   BCWF H 11:12:40  6/ 40  01:00  919.189  56
+ 46 Chesterlove   1478   IF 20 SCH   BC     11:44:05 15/ 25  01:12  900.440  55
+ 47 Chesterlove    426   IF 19 SCH   BC   H 11:49:08 16/ 25  01:17  884.713  54
+ 48 Bajor Family  1255   IF 20 SCH   RC   H 11:23:37  7/ 40  01:11  880.986  53
+ 49 Bajor Family   363   IF 21 NCC   RED  C 11:28:47  8/ 40  01:16  864.041  52
+ 50 Kazik         2362   IF 17 CMC   BB     12:07:34  6/ 34  01:28  858.024  51
+ 51 Bajor Family   329   IF 21 NCC   BCWF H 11:37:21  9/ 40  01:24  837.385  50
+ 52 Bajor Family   514   IF 20 NCC   RED  H 11:37:52 10/ 40  01:25  835.808  49
+ 53 LaDuke & Son  34471  AU 20 AA    SPL  C 12:57:28 10/ 24  01:50  834.618  48
+ 54 Chesterlove   1750   IF 19 SCH   BB   H 12:16:24 17/ 25  01:44  808.470  47
+ 55 Bajor Family  1296   IF 20 SCH   BSPL H 11:49:47 11/ 40  01:37  801.438  46
+ 56 Bajor Family   504   IF 20 NCC   BC   H 11:49:49 12/ 40  01:37  801.374  45
+ 57 Bajor Family   281   AU 21 EWA   BB   H 11:49:58 13/ 40  01:37  800.927  44
+ 58 Bajor Family   513   IF 20 NCC   RCWF H 11:55:04 14/ 40  01:42  787.097  43
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/04/22-18:41
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: DUNDEE                        Old Bird Race             Flown: 05/01/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Kazik         1547   IF 20 SCH   BB     12:36:39  7/ 34  01:57  783.899  42
+ 60 Kazik          104   IF 20 SCH   BB     12:51:03  8/ 34  02:12  751.744  41
+ 61 Bajor Family   347   IF 21 NCC   BBWF C 12:09:16 15/ 40  01:56  750.975  40
+ 62 Bajor Family   549   IF 20 NCC   BBWF H 12:11:06 16/ 40  01:58  746.521  39
+ 63 Bajor Family   345   IF 21 NCC   BCWF C 12:18:58 17/ 40  02:06  728.110  38
+ 64 Chesterlove   1492   IF 20 SCH   BB     12:53:26 18/ 25  02:21  723.757  37
+ 65 Bajor Family   348   IF 21 NCC   BBWF H 12:30:23 18/ 40  02:17  702.951  36
+ 66 Chesterlove    309   AU 20 PL    BB   H 13:11:12 19/ 25  02:39  689.116  35
+ 67 Bajor Family   517   IF 20 NCC   RED  H 12:44:58 19/ 40  02:32  673.245  34
+ 68 Kazik         1570   IF 20 SCH   BC   C 13:38:43  9/ 34  02:59  661.873  33
+ 69 LaDuke & Son   152   AU 21 NCC   BC   H 14:35:21 11/ 24  03:28  655.197  32
+ 70 LaDuke & Son  15229  AU 21 FOYS  GRIZ H 14:35:23 12/ 24  03:28  655.152  31
+ 71 Bajor Family   307   IF 21 NCC   BB   C 12:54:55 20/ 40  02:42  654.358  30
+ 72 LaDuke & Son  34502  AU 20 AA    GRIZ H 14:51:32 13/ 24  03:44  632.704  29
+ 73 LaDuke & Son  24882  AU 21 FOYS  DC   C 14:57:34 14/ 24  03:50  624.729  28
+ 74 LaDuke & Son  34498  AU 20 AA    BC   H 15:10:52 15/ 24  04:03  607.796  27
+ 75 Bajor Family   520   IF 20 NCC   BCWF H 13:27:59 21/ 40  03:15  598.599  26
+ 76 Bajor Family   521   IF 20 NCC   BC   H 13:35:53 22/ 40  03:23  586.664  25
+ 77 Bajor Family    49   AU 20 NCC   SLWF H 13:37:05 23/ 40  03:24  584.884  24
+ 78 Bajor Family   339   IF 21 NCC   BB   C 13:39:13 24/ 40  03:26  581.758  23
+ 79 S&J Mulinio/2   83   AU 21 NCC   BB   H 15:39:05 170.968 04:29  579.682  22
+ 80 Chesterlove   1475   IF 21 SCH   BB     14:21:29 20/ 25  03:49  579.410  21
+ 81 Bajor Family   355   IF 21 NCC   BBWF C 13:41:13 25/ 40  03:28  578.846  20
+ 82 LaDuke & Son  34476  AU 20 AA    BCPD H 15:47:07 16/ 24  04:39  565.997  19
+ 83 Bajor Family  1256   IF 20 SCH   RC   H 13:52:25 26/ 40  03:39  563.145  18
+ 84 Bajor Family   351   IF 21 NCC   DCWF H 13:59:14 27/ 40  03:46  553.989  17
+ 85 Bajor Family  1278   IF 20 SCH   BBWF H 13:59:30 28/ 40  03:46  553.636  16
+ 86 LaDuke & Son   133   IF 20 SCH   BBWF H 16:26:07 17/ 24  05:18  527.002  15
+ 87 Bajor Family   301   IF 21 NCC   BBWF C 14:31:22 29/ 40  04:18  514.536  14
+ 88 Chesterlove   1910   IF 19 SCH   BC   H 15:42:25 21/ 25  05:10  489.647  13
+ 89 Bajor Family   376   IF 21 NCC   CHOC H 15:13:50 30/ 40  05:01  470.289  12
+ 90 Bajor Family   321   IF 21 NCC   BB   C 15:30:42 31/ 40  05:18  454.771  11
+ 91 Bajor Family   333   IF 21 NCC   RDWF C 15:58:30 32/ 40  05:45  431.293  10
+ 92 Kazik          765   IF 20 NCC        C 17:30:04 10/ 34  06:51  418.844   9
+ 93 LaDuke & Son  24891  AU 21 FOYS  BB   H 18:55:24 18/ 24  07:48  417.043   8
+ 94 Button Hill/7 1091   IF 21 SCH   BB   H 16:20:12 123.234 06:20  387.160   7
+ 95 Chesterlove   1745   IF 19 SCH   GRIZ H 18:24:30 22/ 25  07:52  373.703   6
+ 96 Button Hill L 2887   IF 21 SCH   BB   H 16:48:59  2/  7  06:49  368.247   5
+ 97 Button Hill L 1094   IF 21 SCH   BB   H 16:53:33  3/  7  06:53  365.411   4
+ 98 Button Hill L 2251   IF 21 SCH   RC   H 18:26:28  4/  7  08:26  315.948   3
+ 99 Kazik          459   IF 19 SCH   BB   H-08:49:07 11/ 34  13:05  262.818   2
+100 Kazik          867   IF 18 SCH   BC    -08:59:51 12/ 34  13:16  260.038   1
+101 Kazik         2394   IF 21 SCH   BB    -09:06:20 13/ 34  13:22  258.387   0
+102 LaDuke & Son  1420   IF 21 SCH   SPL  H-12:17:33 19/ 24  16:05  246.057   0
+103 LaDuke & Son  15228  AU 21 FOYS  BB   H-16:03:08 20/ 24  19:50  207.459   0

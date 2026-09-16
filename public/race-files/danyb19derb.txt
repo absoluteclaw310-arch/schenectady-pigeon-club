@@ -1,0 +1,42 @@
+WinSpeed-1                    NORTHERN CATSKILL CLUB             09/23/19-20:20
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE 19 D               Young Bird Race            Flown: 09/16/2019
+Release(B): 08:00  Birds: 35    Lofts: 7                  Station: DANSVILLE 19
+Weather (Rel) PARLY CLD, WEST 6, 63 degrees  (Arr) PARTLY CLD, SW 6, 70 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 HARDLUCK LO/5  267   IF 19 SCH   BC   H 11:54:09 183.446 00.00 1378.880  20
+  2 HARDLUCK LOFT  261   IF 19 SCH   BC   C 11:54:11  2/  5  00.02 1378.683  19
+  3 HARDLUCK LOFT  620   IF 19 SCH   BC   H 11:54:14  3/  5  00.05 1378.389  18
+  4 HARDLUCK LOFT  567   IF 19 SCH   BC   C 11:54:16  4/  5  00.06 1378.193  17
+--------------------------------- Above are 10 percent ------------------------
+  5 HARDLUCK LOFT  268   IF 19 SCH   BC   C 11:54:18  5/  5  00.09 1377.997  16
+  6 SHO-TIME/5      32   IF 19 SCH   RC     12:12:09 196.774 00.59 1373.477  15
+  7 SHO-TIME       113   IF 19 SCH   BC     12:12:15  2/  5  01.05 1372.933  14
+--------------------------------- Above are 20 percent ------------------------
+  8 KAZIK/5        459   IF 19 SCH   BB     11:58:45 186.215 01.03 1372.730  13
+  9 SHO-TIME      14156  AU 19 ARPU  BC     12:12:27  3/  5  01.17 1371.845  12
+ 10 SHO-TIME       223   IF 19 SCH   SBB    12:12:41  4/  5  01.31 1370.578  11
+ 11 LaDuke & So/5  563   IF 19 SCH   DCSP C 12:26:51 206.826 02.51 1364.112  10
+ 12 LaDuke & Son   555   IF 19 SCH   GRIZ H 12:26:55  2/  5  02.55 1363.771   9
+ 13 LaDuke & Son   145   IF 19 SCH   GRIZ C 12:27:03  3/  5  03.03 1363.090   8
+ 14 SHO-TIME      63528  AU 19 ARPU  CHOC   12:15:54  5/  5  04.44 1353.350   7
+ 15 Szady/5       1313   IF 19 SCH   CHOC H 12:09:42 190.254 06.51 1340.999   6
+ 16 Szady         1327   IF 19 SCH   BB   H 12:09:54  2/  5  07.03 1339.926   5
+ 17 Szady           33   IF 19 SCH   BC   H 12:10:03  3/  5  07.12 1339.122   4
+ 18 S&J Mulinio/5   71   IF 19 SCH   BC   H 12:41:46 207.927 16.22 1298.773   3
+ 19 S&J Mulinio   1284   IF 19 SCH   BC   H 12:41:52  2/  5  16.28 1298.312   2
+ 20 Szady         1320   IF 19 SCH   BBWF H 12:21:14  4/  5  18.23 1281.795   1
+ 21 Szady          729   IF 19 SCH   BB   H 12:21:16  5/  5  18.25 1281.631   0
+ 22 CHESTER LOV/5 1907   IF 19 SCH          12:31:09 181.679 39.15 1179.253   0
+ 23 CHESTER LOVE  1773   IF 19 SCH          12:32:50  2/  5  40.56 1171.977   0
+ 24 KAZIK          434   IF 19 SCH   GRIZ   12:42:26  2/  5  44.44 1160.413   0
+ 25 CHESTER LOVE  1905   IF 19 SCH          12:45:22  3/  5  53.28 1120.504   0
+ 26 S&J Mulinio     45   IF 19 SCH   BC   H 15:01:29  3/  5  02:36  868.245   0
+ 27 LaDuke & Son    29   AU 19 NCC   GRIZ C 15:19:08  4/  5  02:55  828.935   0
+ 28 LaDuke & Son   232   IF 19 SCH   BB   H 16:15:20  5/  5  03:51  734.885   0
+ 29 KAZIK          237   IF 19 SCH   BB     16:25:36  3/  5  04:27  648.218   0
+ 30 KAZIK          403   IF 19 SCH   RC     16:46:41  4/  5  04:48  622.270   0
+ 31 S&J Mulinio   1280   IF 19 SCH   BPD  H 18:57:53  4/  5  06:32  556.255   0

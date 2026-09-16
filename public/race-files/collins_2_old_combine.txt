@@ -1,0 +1,85 @@
+WinSpeed-1                       NCC SCH UTK COMBINE             07/01/24-19:08
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: COLLINS (2) 7-01-24            Old Bird Race             Flown: 07/01/2024
+Release(A): 06:30  Birds: 80    Lofts: 8               Station: COLLINS 7-01-24
+Weather (Rel) OVERCAST, NWEST 6, 55 degrees  (Arr) OVCAST, NNWEST13, 65 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 LaDuke & S/10   97   AU 23 LADU  GRIZ H 11:46:35 269.082 00.00 1495.922  20
+  2 LaDuke & Son    91   AU 23 LADU  GRIZ H 11:49:01  2/ 10  02.26 1484.512  19
+  3 LaDuke & Son   280   IF 22 SCH   BB   C 11:49:01  3/ 10  02.26 1484.512  18
+  4 LaDuke & Son    62   AU 23 LADU  BBWF H 11:49:05  4/ 10  02.30 1484.202  17
+  5 LaDuke & Son    80   AU 23 LADU  BB   H 11:49:05  5/ 10  02.30 1484.202  16
+  6 HARDLUCK LO/9  484   IF 22 SCH   BLK  H 11:23:37 245.492 04.47 1471.533  15
+  7 EWA LOFT/7     104   AU 20 EWA   BC   H 11:47:09 261.732 09.12 1452.462  14
+  8 EWA LOFT      3014   IF 23 SCH   DC   H 11:47:53  2/  7  09.56 1449.111  13
+--------------------------------- Above are 10 percent ------------------------
+  9 EWA LOFT       333   IF 22 CC    WHT  C 11:47:56  3/  7  09.59 1448.883  12
+ 10 NORTHCREST /6 5378   IF 22 SCH   BB   H 11:36:18 251.914 09.54 1447.496  11
+ 11 NORTHCREST Lo 5377   IF 22 SCH   BB   H 11:36:30  2/  6  10.06 1446.551  10
+ 12 BLOWN MONE/13   29   AU 23 BML   DC   C 10:36:16 200.941 09.51 1436.073   9
+ 13 BLOWN MONEY    292   IF 22 EMPI  BB   H 10:36:16  2/ 13  09.51 1436.073   8
+ 14 BLOWN MONEY   1367   AU 22 UTK   DC   C 10:38:00  3/ 13  11.35 1426.036   7
+ 15 BLOWN MONEY    158   AU 23 BML   BB   H 10:39:41  4/ 13  13.16 1416.422   6
+ 16 HARDLUCK LOFT 5126   IF 22 SCH   BB   H 11:36:57  2/  9  18.07 1407.612   5
+--------------------------------- Above are 20 percent ------------------------
+ 17 EWA LOFT      6168   AU 22 FOYS  BB   C 12:02:46  4/  7  24.49 1384.298   4
+ 18 BLOWN MONEY    171   AU 23 BML   BB   H 10:46:31  5/ 13  20.06 1378.690   3
+ 19 BLOWN MONEY   4275   AU 22 OBRP  BC   H 10:46:44  6/ 13  20.19 1377.527   2
+ 20 LaDuke & Son    70   AU 23 LADU  BB   H 12:15:15  6/ 10  28.40 1371.713   1
+ 21 EWA LOFT      5797   IF 22 SCH   BLK  C 12:07:57  5/  7  30.00 1363.066   0
+ 22 HARDLUCK LOFT 2572   IF 21 SCH   BB   C 11:50:04  3/  9  31.14 1349.927   0
+ 23 HARDLUCK LOFT 3635   IF 23 SCH   BBWF H 11:52:55  4/  9  34.05 1338.012   0
+ 24 BLOWN MONEY   1292   IF 21 CMP   BC   H 10:55:58  7/ 13  29.33 1329.704   0
+ 25 Lopez Loft/25 1251   AU 23 UTK   BC   H 10:35:27 184.149 28.47 1320.441   0
+ 26 Lopez Loft      33   AU 16 UTK   BC   C 10:35:31  2/ 25  28.51 1320.083   0
+ 27 Lopez Loft    1219   AU 23 UTK   BB   C 10:35:35  3/ 25  28.55 1319.724   0
+ 28 Lopez Loft     417   AU 19 UTK   BCWF H 10:35:37  4/ 25  28.57 1319.545   0
+ 29 Lopez Loft    1256   AU 23 UTK   GRIZ C 10:35:38  5/ 25  28.58 1319.456   0
+ 30 Lopez Loft    1214   AU 23 UTK   RCSP C 10:35:42  6/ 25  29.02 1319.098   0
+ 31 Lopez Loft    1264   AU 23 UTK   BB   H 10:35:45  7/ 25  29.05 1318.829   0
+ 32 Lopez Loft    1023   AU 22 UTK   GRIZ C 10:35:50  8/ 25  29.10 1318.382   0
+ 33 Lopez Loft    1229   AU 23 UTK   BBSP C 10:35:52  9/ 25  29.12 1318.204   0
+ 34 Lopez Loft    1258   AU 23 UTK   BC   C 10:35:56 10/ 25  29.16 1317.846   0
+ 35 Lopez Loft    1234   AU 23 UTK   BC   C 10:35:58 11/ 25  29.18 1317.668   0
+ 36 Lopez Loft     870   AU 22 UTK   DGRZ C 10:36:06 12/ 25  29.26 1316.954   0
+ 37 BLOWN MONEY     36   IF 21 SYR   BBWF H 10:59:41  8/ 13  33.16 1311.379   0
+ 38 BLOWN MONEY   4090   AU 22 OBRP  BB   C 11:01:03  9/ 13  34.38 1304.767   0
+ 39 HARDLUCK LOFT 2141   IF 21 SCH   RC   C 12:02:34  5/  9  43.44 1299.188   0
+ 40 Lopez Loft    1255   AU 23 UTK   GRIZ H 10:39:28 13/ 25  32.48 1299.181   0
+ 41 LaDuke & Son    66   AU 23 LADU  GRIZ H 12:36:18  7/ 10  49.43 1292.886   0
+ 42 BLOWN MONEY   1009   AU 23 UTK   BC   H 11:05:00 10/ 13  38.35 1286.026   0
+ 43 HARDLUCK LOFT 2407   IF 22 SCH   BB   H 12:06:15  6/  9  47.25 1284.956   0
+ 44 Lopez Loft    1228   AU 23 UTK   GRIZ C 10:44:09 14/ 25  37.29 1275.240   0
+ 45 Lopez Loft    1054   AU 22 UTK   BB   H 10:44:11 15/ 25  37.31 1275.073   0
+ 46 HARDLUCK LOFT 1280   IF 23 SCH   GRIZ H 12:23:28  7/  9  01:04 1222.368   0
+ 47 Lopez Loft    1033   AU 22 UTK   LBC  H 11:09:01 16/ 25  01:02 1161.588   0
+ 48 NORTHCREST Lo 3606   IF 23 SCH   BC   H 12:55:26  3/  6  01:29 1150.311   0
+ 49 BLOWN MONEY   1042   AU 23 UTK   BB   H 11:37:40 11/ 13  01:11 1149.481   0
+ 50 BUTTON HILL/6  202   IF 22 SCH   BB   H 12:12:02 222.066 01:20 1142.687   0
+ 51 Lopez Loft    1245   AU 23 UTK   BC   C 11:28:29 17/ 25  01:21 1085.831   0
+ 52 EWA LOFT      3728   IF 23 SCH   RC   C 13:47:31  6/  7  02:09 1052.870   0
+ 53 BUTTON HILL L 3684   IF 23 SCH   SILV H 13:06:55  2/  6  02:15  984.683   0
+ 54 Lopez Loft     809   AU 20 UTK   BB   H 12:25:09 18/ 25  02:18  912.579   0
+ 55 BLOWN MONEY   1364   AU 22 UTK   BC   C 13:17:40 12/ 13  02:51  867.515   0
+ 56 BUTTON HILL L 1094   IF 21 SCH   BB   H 14:06:49  3/  6  03:15  855.566   0
+ 57 Lopez Loft     245   AU 17 UTK   BC   H 12:53:22 19/ 25  02:46  845.411   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             07/10/24-19:08
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: COLLINS (2) 7-01-24            Old Bird Race             Flown: 07/01/2024
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 Lopez Loft    1218   AU 23 UTK   BCWF H 12:56:01 20/ 25  02:49  839.607   0
+ 59 NORTHCREST Lo  331   IF 22 SCH   BB   H 15:18:52  4/  6  03:52  838.336   0
+ 60 Lopez Loft     713   AU 21 UTK   BB   H 13:17:01 21/ 25  03:10  796.288   0
+ 61 NORTHCREST Lo 1485   IF 21 CMC   WHIT H 17:38:37  5/  6  06:12  663.112   0
+ 62 Lopez Loft    1001   AU 22 UTK   RC   H 15:54:00 22/ 25  05:47  574.650   0
+ 63 Lopez Loft    1003   AU 22 UTK   BC   C 15:57:06 23/ 25  05:50  571.508   0
+ 64 Lopez Loft     844   AU 20 UTK   BC   C 17:52:24 24/ 25  07:45  474.945   0
+ 65 LaDuke & Son  34491  AU 20 AA    DC   H-08:09:08  8/ 10  12:27  445.042   0
+ 66 LaDuke & Son  15203  AU 21 FOYS  BB   H-08:46:44  9/ 10  13:05  429.854   0
+-------------------------------------------------------------------------------
+No clockings were reported from International Loft out of 4 entries.

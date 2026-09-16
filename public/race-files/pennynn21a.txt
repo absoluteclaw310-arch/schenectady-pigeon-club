@@ -1,0 +1,119 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/12/21-10:35
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: PENN YANN A                  Young Bird Race            Flown: 09/11/2021
+Release(A): 07:30  Birds: 142   Lofts: 10                    Station: PENN YANN
+Weather (Rel) SUNNY, SSW 9 MPH, 60 degrees  (Arr) SUNNY, SSW 12 MPH, 74 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Chesterlove/9 2176   IF 21 SCH   BB     10:23:28 147.672 00.00 1498.283  20
+  2 Hardluck L/12 2284   IF 21 SCH   BB   H 10:25:40 149.438 00.08 1497.098  19
+  3 Hardluck Loft 2028   IF 21 SCH   BB   C 10:26:02  2/ 12  00.29 1494.093  18
+  4 Hardluck Loft 2036   IF 21 SCH   BB   C 10:26:05  3/ 12  00.33 1493.598  17
+  5 Hardluck Loft 2213   IF 21 SCH   BB   C 10:26:06  4/ 12  00.33 1493.485  16
+  6 Hardluck Loft 2214   IF 21 SCH   PEN  H 10:26:24  5/ 12  00.51 1490.987  15
+  7 Hardluck Loft 1606   IF 21 SCH   BB   H 10:26:52  6/ 12  01.19 1486.997  14
+  8 Hardluck Loft 2146   IF 21 SCH   BB   C 10:26:57  7/ 12  01.25 1486.269  13
+  9 Button Hil/15 1085   IF 21 SCH   BB   H 09:59:44 125.938 01.48 1480.192  12
+ 10 Button Hill L 1060   IF 21 SCH   SIL  H 09:59:46  2/ 15  01.49 1479.978  11
+ 11 Button Hill L 1087   IF 21 SCH   DC   H 09:59:51  3/ 15  01.55 1479.040  10
+ 12 Button Hill L 1084   IF 21 SCH   BB   H 09:59:53  4/ 15  01.57 1478.695   9
+ 13 Button Hill L 1091   IF 21 SCH   BB   H 09:59:54  5/ 15  01.58 1478.596   8
+ 14 Button Hill L 2251   IF 21 SCH   RC   H 10:00:01  6/ 15  02.04 1477.512   7
+ 15 Chesterlove   1457   IF 21 SCH   BB     10:26:47  2/  9  03.19 1470.173   6
+--------------------------------- Above are 10 percent ------------------------
+ 16 Chesterlove   1481   IF 21 SCH   BB     10:26:48  3/  9  03.20 1470.035   5
+ 17 DEAN LOFT/16  21212  IF 21 S     BCSP H 11:32:34 201.326 06.04 1460.771   4
+ 18 RONS LOFT/11  1233   IF 21 SCH   BC   H 10:22:40 143.270 04.23 1460.229   3
+ 19 Hardluck Loft 21922  AU 21 ARPU  BB   H 10:30:07  8/ 12  04.35 1460.100   2
+ 20 DEAN LOFT     3293   IF 21 VPCA  RC   H 11:32:45  2/ 16  06.15 1459.668   1
+ 21 DEAN LOFT     35248  AU 21 FOYS  BBWF   11:32:48  3/ 16  06.18 1459.367   0
+ 22 DEAN LOFT      404   IF 21 CLAS  BB   H 11:32:51  4/ 16  06.21 1459.067   0
+ 23 DEAN LOFT     1493   IF 21 CMC   BC   H 11:32:51  5/ 16  06.21 1459.067   0
+ 24 DEAN LOFT     3288   AU 21 FOYS  RED    11:32:52  6/ 16  06.22 1458.967   0
+ 25 Sho-Time L/15 1315   IF 21 SCH   BB   H 10:49:40 163.035 08.09 1437.057   0
+ 26 LaDuke & S/25 24894  AU 21 FOYS  BB   H 11:02:49 173.126 09.28 1431.618   0
+ 27 LaDuke & Son  15208  AU 21 FOYS  DC   H 11:02:51  2/ 25  09.30 1431.405   0
+ 28 LaDuke & Son    34   AU 21 NCC   BC   C 11:02:52  3/ 25  09.30 1431.338   0
+ 29 LaDuke & Son   152   AU 21 NCC   BC   H 11:02:52  4/ 25  09.31 1431.282   0
+--------------------------------- Above are 20 percent ------------------------
+ 30 LaDuke & Son  2266   IF 21 SCH   BCSP C 11:02:54  5/ 25  09.33 1431.069   0
+ 31 LaDuke & Son  2477   IF 21 SCH   GRIZ C 11:02:57  6/ 25  09.35 1430.744   0
+ 32 LaDuke & Son  2474   IF 21 SCH   GRIZ H 11:02:58  7/ 25  09.36 1430.688   0
+ 33 LaDuke & Son  15210  AU 21 FOYS  BC   H 11:02:58  8/ 25  09.36 1430.632   0
+ 34 LaDuke & Son  15209  AU 21 FOYS  GRIZ C 11:02:59  9/ 25  09.38 1430.509   0
+ 35 LaDuke & Son  2471   IF 21 SCH   DC   C 11:02:59 10/ 25  09.38 1430.509   0
+ 36 LaDuke & Son   238   AU 21 NCC   BB   H 11:03:03 11/ 25  09.41 1430.084   0
+ 37 LaDuke & Son  1420   IF 21 SCH   SPL  H 11:03:03 12/ 25  09.41 1430.084   0
+ 38 LaDuke & Son  15216  AU 21 FOYS  BB   C 11:03:04 13/ 25  09.42 1430.028   0
+ 39 LaDuke & Son  15202  AU 21 FOYS  BC   C 11:03:05 14/ 25  09.43 1429.860   0
+ 40 LaDuke & Son  15229  AU 21 FOYS  GRIZ H 11:03:09 15/ 25  09.48 1429.379   0
+ 41 Northcrest /8 1492   IF 21 CMC   WHTE H 10:43:59 156.644 09.58 1421.202   0
+ 42 Sho-Time Loft 2580   IF 21 SCH   BC   H 10:51:54  2/ 15  10.23 1421.196   0
+ 43 Sho-Time Loft 2108   IF 21 SCH   BCWF H 10:51:55  3/ 15  10.24 1421.079   0
+ 44 Sho-Time Loft 2014   IF 21 SCH   BB   H 10:51:56  4/ 15  10.25 1420.915   0
+ 45 Sho-Time Loft 2595   IF 21 SCH   BC   H 10:51:57  5/ 15  10.26 1420.845   0
+ 46 Sho-Time Loft 2120   IF 21 SCH   BB   H 10:51:59  6/ 15  10.28 1420.575   0
+ 47 Chesterlove   1467   IF 21 SCH   BB     10:33:01  4/  9  09.33 1420.101   0
+ 48 Northcrest Lo 1485   IF 21 CMC   WHTE H 10:44:18  2/  8  10.18 1418.825   0
+ 49 Northcrest Lo 1486   IF 21 CMC   BB   H 10:44:22  3/  8  10.22 1418.326   0
+ 50 LaDuke & Son  2265   IF 21 SCH   GRIZ H 11:05:25 16/ 25  12.04 1414.362   0
+ 51 LaDuke & Son  2473   IF 21 SCH   GRIZ C 11:05:27 17/ 25  12.05 1414.209   0
+ 52 LaDuke & Son  2475   IF 21 SCH   GRIZ C 11:05:31 18/ 25  12.10 1413.673   0
+ 53 Larrys Lof/25 21243  IF 21 S     BB   H 11:41:39 201.563 14.52 1409.700   0
+ 54 DEAN LOFT     21203  IF 21 S     BB   H 11:43:55  7/ 16  17.25 1395.475   0
+ 55 Northcrest Lo 1005   IF 21 SCH   BB   H 10:48:17  4/  8  14.17 1390.335   0
+ 56 Larrys Loft    249   IF 21 CLAS  BB     11:46:14  2/ 25  19.27 1384.484   0
+ 57 Larrys Loft   21224  IF 21 S     BB     11:46:16  3/ 25  19.29 1384.304   0
+ 58 Larrys Loft   21236  IF 21 S     BB   H 11:46:17  4/ 25  19.30 1384.214   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/12/21-10:35
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: PENN YANN A                  Young Bird Race            Flown: 09/11/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Sho-Time Loft 2030   IF 21 SCH   BC   H 10:57:58  7/ 15  16.27 1379.683   0
+ 60 Sho-Time Loft 2923   IF 21 SCH   BB   H 10:58:01  8/ 15  16.30 1379.352   0
+ 61 Sho-Time Loft 2301   IF 21 SCH   BB   H 10:58:02  9/ 15  16.31 1379.219   0
+ 62 Sho-Time Loft 2294   IF 21 SCH   RED  H 10:58:03 10/ 15  16.32 1379.153   0
+ 63 Sho-Time Loft 2016   IF 21 SCH   SIL  H 10:58:07 11/ 15  16.36 1378.744   0
+ 64 Larrys Loft   2278   IF 21 SCH   SPL    11:49:42  5/ 25  22.55 1366.003   0
+ 65 Northcrest Lo 1480   IF 21 CMC   BB   H 10:54:14  5/  8  20.13 1349.854   0
+ 66 Larrys Loft    603   AU 21 WESC  BB   H 11:53:36  6/ 25  26.49 1345.792   0
+ 67 Larrys Loft    410   IF 21 CLAS  BB   H 11:53:40  7/ 25  26.53 1345.452   0
+ 68 Larrys Loft    420   IF 21 CLAS  BB     11:53:40  8/ 25  26.53 1345.452   0
+ 69 Larrys Loft   21223  IF 21 S     BB     11:53:41  9/ 25  26.54 1345.367   0
+ 70 Larrys Loft   21225  IF 21 S     BB     11:53:42 10/ 25  26.55 1345.282   0
+ 71 Larrys Loft   21228  IF 21 S     BC     11:53:42 11/ 25  26.55 1345.282   0
+ 72 Larrys Loft   21242  IF 21 S     BB     11:53:42 12/ 25  26.55 1345.282   0
+ 73 Larrys Loft    248   IF 21 CLAS  BB     11:53:43 13/ 25  26.56 1345.197   0
+ 74 Larrys Loft   21235  IF 21 S     BB     11:53:44 14/ 25  26.57 1345.112   0
+ 75 Larrys Loft    422   IF 21 SCH   BB   H 11:53:46 15/ 25  26.59 1344.942   0
+ 76 Larrys Loft    415   IF 21 CLAS  BB     11:53:47 16/ 25  27.00 1344.857   0
+ 77 Larrys Loft    414   IF 21 CLAS  BB     11:53:53 17/ 25  27.06 1344.348   0
+ 78 Larrys Loft    247   IF 21 CLAS  BB     11:54:05 18/ 25  27.18 1343.329   0
+ 79 DEAN LOFT     2332   IF 21 SCH   RC     12:06:09  8/ 16  39.39 1283.123   0
+ 80 Hardluck Loft 2283   IF 21 SCH   BB   H 11:00:17  9/ 12  34.45 1250.672   0
+ 81 RONS LOFT     1330   IF 21 SCH   BCWF H 10:59:19  2/ 11  41.01 1204.638   0
+ 82 LaDuke & Son  15205  AU 21 FOYS  GRIZ H 11:47:48 19/ 25  54.27 1181.834   0
+ 83 LaDuke & Son  2472   IF 21 SCH   BB   H 11:47:49 20/ 25  54.27 1181.796   0
+ 84 LaDuke & Son  15204  AU 21 FOYS  GRIZ H 11:47:53 21/ 25  54.31 1181.506   0
+ 85 Sho-Time Loft 2113   IF 21 SCH   BC   H 11:38:32 12/ 15  57.01 1154.487   0
+ 86 Hardluck Loft 21848  AU 21 ARPU  BB   H 11:17:56 10/ 12  52.24 1153.815   0
+ 87 Larrys Loft    416   IF 21 CLAS  BB   H 12:52:08 19/ 25  01:25 1101.255   0
+ 88 LaDuke & Son  24886  AU 21 FOYS  GRIZ C 12:35:14 22/ 25  01:41  998.188   0
+ 89 Chesterlove   1475   IF 21 SCH   BB     11:54:52  5/  9  01:31  981.256   0
+ 90 LaDuke & Son   160   AU 21 NCC   BB   H 13:15:26 23/ 25  02:22  882.030   0
+ 91 Northcrest Lo 21821  AU 21 ARPU  RED  H 13:01:04  6/  8  02:27  832.708   0
+ 92 LaDuke & Son  1421   IF 21 SCH   GRIZ C 14:40:46 24/ 25  03:47  707.313   0
+ 93 Larrys Loft   21230  IF 21 S     BB     16:36:47 20/ 25  05:10  648.796   0
+ 94 Chesterlove   2508   IF 21 SCH   BB     14:10:39  6/  9  03:47  648.701   0
+ 95 RONS LOFT     1258   IF 21 SCH   GRIZ H 14:25:19  3/ 11  04:07  607.124   0
+ 96 Hardluck Loft 21874  AU 21 ARPU  BB   H 14:48:40 11/ 12  04:23  599.547   0
+ 97 Sho-Time Loft 1310   IF 21 SCH   BC   H 15:53:24 13/ 15  05:11  570.006   0
+ 98 Northcrest Lo 1482   IF 21 CMC   BB   H 15:56:12  7/  8  05:22  544.633   0
+ 99 Chesterlove   1476   IF 21 SCH   BB     16:23:14  7/  9  05:59  487.408   0
+100 LaDuke & Son  1402   IF 21 SCH   GRIZ C 18:02:02 25/ 25  07:08  482.080   0
+101 Chesterlove   1464   IF 21 SCH   BB    -08:28:05  8/  9  13:04  271.273   0
+-------------------------------------------------------------------------------
+No clockings were reported from S&J Mulinio out of 6 entries.

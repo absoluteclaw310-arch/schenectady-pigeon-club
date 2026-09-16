@@ -1,0 +1,79 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         06/02/24-10:01
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD                     Old Bird Race             Flown: 06/01/2024
+Release(A): 07:00  Birds: 85    Lofts: 6                     Station: WESTFIELD
+Weather (Rel)                            (Arr) 
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/12  484   IF 22 SCH   BLCH H 12:44:11 280.545 00.00 1434.521  20
+  2 Hardluck Loft 1491   IF 23 SCH   BBWF H 12:44:13  2/ 12  00.01 1434.410  19
+  3 NORTHCREST /9 5377   IF 22 SCH   BB   H 13:07:19 286.963 15.15 1374.939  18
+  4 LaDuke & So/8   70   AU 23 LADU  BB   H 13:28:45 303.582 16.18 1374.352  17
+  5 LaDuke & Son   280   IF 22 SCH   BB   C 13:28:46  2/  8  16.19 1374.287  16
+  6 LaDuke & Son    62   AU 23 LADU  BBWF H 13:28:49  3/  8  16.22 1374.105  15
+  7 Hardluck Loft 2572   IF 21 SCH   BB   C 12:59:20  3/ 12  15.08 1374.061  14
+  8 LaDuke & Son    91   AU 23 LADU  GRIZ H 13:34:29  4/  8  22.01 1354.407  13
+  9 Bajor Fami/38  504   IF 20 NCC   BC   H 12:45:19 265.522 19.33 1353.273  12
+--------------------------------- Above are 10 percent ------------------------
+ 10 Bajor Family  1362   IF 23 SCH   BB   H 12:45:42  2/ 38  19.56 1351.772  11
+ 11 LaDuke & Son  3240   IF 22 BONA  BC   H 13:38:26  5/  8  25.59 1340.946  10
+ 12 Bajor Family   359   IF 21 NCC   BBWF H 12:52:05  3/ 38  26.19 1327.265   9
+ 13 Hardluck Loft  372   IF 22 SCH   BB   H 13:13:30  4/ 12  29.18 1321.980   8
+ 14 Button Hill/8 1029   IF 23 SCH   BB   H 12:43:44 256.975 28.28 1315.718   7
+ 15 NORTHCREST LO 3694   IF 23 SCH   GRIZ H 13:24:20  2/  9  32.16 1314.059   6
+ 16 Hardluck Loft 5711   IF 22 SCH   BB   H 13:18:21  5/ 12  34.10 1304.982   5
+ 17 Bajor Family  1332   IF 23 SCH   BBWF H 12:59:45  4/ 38  33.59 1299.004   4
+--------------------------------- Above are 20 percent ------------------------
+ 18 Bajor Family  1387   IF 23 SCH   BB   H 12:59:51  5/ 38  34.05 1298.607   3
+ 19 Button Hill L 1090   IF 20 SCH   SIL  H 12:52:06  2/  8  36.49 1284.491   2
+ 20 Bajor Family  1259   IF 20 SCH   BBWF H 13:07:27  6/ 38  41.41 1271.789   1
+ 21 Bajor Family  1252   IF 20 SCH   BC     13:12:06  7/ 38  46.20 1255.891   0
+ 22 Bajor Family  1265   IF 20 SCH   BB   H 13:15:35  8/ 38  49.49 1244.221   0
+ 23 LaDuke & Son    66   AU 23 LADU  GRZ  H 14:12:47  6/  8  01:00 1234.510   0
+ 24 Button Hill L  202   IF 22 SCH   BB   H 13:08:25  3/  8  53.08 1227.609   0
+ 25 NORTHCREST LO 3606   IF 23 SCH   BC   H 13:55:59  3/  9  01:03 1214.092   0
+ 26 Bajor Family   515   IF 20 NCC   BC   H 13:26:29  9/ 38  01:00 1209.136   0
+ 27 Hardluck Loft 2407   IF 22 SCH   BB   H 13:51:03  6/ 12  01:06 1201.191   0
+ 28 NORTHCREST LO 5721   IF 22 SCH   BB   H 14:03:26  4/  9  01:11 1192.722   0
+ 29 NORTHCREST LO 1485   IF 21 CMC   WHTE H 14:04:55  5/  9  01:12 1188.572   0
+ 30 Bajor Family  1327   IF 23 SCH   BB   H 13:51:26 10/ 38  01:25 1135.809   0
+ 31 Bajor Family   540   IF 20 NCC   BC   H 13:52:09 11/ 38  01:26 1133.834   0
+ 32 Bajor Family   376   IF 21 NCC   CHOC H 13:52:10 12/ 38  01:26 1133.802   0
+ 33 Bajor Family   310   IF 21 NCC   BBWF C 13:52:14 13/ 38  01:26 1133.623   0
+ 34 Bajor Family   312   IF 21 NCC   BBWF H 13:59:30 14/ 38  01:33 1113.968   0
+ 35 Bajor Family   517   IF 20 NCC   RED  H 13:59:31 15/ 38  01:33 1113.920   0
+ 36 Hardluck Loft 1280   IF 23 SCH   GRIZ H 14:28:46  7/ 12  01:44 1100.227   0
+ 37 Hardluck Loft 3004   IF 23 SCH   GRIZ H 14:28:49  8/ 12  01:44 1100.133   0
+ 38 NORTHCREST LO 5378   IF 22 SCH   BB   H 14:58:09  6/  9  02:06 1056.238   0
+ 39 Bajor Family  1366   IF 23 SCH   BBWF H 14:31:57 16/ 38  02:06 1033.983   0
+ 40 Bajor Family   150   AU 23 NCC   RED  H 14:36:47 17/ 38  02:11 1023.054   0
+ 41 Bajor Family   513   IF 20 NCC   RCWF H 14:41:17 18/ 38  02:15 1013.074   0
+ 42 Button Hill L 1094   IF 21 SCH   BB   H 14:52:55  4/  8  02:37  956.327   0
+ 43 LaDuke & Son    80   AU 23 LADU  BB   H 16:21:29  7/  8  03:09  951.567   0
+ 44 Hardluck Loft 3597   IF 23 SCH   BB   H 15:40:12  9/ 12  02:56  949.145   0
+ 45 Bajor Family  1317   IF 23 SCH   BB   H 15:17:32 19/ 38  02:51  939.265   0
+ 46 Bajor Family  1380   IF 23 SCH   BBWF H 15:56:09 20/ 38  03:30  871.598   0
+ 47 NORTHCREST LO 3686   IF 23 SCH   REDB H 16:54:40  7/  9  04:02  849.297   0
+ 48 Bajor Family    53   AU 20 NCC   RDWF H 16:24:34 21/ 38  03:58  827.726   0
+ 49 Bajor Family  1296   IF 23 E     BBSP H 16:33:12 22/ 38  04:07  815.267   0
+ 50 Button Hill L 3684   IF 23 SCH   SLV  H 16:23:31  5/  8  04:08  802.593   0
+ 51 Bajor Family  1294   IF 20 SCH   BBWF H 16:44:32 23/ 38  04:18  799.467   0
+ 52 Bajor Family   546   IF 20 NCC   DC   H 16:46:37 24/ 38  04:20  796.634   0
+ 53 Hardluck Loft   47   AU 23 NCC   BC   H 17:47:48 10/ 12  05:03  762.206   0
+ 54 Hardluck Loft 3562   IF 23 SCH   GRIZ C 17:54:37 11/ 12  05:10  754.267   0
+ 55 Button Hill L 3747   IF 23 SCH   GRIZ H 17:27:38  6/  8  05:12  720.596   0
+ 56 Bajor Family   520   IF 20 NCC   BCWF H 17:48:44 25/ 38  05:22  720.352   0
+ 57 NORTHCREST LO   18   AU 23 LADU  WTSP H 19:06:36  8/  9  06:14  695.091   0
+ 58 Bajor Family   363   IF 21 NCC   RED  C 18:15:47 26/ 38  05:50  691.510   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         06/02/24-10:01
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD                     Old Bird Race             Flown: 06/01/2024
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Bajor Family   529   IF 20 NCC   BC     18:43:30 27/ 38  06:17  664.271   0
+ 60 Bajor Family  1284   IF 23 E     DC   H 18:46:52 28/ 38  06:21  661.113   0
+ 61 LaDuke & Son    83   AU 23 LADU  GRZ  H 20:56:03  8/  8  07:39  642.181   0
+-------------------------------------------------------------------------------
+No clockings were reported from Dessingue out of 10 entries.

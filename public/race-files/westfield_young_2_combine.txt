@@ -1,0 +1,50 @@
+WinSpeed-1                       NCC SCH CLUB COMBIN             10/18/23-20:42
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD 23 YOUNG 2           Young Bird Race            Flown: 10/13/2023
+Release(A): 09:00  Birds: 75    Lofts: 10         Station: WESTFIELD 23 YOUNG 2
+Weather (Rel) PARTCLOUDY, SEAST 4, 45 degrees  (Arr) PARTCLOUDY, Nwest 10, 65 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 IRON MOUNTA/3  159   AU 23 CCBR  BB   C 15:35:57 295.182 00.00 1312.036  20
+  2 BAJOR FAML/11 1333   IF 23 SCH   BBWF H 14:57:40 265.150 02.00 1304.657  19
+  3 TOM SIT/8      115   IF 23 NCC   BC   H 15:30:54 287.271 05.34 1293.323  18
+  4 BAJOR FAMLY L 1327   IF 23 SCH   BB   H 15:00:53  2/ 11  05.13 1293.041  17
+  5 BAJOR FAMLY L 1387   IF 23 SCH   BB   H 15:01:06  3/ 11  05.25 1292.307  16
+  6 BAJOR FAMLY L 1385   IF 23 SCH   BBWF H 15:01:13  4/ 11  05.33 1291.853  15
+  7 SHO-TIME/20    503   AU 23 GSC   BB   H 15:43:41 293.281 10.16 1278.662  14
+  8 SHO-TIME        24   AU 23 LAD   BC   H 15:43:42  2/ 20  10.17 1278.609  13
+--------------------------------- Above are 10 percent ------------------------
+  9 SHO-TIME        31   AU 23 LAD   PEN  H 15:43:42  3/ 20  10.17 1278.609  12
+ 10 SHO-TIME        50   AU 23 LAD   BC   H 15:43:44  4/ 20  10.19 1278.503  11
+ 11 BAJOR FAMLY L 1360   IF 23 SCH   BB   H 15:13:18  5/ 11  17.38 1250.056  10
+ 12 TOM SIT        104   IF 23 NCC   SIL  H 15:57:43  2/  8  32.22 1210.333   9
+ 13 TOM SIT        211   IF 23 NCC   SIL  H 15:57:45  3/  8  32.25 1210.202   8
+ 14 BROKEN OAK/12   68   IF 23 NCC        C 16:25:34 292.579 53.05 1155.693   7
+ 15 BROKEN OAK LO   87   IF 23 NCC        C 16:25:43  2/ 12  53.14 1155.304   6
+--------------------------------- Above are 20 percent ------------------------
+ 16 EWA LOFT/2      75   AU 23 NCC   BB   H 16:33:32 295.164 57.35 1145.424   5
+ 17 SHO-TIME      1733   IF 23 SCH   BBSP H 16:34:40  5/ 20  01:01 1135.281   4
+ 18 CHESTER LOV/7 1251   IF 23 SCH   SILV H 16:36:22 278.482 01:22 1073.980   3
+ 19 SHO-TIME      1762   IF 23 SCH   CHOC H 17:13:43  6/ 20  01:40 1045.487   2
+ 20 CHESTER LOVE  1252   IF 23 SCH   BB   H 16:58:41  2/  7  01:45 1023.910   1
+ 21 3 COUSINS L/5  104   AU 23 NCC   BB   H 16:42:42 265.856 01:46 1011.214   0
+ 22 BROKEN OAK LO   65   IF 23 NCC        C 17:29:47  3/ 12  01:57 1010.112   0
+ 23 TOM SIT        118   IF 23 NCC   BB   H 17:23:20  4/  8  01:58 1004.451   0
+ 24 HARDLUCK LO/5 1491   IF 23 SCH   BBWF H 17:13:24 280.250 01:57  999.675   0
+ 25 TOM SIT        150   IF 23 NCC   RC   H 17:28:01  5/  8  02:02  995.201   0
+ 26 HARDLUCK LOFT 3001   IF 23 SCH   CHOC H 17:19:01  2/  5  02:03  988.424   0
+ 27 SHO-TIME         4   AU 23 LAD   GRIZ H-08:45:56  7/ 20  05:25  717.973   0
+ 28 SHO-TIME        35   AU 23 LAD   GRIZ H-08:45:57  8/ 20  05:25  717.956   0
+ 29 SHO-TIME        52   AU 23 LAD   BC   H-08:55:19  9/ 20  05:34  708.722   0
+ 30 CHESTER LOVE  1248   IF 23 SCH   RB   H-09:01:11  3/  7  06:00  667.583   0
+ 31 SHO-TIME      1743   IF 23 SCH   BC   H-09:54:34 10/ 20  06:34  655.404   0
+ 32 3 COUSINS LOF 1329   IF 23 SCH   BC   H-09:01:37  2/  5  06:17  636.935   0
+ 33 CHESTER LOVE  1247   IF 23 SCH   RC   H-10:12:44  4/  7  07:12  608.301   0
+ 34 TOM SIT        148   IF 23 NCC   CHOC H-10:57:25  6/  8  07:45  594.509   0
+ 35 3 COUSINS LOF  107   AU 23 NCC   BB   H-10:52:20  3/  5  08:08  553.506   0
+ 36 CHESTER LOVE  1243   IF 23 SCH   BC   H-13:03:05  5/  7  10:02  502.138   0
+ 37 TOM SIT        107   IF 23 NCC   RC   H=08:57:18  7/  8  17:56  345.751   0
+-------------------------------------------------------------------------------
+No clockings were reported from Northcrest Loft out of 2 entries.

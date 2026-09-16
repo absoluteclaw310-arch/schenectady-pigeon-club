@@ -1,0 +1,81 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/12/21-10:36
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: PENN YANN B                  Young Bird Race            Flown: 09/11/2021
+Release(A): 08:30  Birds: 96    Lofts: 8                     Station: PENN YANN
+Weather (Rel) SUNNY, SSW 9 MPH, 60 degrees  (Arr) SUNNY, SSW 12 MPH, 74 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/16 1068   IF 21 SCH   DC   H 10:56:19 125.938 00.00 1514.737  20
+  2 RONS LOFT/11  2040   IF 21 SCH   BB   H 11:18:08 143.270 01.40 1499.702  19
+  3 Sho-Time L/16 2124   IF 21 SCH   BB   H 11:41:44 163.035 02.17 1496.568  18
+  4 Sho-Time Loft 2013   IF 21 SCH   BC   H 11:41:49  2/ 16  02.23 1495.905  17
+  5 Sho-Time Loft 2597   IF 21 SCH   BB   H 11:41:51  3/ 16  02.25 1495.619  16
+  6 Northcrest /6 2295   IF 21 SCH   BB   H 11:34:24 156.644 02.23 1495.047  15
+  7 Sho-Time Loft 2594   IF 21 SCH   BB   H 11:41:59  4/ 16  02.32 1494.619  14
+  8 Northcrest Lo 2285   IF 21 SCH   BB   H 11:34:56  2/  6  02.56 1490.669  13
+  9 Hardluck L/12 2202   IF 21 SCH   PIED H 11:26:39 149.438 03.01 1488.821  12
+ 10 RONS LOFT     2606   IF 21 SCH   DC   H 11:22:01  2/ 11  05.33 1465.761  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 RONS LOFT     2622   IF 21 SCH   GRIZ H 11:22:02  3/ 11  05.34 1465.619  10
+ 12 Northcrest Lo 2104   IF 21 SCH   BB   H 11:39:44  3/  6  07.44 1452.947   9
+ 13 Hardluck Loft 2815   IF 21 SCH   BC   H 11:32:25  2/ 12  08.47 1441.691   8
+ 14 Hardluck Loft 2817   IF 21 SCH   DC   H 11:32:28  3/ 12  08.50 1441.375   7
+ 15 Hardluck Loft 2133   IF 21 SCH   BC   C 11:32:29  4/ 12  08.51 1441.178   6
+ 16 Hardluck Loft  466   AU 21 CAP   BC   H 11:32:30  5/ 12  08.52 1441.099   5
+ 17 Hardluck Loft 2027   IF 21 SCH   BC   C 11:32:31  6/ 12  08.53 1440.941   4
+ 18 Chesterlov/10 1460   IF 21 SCH   BB     11:31:19 147.672 09.44 1433.415   3
+ 19 RONS LOFT     2303   IF 21 SCH   BC   H 11:26:37  4/ 11  10.09 1427.642   2
+ 20 Sho-Time Loft 2071   IF 21 SCH   BC   H 11:51:01  5/ 16  11.35 1427.430   1
+--------------------------------- Above are 20 percent ------------------------
+ 21 DEAN LOFT/15  35231  AU 21 FOYS  BB     12:38:35 201.326 14.39 1425.415   0
+ 22 Chesterlove   1465   IF 21 SCH   BB     11:34:23  2/ 10  12.48 1409.575   0
+ 23 Button Hill L 1064   IF 21 SCH   BB   H 11:09:51  2/ 16  13.31 1386.506   0
+ 24 Button Hill L 1057   IF 21 SCH   BCWF H 11:09:53  3/ 16  13.33 1386.246   0
+ 25 Button Hill L 1086   IF 21 SCH   RC   H 11:09:55  4/ 16  13.35 1386.043   0
+ 26 Button Hill L 1092   IF 21 SCH   BB   H 11:09:56  5/ 16  13.36 1385.812   0
+ 27 Button Hill L 1100   IF 21 SCH   BC   H 11:10:02  6/ 16  13.42 1384.932   0
+ 28 Larrys Lof/10 2098   IF 21 SCH   DC     12:48:27 201.563 24.15 1372.609   0
+ 29 Larrys Loft    198   AU 21 WESC  RC   H 12:48:37  2/ 10  24.25 1371.725   0
+ 30 Sho-Time Loft 1333   IF 21 SCH   CHOC H 11:59:17  6/ 16  19.51 1370.982   0
+ 31 Sho-Time Loft 2094   IF 21 SCH   BB   H 11:59:24  7/ 16  19.58 1370.283   0
+ 32 Sho-Time Loft 2922   IF 21 SCH   SIL  H 11:59:40  8/ 16  20.13 1368.562   0
+ 33 Button Hill L 1082   IF 21 SCH   BB   H 11:13:42  7/ 16  17.22 1353.969   0
+ 34 Sho-Time Loft 2023   IF 21 SCH   BB   H 12:04:26  9/ 16  25.00 1338.047   0
+ 35 Sho-Time Loft    2   AU 21 NCC   BB   H 12:04:28 10/ 16  25.02 1337.870   0
+ 36 Sho-Time Loft 2591   IF 21 SCH   SIL  H 12:04:29 11/ 16  25.03 1337.766   0
+ 37 Sho-Time Loft 2388   IF 21 SCH   BB   H 12:11:05 12/ 16  31.39 1297.841   0
+ 38 Sho-Time Loft 6129   IF 21 SCH   BB   H 12:11:06 13/ 16  31.40 1297.744   0
+ 39 Sho-Time Loft 30274  AU 21 FOYS  BB   H 12:11:07 14/ 16  31.41 1297.626   0
+ 40 Sho-Time Loft 2117   IF 21 SCH   BB   H 12:11:09 15/ 16  31.43 1297.460   0
+ 41 Sho-Time Loft 1338   IF 21 SCH   BB   H 12:11:19 16/ 16  31.53 1296.444   0
+ 42 Button Hill L 1065   IF 21 SCH   BC   H 11:21:15  8/ 16  24.55 1294.315   0
+ 43 DEAN LOFT     21201  IF 21 S     BC   H 13:07:32  2/ 15  43.36 1276.727   0
+ 44 Northcrest Lo 2286   IF 21 SCH   BB   H 12:14:51  4/  6  42.50 1226.116   0
+ 45 DEAN LOFT      408   IF 21 CLAS  BC   H 13:24:17  3/ 15  01:00 1204.059   0
+ 46 DEAN LOFT     21216  IF 21 S     BC   H 13:24:17  4/ 15  01:00 1204.059   0
+ 47 DEAN LOFT     1491   IF 21 CMC   BB   H 13:30:03  5/ 15  01:06 1180.918   0
+ 48 Button Hill L 15222  AU 21 FOYS  CHOC H 11:37:53  9/ 16  41.34 1179.635   0
+ 49 Hardluck Loft 2229   IF 21 SCH   BC   H 12:15:24  7/ 12  51.46 1166.842   0
+ 50 Hardluck Loft 2812   IF 21 SCH   DC   H 12:19:43  8/ 12  56.05 1144.858   0
+ 51 DEAN LOFT      405   IF 21 CLAS  BB   H 13:42:38  6/ 15  01:18 1133.386   0
+ 52 RONS LOFT     2358   IF 21 SCH   BC   H 12:14:37  5/ 11  58.09 1122.584   0
+ 53 DEAN LOFT     30289  AU 21 FOYS  BC   H 13:46:18  7/ 15  01:22 1120.248   0
+ 54 RONS LOFT     2367   IF 21 SCH   RCWF H 12:15:22  6/ 11  58.54 1118.832   0
+ 55 Hardluck Loft  216   AU 21 NCC   BCWF H 12:32:26  9/ 12  01:08 1084.809   0
+ 56 Larrys Loft   3286   IF 21 VPCA  BC     14:27:41  3/ 10  02:03  991.802   0
+ 57 Chesterlove   1468   IF 21 SCH   BB     13:48:44  3/ 10  02:27  815.422   0
+ 58 RONS LOFT     2259   IF 21 SCH   GRIZ H 14:21:01  7/ 11  03:04  718.335   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/12/21-10:36
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: PENN YANN B                  Young Bird Race            Flown: 09/11/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Hardluck Loft 2035   IF 21 SCH   BC   H 14:59:40 10/ 12  03:36  674.962   0
+ 60 Hardluck Loft 2818   IF 21 SCH   DC   H 15:12:26 11/ 12  03:48  653.528   0
+ 61 Larrys Loft   30279  AU 21 FOYS  BB     17:34:32  4/ 10  05:10  651.477   0
+ 62 Chesterlove   2378   IF 21 SCH   BB     17:59:50  4/ 10  06:38  456.102   0
+ 63 Chesterlove   1471   IF 21 SCH   BB    -07:44:00  5/ 10  11:22  304.335   0
+ 64 Chesterlove   1474   IF 21 SCH   BB    -08:27:51  6/ 10  12:06  289.472   0
+ 65 Chesterlove   1470   IF 21 SCH   BB    -09:26:51  7/ 10  13:05  271.623   0

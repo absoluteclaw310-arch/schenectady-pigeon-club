@@ -1,0 +1,95 @@
+WinSpeed-2                      NCC SCH CLUB COMBINE             10/24/23-22:29
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                    Young Birds
+
+Average speed includes: Hens & Cocks   A Releases
+Calculated on Short & Middle & Long Distance Races
+There are 15 Lofts Competing.  There are 4 races that meet the criteria
+ 
+ 1. EWA LOFT             Average speed:  1096.479 YPM         ToWin:  00:00:00
+     4 races.            Total distance: 1149.371 Miles  Total time:  30:44:54
+    -  668   IF 23 NCC   09/16/2023 DANSVILLE NY 23    199.497 MI  1302.114 YPM
+    - 3728   IF 23 SCH   09/30/2023 WESTFIELD 23 YOUNG 295.164 MI   784.804 YPM
+    -   75   AU 23 NCC   10/13/2023 WESTFIELD 23 YOUNG 295.164 MI  1145.424 YPM
+    - 3603   IF 23 SCH   10/23/2023 ASHTABULA OH 23 CL 359.547 MI  1376.305 YPM
+ 
+ 2. SHO-TIME             Average speed:  1076.959 YPM         ToWin:  00:33:14
+     4 races.            Total distance: 1142.544 Miles  Total time:  31:07:11
+    - 1745   IF 23 SCH   09/16/2023 DANSVILLE NY 23    196.381 MI  1318.779 YPM
+    -   49   AU 23 LAD   09/30/2023 WESTFIELD 23 YOUNG 293.281 MI   740.956 YPM
+    -  503   AU 23 GSC   10/13/2023 WESTFIELD 23 YOUNG 293.281 MI  1278.662 YPM
+    -   24   AU 23 LAD   10/23/2023 ASHTABULA OH 23 CL 359.601 MI  1253.809 YPM
+ 
+ 3. HARDLUCK LOFT        Average speed:  1025.610 YPM         ToWin:  02:01:03
+     4 races.            Total distance: 1091.525 Miles  Total time:  31:13:07
+    - 3642   IF 23 SCH   09/16/2023 DANSVILLE NY 23    182.914 MI  1493.526 YPM
+    - 3729   IF 23 SCH   09/30/2023 WESTFIELD 23 YOUNG 280.250 MI   690.715 YPM
+    - 1491   IF 23 SCH   10/13/2023 WESTFIELD 23 YOUNG 280.250 MI   999.675 YPM
+    - 1280   IF 23 SCH   10/23/2023 ASHTABULA OH 23 CL 348.111 MI  1361.306 YPM
+ 
+ 4. CHESTER LOVE         Average speed:   945.485 YPM         ToWin:  04:37:58
+     4 races.            Total distance: 1084.433 Miles  Total time:  33:38:39
+    - 3779   IF 23 SCH   09/16/2023 DANSVILLE NY 23    181.148 MI  1489.712 YPM
+    - 1252   IF 23 SCH   09/30/2023 WESTFIELD 23 YOUNG 278.482 MI   543.762 YPM
+    - 1251   IF 23 SCH   10/13/2023 WESTFIELD 23 YOUNG 278.482 MI  1073.980 YPM
+    - 1245   IF 23 SCH   10/23/2023 ASHTABULA OH 23 CL 346.321 MI  1363.894 YPM
+ 
+ -- TOM SIT              Average speed:  1372.377 YPM
+     3 races.            Total distance:  830.457 Miles  Total time:  17:45:01
+    -  148   IF 23 NCC   09/16/2023 DANSVILLE NY 23    194.640 MI  1478.245 YPM
+    -  115   IF 23 NCC   10/13/2023 WESTFIELD 23 YOUNG 287.271 MI  1293.323 YPM
+    -  104   IF 23 NCC   10/23/2023 ASHTABULA OH 23 CL 348.546 MI  1386.779 YPM
+ 
+ -- BROKEN OAK LOFT      Average speed:  1226.844 YPM
+     3 races.            Total distance:  846.418 Miles  Total time:  20:14:15
+    - 1016   IF 23 SCH   09/16/2023 DANSVILLE NY 23    197.135 MI  1365.172 YPM
+    -   68   IF 23 NCC   10/13/2023 WESTFIELD 23 YOUNG 292.579 MI  1155.693 YPM
+    -   87   IF 23 NCC   10/23/2023 ASHTABULA OH 23 CL 356.704 MI  1220.132 YPM
+ 
+ -- IRON MOUNTAIN        Average speed:   930.820 YPM
+     3 races.            Total distance:  854.070 Miles  Total time:  26:54:53
+    - 3783   IF 23 SCH   09/16/2023 DANSVILLE NY 23    200.667 MI   866.011 YPM
+    -  159   AU 23 CCBR  10/13/2023 WESTFIELD 23 YOUNG 295.182 MI  1312.036 YPM
+    -  339   AU 23 IMT   10/23/2023 ASHTABULA OH 23 CL 358.221 MI   777.302 YPM
+ 
+ -- BAJOR FAMLY LOFT     Average speed:   922.230 YPM
+     3 races.            Total distance:  699.639 Miles  Total time:  22:15:12
+    - 1381   IF 23 SCH   09/16/2023 DANSVILLE NY 23    169.338 MI  1229.019 YPM
+    - 1362   IF 23 SCH   09/30/2023 WESTFIELD 23 YOUNG 265.150 MI   634.906 YPM
+    - 1333   IF 23 SCH   10/13/2023 WESTFIELD 23 YOUNG 265.150 MI  1304.657 YPM
+ 
+ -- BUTTON HILL LOFT     Average speed:  1351.647 YPM
+     2 races.            Total distance:  483.509 Miles  Total time:  10:29:35
+    - 3566   IF 23 SCH   09/16/2023 DANSVILLE NY 23    159.393 MI  1433.107 YPM
+    - 1029   IF 23 SCH   10/23/2023 ASHTABULA OH 23 CL 324.116 MI  1314.891 YPM
+ 
+ -- 3 COUSINS LOFT       Average speed:  1114.311 YPM
+     2 races.            Total distance:  435.725 Miles  Total time:  11:28:12
+    - 1329   IF 23 SCH   09/16/2023 DANSVILLE NY 23    169.869 MI  1325.873 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    -  104   AU 23 NCC   10/13/2023 WESTFIELD 23 YOUNG 265.856 MI  1011.214 YPM
+ 
+ -- Northcrest Loft      Average speed:  1028.897 YPM
+     2 races.            Total distance:  475.566 Miles  Total time:  13:33:29
+    -   38   AU 23 NCC   09/16/2023 DANSVILLE NY 23    189.215 MI  1379.013 YPM
+    - 3606   IF 23 SCH   09/30/2023 WESTFIELD 23 YOUNG 286.352 MI   881.083 YPM
+ 
+ -- CRABAPPLE  LOFT      Average speed:   796.347 YPM
+     2 races.            Total distance:  462.304 Miles  Total time:  17:01:44
+    -  213   AU 23 NCC   09/16/2023 DANSVILLE NY 23    184.383 MI  1501.687 YPM
+    -  254   AU 23 NCC   09/30/2023 WESTFIELD 23 YOUNG 277.921 MI   607.150 YPM
+ 
+ -- BONZS LOFT           Average speed:   662.020 YPM
+     2 races.            Total distance:  500.239 Miles  Total time:  22:09:54
+    -  614   IF 23 NCC   09/16/2023 DANSVILLE NY 23    202.549 MI  1189.015 YPM
+    -  635   IF 23 NCC   09/30/2023 WESTFIELD 23 YOUNG 297.690 MI   508.633 YPM
+ 
+ -- RONS LOFT            Average speed:  1474.242 YPM
+     1 races.            Total distance:  177.461 Miles  Total time:   3:31:52
+    - 3602   IF 23 SCH   09/16/2023 DANSVILLE NY 23    177.461 MI  1474.242 YPM
+ 
+ -- Dessingue Loft       Average speed:  1333.917 YPM
+     1 races.            Total distance:  373.403 Miles  Total time:   8:12:41
+    - 3733   IF 23 SCH   10/23/2023 ASHTABULA OH 23 CL 373.403 MI  1333.917 YPM

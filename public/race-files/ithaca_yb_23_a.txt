@@ -1,0 +1,113 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/28/23-18:01
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ITHACA A                     Young Bird Race            Flown: 08/27/2023
+Release(A): 09:00  Birds: 135   Lofts: 9                      Station: ITHACA A
+Weather (Rel) PT CLOUDY, NNW 5MPH, 55 degrees  (Arr) PTLY CLOUD, N 5MPH, 68 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time L/25   91   AU 23 NCC   BC   H 11:50:00 136.086 00.00 1408.880  20
+  2 Sho-Time Loft 4534   IF 23 BON   SBB  H 11:50:05  2/ 25  00.05 1408.079  19
+  3 Sho-Time Loft 1741   IF 23 SCH   BB   H 11:50:07  3/ 25  00.07 1407.817  18
+  4 Sho-Time Loft 1750   IF 23 SCH   BB   H 11:50:08  4/ 25  00.08 1407.721  17
+  5 Sho-Time Loft 1736   IF 23 SCH   BB   H 11:50:09  5/ 25  00.09 1407.583  16
+  6 Sho-Time Loft   48   AU 23 LAD   BB   H 11:50:20  6/ 25  00.19 1406.123  15
+  7 Sho-Time Loft 1720   IF 23 SCH   BC   H 11:50:29  7/ 25  00.28 1404.886  14
+  8 Sho-Time Loft 1704   IF 23 SCH   BB   H 11:50:33  8/ 25  00.33 1404.268  13
+  9 Sho-Time Loft 1739   IF 23 SCH   BC   H 11:50:40  9/ 25  00.40 1403.295  12
+ 10 Sho-Time Loft  705   IF 23 NCC   BC   H 11:50:43 10/ 25  00.43 1402.897  11
+ 11 Sho-Time Loft 1728   IF 23 SCH   BBWF H 11:50:58 11/ 25  00.58 1400.887  10
+ 12 Rons Loft/18  3675   IF 23 SCH   BB   H 11:28:19 117.368 01.42 1392.712   9
+ 13 Rons Loft     3646   IF 23 SCH   BB   H 11:28:20  2/ 18  01.43 1392.556   8
+ 14 Rons Loft     3793   IF 23 SCH   BC   H 11:28:22  3/ 18  01.45 1392.243   7
+--------------------------------- Above are 10 percent ------------------------
+ 15 Rons Loft     3676   IF 23 SCH   BC   H 11:28:25  4/ 18  01.48 1391.743   6
+ 16 Rons Loft     3601   IF 23 SCH   BLCK H 11:28:27  5/ 18  01.50 1391.446   5
+ 17 HardLuck L/25 3547   IF 23 SCH   BB   H 11:38:34 125.240 02.07 1389.965   4
+ 18 HardLuck Loft   47   AU 23 NCC   BC   H 11:38:36  2/ 25  02.09 1389.760   3
+ 19 HardLuck Loft 1279   IF 23 SCH   BB   H 11:38:39  3/ 25  02.12 1389.322   2
+ 20 Northcrest/12   18   AU 23 LADU  WTSP H 11:44:23 129.760 02.17 1389.231   1
+ 21 HardLuck Loft 3551   IF 23 SCH   BC   H 11:38:41  4/ 25  02.14 1389.030   0
+ 22 HardLuck Loft 1284   IF 23 SCH   BC   H 11:38:43  5/ 25  02.15 1388.782   0
+ 23 HardLuck Loft 1276   IF 23 SCH   BC   H 11:38:43  6/ 25  02.16 1388.695   0
+ 24 HardLuck Loft   46   AU 23 NCC   BC   H 11:38:44  7/ 25  02.17 1388.520   0
+ 25 HardLuck Loft  759   IF 23 NCC   BB   H 11:38:46  8/ 25  02.19 1388.243   0
+ 26 HardLuck Loft 3001   IF 23 SCH   CHOC H 11:38:47  9/ 25  02.20 1388.170   0
+ 27 HardLuck Loft 3742   IF 23 SCH   BCPD H 11:38:49 10/ 25  02.22 1387.879   0
+--------------------------------- Above are 20 percent ------------------------
+ 28 Northcrest Lo 3686   IF 23 SCH   REDB H 11:44:35  2/ 12  02.29 1387.529   0
+ 29 HardLuck Loft 3596   IF 23 SCH   BB   H 11:38:53 11/ 25  02.26 1387.282   0
+ 30 HardLuck Loft 3002   IF 23 SCH   BB   H 11:38:56 12/ 25  02.29 1386.816   0
+ 31 HardLuck Loft 1275   IF 23 SCH   BC   H 11:38:59 13/ 25  02.32 1386.395   0
+ 32 HardLuck Loft 1277   IF 23 SCH   BB   H 11:39:02 14/ 25  02.34 1386.017   0
+ 33 Sho-Time Loft   49   AU 23 LAD   BB   H 11:53:54 12/ 25  03.53 1377.297   0
+ 34 Rons Loft     3773   IF 23 SCH   DCK  H 11:34:28  6/ 18  07.51 1337.249   0
+ 35 Chesterlov/12 3779   IF 23 SCH   BC   H 11:44:44 123.435 10.32 1318.662   0
+ 36 HardLuck Loft 3597   IF 23 SCH   BB   H 11:47:40 15/ 25  11.13 1314.597   0
+ 37 Northcrest Lo 3694   IF 23 SCH   GRIZ H 11:54:48  3/ 12  12.42 1306.498   0
+ 38 Northcrest Lo 3696   IF 23 SCH   BB   H 11:54:58  4/ 12  12.52 1305.191   0
+ 39 Sho-Time Loft  503   AU 23 GSC   BB   H 12:08:15 13/ 25  18.14 1272.308   0
+ 40 Sho-Time Loft 1723   IF 23 SCH   BB   H 12:08:28 14/ 25  18.28 1270.744   0
+ 41 Sho-Time Loft   27   AU 23 LAD   SBB  H 12:08:40 15/ 25  18.40 1269.476   0
+ 42 Northcrest Lo 3691   IF 23 SCH   BB   H 12:00:01  5/ 12  17.55 1268.555   0
+ 43 Northcrest Lo   37   AU 23 NCC   BB   H 12:00:25  6/ 12  18.19 1265.778   0
+ 44 TNT LOFT/10   3506   IF 23 SCH   DC   H 11:51:12 123.125 17.24 1265.671   0
+ 45 Rons Loft     3567   IF 23 SCH   BB   H 11:43:59  7/ 18  17.22 1259.645   0
+ 46 Rons Loft     3536   IF 23 SCH   BC   H 11:44:11  8/ 18  17.34 1258.060   0
+ 47 Sho-Time Loft 1721   IF 23 SCH   BC   H 12:13:49 16/ 25  23.49 1235.723   0
+ 48 Sho-Time Loft 1701   IF 23 SCH   BB   H 12:13:51 17/ 25  23.51 1235.468   0
+ 49 Rons Loft     3323   IF 23 SCH   BC   H 11:48:42  9/ 18  22.05 1224.355   0
+ 50 Chesterlove   1246   IF 23 SCH   BCWF H 11:57:38  2/ 12  23.26 1222.928   0
+ 51 HardLuck Loft  760   IF 23 NCC   BC   H 12:00:48 16/ 25  24.21 1219.108   0
+ 52 HardLuck Loft 1491   IF 23 SCH   BBWF H 12:01:53 17/ 25  25.26 1211.792   0
+ 53 HardLuck Loft   48   AU 23 NCC   BC   H 12:14:09 18/ 25  37.42 1135.264   0
+ 54 HardLuck Loft  754   IF 23 SCH   BB   H 12:14:13 19/ 25  37.46 1134.913   0
+ 55 Chesterlove   1252   IF 23 SCH   BB   H 12:15:32  3/ 12  41.21 1110.924   0
+ 56 Chesterlove   1267   IF 23 SCH   BCWF H 12:15:32  4/ 12  41.21 1110.924   0
+ 57 Chesterlove   3710   IF 23 SCH   BBWF H 12:15:34  5/ 12  41.23 1110.735   0
+ 58 Sho-Time Loft 1729   IF 23 SCH   BB   H 12:35:57 18/ 25  45.57 1109.031   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/28/23-18:01
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ITHACA A                     Young Bird Race            Flown: 08/27/2023
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 HardLuck Loft 3610   IF 23 SCH   BC   H 12:20:02 20/ 25  43.35 1101.857   0
+ 60 Chesterlove   3709   IF 23 SCH   BC   H 12:18:18  6/ 12  44.07 1095.454   0
+ 61 Northcrest Lo 3688   IF 23 SCH   BCWF H 12:30:08  7/ 12  48.02 1086.824   0
+ 62 Northcrest Lo 1074   IF 23 SCH   RC   H 12:30:18  8/ 12  48.12 1085.928   0
+ 63 Chesterlove   1242   IF 23 SCH   BC   H 12:20:36  7/ 12  46.25 1082.859   0
+ 64 Sho-Time Loft 1710   IF 23 SCH   BB   H 12:41:58 19/ 25  51.58 1078.988   0
+ 65 Sho-Time Loft  370   IF 23 CMC   BB   H 12:42:03 20/ 25  52.03 1078.616   0
+ 66 HardLuck Loft 3635   IF 23 SCH   BBWF H 12:25:07 21/ 25  48.40 1074.570   0
+ 67 Rons Loft     3794   IF 23 SCH   WGRZ H 12:13:49 10/ 18  47.12 1065.777   0
+ 68 Chesterlove   3701   IF 23 SCH   BC   H 12:23:51  8/ 12  49.40 1065.622   0
+ 69 Northcrest Lo 3685   IF 23 SCH   RED  H 12:35:20  9/ 12  53.14 1060.530   0
+ 70 TNT LOFT      3703   IF 23 SCH   DC   H 12:24:27  2/ 10  50.38 1059.915   0
+ 71 Button Hil/14 3528   IF 23 SCH   BBWF H 11:49:42 100.976 43.34 1047.172   0
+ 72 TNT LOFT      3760   IF 23 SCH   BB   H 12:33:15  3/ 10  59.26 1016.137   0
+ 73 Rons Loft     3774   IF 23 SCH   VELV H 12:25:01 11/ 18  58.24 1007.538   0
+ 74 Button Hill L 1044   IF 23 SCH   BB   H 11:57:07  2/ 14  50.58 1003.353   0
+ 75 Sho-Time Loft   15   IF 23 SCHO  BC   H 13:01:16 21/ 25  01:11  992.720   0
+ 76 Button Hill L 1033   IF 23 SCH   BC   H 12:12:38  3/ 14  01:06  922.504   0
+ 77 Button Hill L 3656   IF 23 SCH   BC   H 12:12:39  4/ 14  01:06  922.472   0
+ 78 Button Hill L   28   AU 23 NCC   BB   H 12:12:59  5/ 14  01:06  920.862   0
+ 79 Northcrest Lo 1054   IF 23 SCH   BB   H 13:09:49 10/ 12  01:27  914.182   0
+ 80 Button Hill L 3652   IF 23 SCH   ALM  H 12:14:46  6/ 14  01:08  912.415   0
+ 81 HardLuck Loft 1271   IF 23 SCH   BB   H 13:03:04 22/ 25  01:26  906.829   0
+ 82 Rons Loft     3326   IF 23 SCH   BB   H 12:51:21 12/ 18  01:24  892.877   0
+ 83 Button Hill L 3314   IF 23 SCH   ALM  H 12:20:50  7/ 14  01:14  884.840   0
+ 84 Northcrest Lo 3692   IF 23 SCH   BCWF H 13:21:21 11/ 12  01:39  873.834   0
+ 85 Button Hill L 1008   IF 23 SCH   BB   H 12:39:54  8/ 14  01:33  808.173   0
+ 86 Button Hill L 1018   IF 23 SCH   BB   H 12:39:59  9/ 14  01:33  807.855   0
+ 87 Rons Loft     3325   IF 23 SCH   BB   H 13:27:33 13/ 18  02:00  772.035   0
+ 88 Sho-Time Loft 1748   IF 23 SCH   BC   H 14:10:50 22/ 25  02:20  770.519   0
+ 89 Rons Loft     3520   IF 23 SCH   SILV H 13:29:21 14/ 18  02:02  766.905   0
+ 90 Sho-Time Loft   24   AU 23 LAD   BC   H 14:22:03 23/ 25  02:32  743.703   0
+ 91 HardLuck Loft 3638   IF 23 SCH   BB   H 15:12:36 23/ 25  03:36  591.559   0
+ 92 Sho-Time Loft  371   IF 23 CMC        H 16:26:24 24/ 25  04:36  536.537   0
+ 93 Sho-Time Loft  725   IF 23 NCC   BC   H 17:15:49 25/ 25  05:25  483.066   0
+ 94 Northcrest Lo   49   AU 23 NCC   BB   H-07:44:12 12/ 12  10:27  289.375   0
+-------------------------------------------------------------------------------
+No clockings were reported from DESSINGUE JR. out of 10 entries.
+No clockings were reported from Dessingue out of 9 entries.

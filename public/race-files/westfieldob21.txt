@@ -1,0 +1,177 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/16/21-16:22
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD NY                  Old Bird Race             Flown: 05/15/2021
+Release(A): 06:35  Birds: 199   Lofts: 10                 Station: WESTFIELD NY
+Weather (Rel) CLEAR, SW 2 MPH, 50 degrees  (Arr) CLEAR, SW 8 MPH, 70 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/11 1919   IF 20 SCH   BB   H 11:37:12 257.334 00.00 1498.694  20
+  2 Hardluck L/20 1930   IF 18 SCH   BB   C 12:06:32 280.910 01.39 1491.223  19
+  3 Hardluck Loft  225   IF 19 SCH   BBWF C 12:06:37  2/ 20  01.44 1490.856  18
+  4 Kazik/24      1537   IF 20 SCH   SIL    12:09:58 283.678 01.49 1490.514  17
+  5 Hardluck Loft  567   IF 19 SCH   BC   C 12:06:46  3/ 20  01.53 1490.144  16
+  6 Sho-Time L/25  419   IF 20 SCH   BC   H 12:22:54 293.937 02.43 1486.977  15
+  7 Sho-Time Loft  733   IF 19 SCH   BBSP H 12:22:56  2/ 25  02.45 1486.820  14
+  8 Hardluck Loft  244   IF 19 SCH   BB   C 12:07:38  4/ 20  02.45 1486.254  13
+  9 LaDuke & S/12 34472  AU 20 AA    SPL  C 12:37:02 303.927 05.07 1477.486  12
+ 10 Hardluck Loft  181   IF 19 SCH   BB   C 12:09:54  5/ 20  05.01 1476.174  11
+ 11 Button Hill L 1087   IF 20 SCH   BC   H 11:42:16  2/ 11  05.04 1473.917  10
+ 12 Chesterlov/25  426   IF 19 SCH   BC   H 12:11:05 279.144 08.16 1461.819   9
+ 13 Button Hill L 1090   IF 20 SCH   SIL  H 11:45:53  3/ 11  08.41 1456.818   8
+ 14 Chesterlove   1455   F  20 SCH   BLBR C 12:15:43  2/ 25  12.54 1441.940   7
+ 15 Hardluck Loft  243   IF 19 SCH   BB   C 12:18:49  6/ 20  13.56 1437.955   6
+ 16 Broken Oak/24  195   AU 20 EWA        C 12:34:12 293.284 14.46 1437.027   5
+ 17 Bajor Fami/24 1294   IF 20 SCH   BBWF H 12:03:45 265.851 16.32 1423.261   4
+ 18 Hardluck Loft   71   IF 20 SCH   BC   C 12:22:39  7/ 20  17.46 1422.100   3
+ 19 Kazik          570   AU 19 UTK   BB     12:28:02  2/ 24  19.53 1414.237   2
+ 20 Kazik         1626   IF 19 SCH   BB   H 12:28:22  3/ 24  20.13 1412.903   1
+--------------------------------- Above are 10 percent ------------------------
+ 21 Chesterlove   1488   F  20 SCH   BCWF C 12:23:10  3/ 25  20.21 1411.086   0
+ 22 Chesterlove   1478   F  20 SCH   BLCK C 12:24:04  4/ 25  21.15 1407.448   0
+ 23 Chesterlove   1477   IF 20 SCH   CHOC   12:24:08  5/ 25  21.19 1407.179   0
+ 24 LaDuke & Son  34486  AU 20 AA    BCWF H 12:55:25  2/ 12  23.30 1406.070   0
+ 25 Sho-Time Loft  163   IF 20 SCH   PEN  H 12:43:23  3/ 25  23.11 1404.323   0
+ 26 LaDuke & Son   755   IF 20 SCH   DC   C 12:56:04  3/ 12  24.09 1403.696   0
+ 27 LaDuke & Son  34505  AU 20 AA    RC   H 12:56:06  4/ 12  24.12 1403.518   0
+ 28 Sho-Time Loft  869   IF 18 SCH   BCSP C 12:43:36  4/ 25  23.25 1403.459   0
+ 29 Kazik         1635   IF 19 SCH   SIL  H 12:31:38  4/ 24  23.29 1399.961   0
+ 30 Hardluck Loft 2682   AU 19 BMM   BB   C 12:28:29  8/ 20  23.36 1398.612   0
+ 31 Broken Oak Lo  170   IF 20 PJ         C 12:44:13  2/ 24  24.47 1398.041   0
+ 32 Broken Oak Lo 1026   IF 20 SCH        C 12:44:20  3/ 24  24.54 1397.599   0
+ 33 Chesterlove    177   IF 19 SCH        C 12:28:05  6/ 25  25.16 1391.437   0
+ 34 Kazik          603   IF 18 SCH     BC C 12:34:29  5/ 24  26.20 1388.862   0
+ 35 Broken Oak Lo 1036   IF 20 SCH        C 12:46:59  4/ 24  27.33 1387.643   0
+ 36 Broken Oak Lo  181   IF 20 PJ         C 12:47:04  5/ 24  27.38 1387.332   0
+ 37 Bajor Family  1288   IF 20 SCH   SIL  H 12:12:31  2/ 24  25.18 1386.293   0
+ 38 Sho-Time Loft  526   IF 20 SCH   RC   H 12:48:22  5/ 25  28.11 1385.567   0
+ 39 Kazik          428   IF 19 SCH   BB   H 12:35:44  6/ 24  27.35 1384.049   0
+ 40 Broken Oak Lo  942   IF 19 SCH        C 12:48:06  6/ 24  28.40 1383.490   0
+--------------------------------- Above are 20 percent ------------------------
+ 41 Kazik         1664   IF 19 SCH   CHSP H 12:36:02  7/ 24  27.53 1382.899   0
+ 42 Bajor Family   959   IF 20 NWJ   BCWF H 12:13:25  3/ 24  26.12 1382.607   0
+ 43 Hardluck Loft 1807   IF 20 SCH   GRIZ C 12:34:05  9/ 20  29.12 1376.814   0
+ 44 Bajor Family  1265   IF 20 SCH   BB   H 12:15:49  4/ 24  28.36 1372.871   0
+ 45 Bajor Family   513   IF 20 NCC   RCWF H 12:16:42  5/ 24  29.29 1369.322   0
+ 46 Broken Oak Lo 1028   IF 20 SCH        C 12:53:01  7/ 24  33.35 1365.495   0
+ 47 Chesterlove    214   IF 15 EMP    H   C 12:35:39  7/ 25  32.50 1362.243   0
+ 48 LaDuke & Son  34471  AU 20 AA    SPL  C 13:08:07  5/ 12  36.12 1360.641   0
+ 49 Chesterlove   1489   F  20 SCH   BLCK C 12:36:37  8/ 25  33.48 1358.602   0
+ 50 Sho-Time Loft 1918   IF 20 SCH   RC   H 12:56:08  6/ 25  35.56 1357.338   0
+ 51 Hardluck Loft 1824   IF 20 SCH   RC   C 12:39:48 10/ 20  34.55 1355.195   0
+ 52 Hardluck Loft  762   IF 20 SCH   WHTE C 12:40:10 11/ 20  35.17 1353.859   0
+ 53 Chesterlove    191   IF 19 SCH        C 12:38:07  9/ 25  35.18 1352.990   0
+ 54 Chesterlove   1753   IF 19 SCH   BB   H 12:38:34 10/ 25  35.45 1351.315   0
+ 55 Chesterlove    152   IF 17 EMP        C 12:38:54 11/ 25  36.05 1350.077   0
+ 56 Hardluck Loft  965   IF 17 SCH   RC   H 12:43:54 12/ 20  39.01 1340.170   0
+ 57 Button Hill L 1091   IF 20 SCH   RC   H 12:13:09  4/ 11  35.57 1339.337   0
+ 58 Kazik         1536   IF 20 SCH   SIL    12:48:01  8/ 24  39.52 1338.473   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/16/21-16:22
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD NY                  Old Bird Race             Flown: 05/15/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 ERGLIS/25      185   IF 17 NHF   BC   H 13:10:58 300.695 42.51 1336.499   0
+ 60 RONS LOFT/9     21   IF 20 SCH   RC   H 12:36:15 274.228 39.12 1336.009   0
+ 61 Chesterlove    286   IF 16 EMP    H   C 12:43:18 12/ 25  40.29 1333.948   0
+ 62 Sho-Time Loft  113   IF 19 SCH   BC   H 13:04:48  7/ 25  44.37 1327.120   0
+ 63 Broken Oak Lo 1970   IF 20 SCH          13:04:12  8/ 24  44.46 1326.259   0
+ 64 Hardluck Loft 1933   IF 18 SCH   SIL  C 12:48:03 13/ 20  43.10 1325.238   0
+ 65 ERGLIS         410   IF 19 SCH   BB   H 13:15:55  2/ 25  47.48 1319.960   0
+ 66 Sho-Time Loft   58   IF 19 SCH   BBWF H 13:09:50  8/ 25  49.39 1310.214   0
+ 67 Broken Oak Lo  197   IF 20 PJ         C 13:09:38  9/ 24  50.12 1307.999   0
+ 68 RONS LOFT      248   IF 20 SCH   DC   H 12:45:02  2/  9  47.59 1304.321   0
+ 69 LaDuke & Son  34504  AU 20 AA    GRIZ C 13:26:28  6/ 12  54.33 1299.984   0
+ 70 LaDuke & Son  34498  AU 20 AA    BC   H 13:27:28  7/ 12  55.33 1296.817   0
+ 71 Bajor Family  1282   IF 20 SCH   BB   H 12:36:11  6/ 24  48.58 1295.456   0
+ 72 Bajor Family   528   IF 20 NCC   BC   H 12:36:12  7/ 24  48.59 1295.396   0
+ 73 Bajor Family  1268   IF 20 SCH   BB   H 12:36:15  8/ 24  49.02 1295.217   0
+ 74 Hardluck Loft   99   IF 19 SCH   SISP H 12:56:45 14/ 20  51.52 1295.054   0
+ 75 Kazik          227   IF 20 SCH   BC     13:00:40  9/ 24  52.31 1294.570   0
+ 76 Broken Oak Lo 1705   IF 20 SCH        C 13:14:53 10/ 24  55.27 1290.826   0
+ 77 Bajor Family   143   IF 18 SCH   BB   C 12:38:55  9/ 24  51.42 1285.726   0
+ 78 Bajor Family   536   IF 20 NCC   BB   H 12:39:38 10/ 24  52.25 1283.199   0
+ 79 Bajor Family  1296   IF 20 SCH   BSPL H 12:39:43 11/ 24  52.30 1282.906   0
+ 80 Kazik           54   IF 20 SCH   BC     13:05:02 10/ 24  56.53 1280.077   0
+ 81 RONS LOFT      354   IF 20 FOYS  SBB  H 12:53:25  3/  9  56.23 1275.380   0
+ 82 Broken Oak Lo 1971   IF 20 SCH        C 13:20:36 11/ 24  01:01 1272.633   0
+ 83 Hardluck Loft 1860   IF 20 SCH   BC   C 13:03:30 15/ 20  58.37 1272.538   0
+ 84 LaDuke & Son  1056   IF 20 SCH   BB   H 13:39:08  8/ 12  01:07 1261.146   0
+ 85 Broken Oak Lo  189   IF 20 PJ           13:25:48 12/ 24  01:06 1256.524   0
+ 86 Kazik         1638   IF 19 SCH   SIL  H 13:14:21 11/ 24  01:06 1250.213   0
+ 87 RONS LOFT      421   IF 20 SCH   WHTE H 13:07:20  4/  9  01:10 1230.137   0
+ 88 Kazik          104   IF 20 SCH   BB     13:21:32 12/ 24  01:13 1228.122   0
+ 89 Chesterlove    425   IF 19 SCH   BC   H 13:17:29 13/ 25  01:14 1220.655   0
+ 90 Sho-Time Loft 14156  AU 19 ARPU  BC   H 13:39:31  9/ 25  01:19 1218.602   0
+ 91 Hardluck Loft 1818   IF 20 SCH   SIL  H 13:23:31 16/ 20  01:18 1210.173   0
+ 92 Hardluck Loft  268   IF 19 SCH   BC   C 13:23:56 17/ 20  01:19 1208.964   0
+ 93 Sho-Time Loft   32   IF 19 SCH   RC   H 13:43:02 10/ 25  01:22 1208.576   0
+ 94 ERGLIS         444   IF 17 EMPR  BB   H 13:53:30  3/ 25  01:25 1206.874   0
+ 95 Chesterlove   1457   F  20 SCH   BLAC C 13:23:28 14/ 25  01:20 1202.774   0
+ 96 ERGLIS          14   IF 19 EMPR  BC     14:02:29  4/ 25  01:34 1182.611   0
+ 97 Chesterlove   1454   F  20 SCH   BLBR C 13:32:23 15/ 25  01:29 1177.079   0
+ 98 Sho-Time Loft   79   IF 20 SCH   BB   H 13:54:38 11/ 25  01:34 1176.711   0
+ 99 Broken Oak Lo 1025   IF 20 SCH        C 13:55:10 13/ 24  01:35 1172.692   0
+100 Broken Oak Lo  107   IF 20 PJ         C 13:57:00 14/ 24  01:37 1167.828   0
+101 Sho-Time Loft  748   IF 20 SCH   DC   H 13:58:35 12/ 25  01:38 1166.237   0
+102 Sho-Time Loft  712   IF 20 SCH   BB   H 13:58:37 13/ 25  01:38 1166.158   0
+103 Bajor Family  1798   IF 19 NCC   BB   H 13:17:16 12/ 24  01:30 1163.152   0
+104 Broken Oak Lo 1701   IF 20 SCH        C 13:58:47 15/ 24  01:39 1163.135   0
+105 Kazik          621   IF 20 SCH   BC     13:46:04 13/ 24  01:37 1158.226   0
+106 Broken Oak Lo  158   IF 20 PJ         C 14:02:48 16/ 24  01:43 1152.702   0
+107 ERGLIS         122   IF 19 EMP   BB   H 14:15:18  5/ 25  01:47 1149.704   0
+108 Chesterlove     89   F  20 SCH   BLCK C 13:42:48 16/ 25  01:39 1148.418   0
+109 Broken Oak Lo 1967   IF 20 SCH        C 14:07:52 17/ 24  01:48 1139.806   0
+110 Bajor Family   549   IF 20 NCC   BBWF H 13:37:23 13/ 24  01:50 1107.755   0
+111 Sho-Time Loft 1326   IF 17 SCH   BC     14:23:12 14/ 25  02:03 1104.924   0
+112 Broken Oak Lo  955   IF 20 SCH        C 14:24:00 18/ 24  02:04 1100.597   0
+113 Sho-Time Loft 1901   IF 19 SCH   BC   H 14:30:05 15/ 25  02:09 1088.900   0
+114 Kazik          613   IF 18 SCH   BC     14:15:52 14/ 24  02:07 1083.334   0
+115 ERGLIS         484   IF 20 EMPR  BKWF H 14:48:53  6/ 25  02:20 1071.513   0
+116 ERGLIS         118   IF 19 EMPR  BB   H 14:49:29  7/ 25  02:21 1070.209   0
+117 Sho-Time Loft  743   IF 20 SCH   SIL  H 14:39:07 16/ 25  02:18 1068.571   0
+118 ERGLIS         114   IF 19 EMPR  INDC H 14:54:22  8/ 25  02:26 1059.740   0
+119 Kazik          537   IF 17 SCH   BB     14:26:15 15/ 24  02:18 1059.465   0
+120 Broken Oak Lo  916   IF 19 SCH        C 14:43:29 19/ 24  02:24 1056.699   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/16/21-16:22
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: WESTFIELD NY                  Old Bird Race             Flown: 05/15/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+121 Hardluck Loft  425   IF 20 SCH   BB   C 14:31:32 18/ 20  02:26 1037.464   0
+122 Broken Oak Lo 1707   IF 20 SCH        C 14:57:11 20/ 24  02:37 1027.872   0
+123 Kazik          464   IF 20 SCH   BC     14:43:52 16/ 24  02:35 1021.286   0
+124 Bajor Family   521   IF 20 NCC   BC   H 14:13:31 14/ 24  02:26 1020.458   0
+125 Sho-Time Loft  768   IF 19 SCH   BB   C 15:05:49 17/ 25  02:45 1012.726   0
+126 RONS LOFT      225   IF 20 SCH   WHTE H 14:32:01  5/  9  02:34 1011.793   0
+127 RONS LOFT      862   AU 20 UTK   GRIZ H 14:39:19  6/  9  02:42  996.512   0
+128 RONS LOFT      232   IF 20 SCH   BB   H 14:40:07  7/  9  02:43  994.892   0
+129 ERGLIS         125   IF 19 EMPR  BB   H 15:31:01  9/ 25  03:02  987.296   0
+130 Kazik         1570   IF 20 SCH     BC C 15:10:27 17/ 24  03:02  968.615   0
+131 ERGLIS         479   IF 20 EMP   BLK  H 15:43:31 10/ 25  03:15  964.797   0
+132 Sho-Time Loft  420   IF 20 SCH   BLK  H 15:31:48 18/ 25  03:11  963.704   0
+133 Sho-Time Loft  179   IF 19 SCH   BC   H 15:31:57 19/ 25  03:11  963.438   0
+134 Kazik         1523   IF 20 SCH   BC     15:19:07 18/ 24  03:10  952.598   0
+135 ERGLIS         125   IF 18 EMPR  BC   H 15:54:07 11/ 25  03:26  946.495   0
+136 Chesterlove     54   IF 15 EMP        C 15:32:31 17/ 25  03:29  914.005   0
+137 Chesterlove   1465   F  20 SCH   BBWF C 15:34:14 18/ 25  03:31  911.096   0
+138 Broken Oak Lo  126   AU 20 NWC        C 16:09:37 21/ 24  03:50  898.303   0
+139 Kazik         2362   IF 17 CMC   BB     15:51:07 19/ 24  03:42  897.784   0
+140 Chesterlove   1452   IF 20 SCH   BC   C 15:44:02 19/ 25  03:41  894.833   0
+141 Broken Oak Lo 1381   IF 20 SCH        C 16:14:24 22/ 24  03:54  890.887   0
+142 ERGLIS         167   IF 19 SCH   BC   H 16:51:01 12/ 25  04:22  859.089   0
+143 Broken Oak Lo  192   AU 20 EWA        C 16:35:52 23/ 24  04:16  859.059   0
+144 ERGLIS         545   IF 20 SCH   BCH  H 17:32:26 13/ 25  05:04  804.954   0
+145 Chesterlove   1739   IF 19 SCH   DCWF H 16:48:14 20/ 25  04:45  801.152   0
+146 Sho-Time Loft  370   IF 19 SCH   BB   H 18:13:38 20/ 25  05:53  740.484   0
+147 Sho-Time Loft  154   IF 20 SCH   CHOC H 18:17:38 21/ 25  05:57  736.261   0
+148 Sho-Time Loft  135   IF 20 SCH   BB   H 18:23:17 22/ 25  06:03  730.388   0
+149 ERGLIS         312   IF 20 SCH   BCH  H 19:25:05 14/ 25  06:56  687.208   0
+150 ERGLIS         138   IF 19 EMPR  BB   H-07:27:16 15/ 25  10:01  554.574   0
+151 ERGLIS         462   IF 17 EMPR  BB   H-09:17:55 16/ 25  11:51  496.954   0
+152 ERGLIS        17588  IF 17 TORR  BLK  C-10:30:25 17/ 25  13:04  465.279   0
+153 ERGLIS         498   IF 20 EMPR  ANDA H-10:35:41 18/ 25  13:09  463.133   0
+154 ERGLIS         247   IF 20 EMPR  INDC H-12:14:43 19/ 25  14:48  426.193   0
+155 ERGLIS         489   IF 20 EMPR  BLKB H-15:11:47 20/ 25  17:45  373.006   0

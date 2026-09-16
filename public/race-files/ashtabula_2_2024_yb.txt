@@ -1,0 +1,25 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         11/02/24-11:49
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ASHTABULA 2                  Young Bird Race            Flown: 10/26/2024
+Release(A): 08:45  Birds: 22    Lofts: 5                   Station: ASHTABULA 2
+Weather (Rel) CLEAR, NW 9 MPH, 55 degrees  (Arr) CLEAR, NW 15 MPH, 65 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 DESSINGUE J/3  667   IF 24 SCH          15:59:45 373.395 00.00 1511.615  20
+  2 Dessingue/2    315   IF 24 SCH   BB   H 15:59:49 373.333 00.08 1511.132  19
+  3 Hardluck Lo/6  415   IF 24 SCH   BC   H 15:35:58 348.110 05.39 1490.809  18
+--------------------------------- Above are 10 percent ------------------------
+  4 Hardluck Loft  153   IF 24 SCH   PNWF H 15:36:11  2/  6  05.52 1490.023  17
+  5 Hardluck Loft   46   IF 24 SCH   BC   H 15:49:56  3/  6  19.37 1441.809  16
+--------------------------------- Above are 20 percent ------------------------
+  6 Hardluck Loft  556   IF 24 SCH   BC   C 15:49:59  4/  6  19.40 1441.640  15
+  7 Button Hill/6  793   IF 24 SCH   BC   H 15:26:09 324.126 23.45 1422.064  14
+  8 Hardluck Loft   87   IF 24 SCH   BB   C 16:33:32  5/  6  01:03 1307.640  13
+  9 Hardluck Loft  563   IF 24 SCH   BB   C 16:43:35  6/  6  01:13 1280.180  12
+ 10 Dessingue       56   IF 24 SCH   BCK  H 17:28:45  2/  2  01:29 1254.540  11
+ 11 DESSINGUE JR.  666   IF 24 SCH   BCK  H 17:34:33  2/  3  01:34 1241.006  10
+ 12 Button Hill L 1509   AU 24 UTK   BB   H 16:30:31  2/  6  01:28 1225.436   9
+ 13 Button Hill L  784   IF 24 SCH   GRIZ H 17:14:45  3/  6  02:12 1119.099   8
+ 14 Chesterlove/5  720   IF 24 SCH   BC   H 18:00:00 346.319 02:31 1098.236   7
+ 15 Chesterlove    729   IF 24 SCH   DC   H 18:24:53  2/  5  02:56 1051.110   6

@@ -1,0 +1,56 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/06/19-17:14
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD                    Young Bird Race            Flown: 10/05/2019
+Release(B): 09:00  Birds: 64    Lofts: 6                     Station: WESTFIELD
+Weather (Rel) PRTLY CLDY, SE 7 MPH, 40 degrees  (Arr) SUNNY, S 3 MPH, 64 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck Lo/4   45   AU 19 NCC   BB   C 15:19:39 280.548 00.00 1300.545  20
+  2 Hardluck Loft 2672   AU 19 BMM   SIL  C 15:19:41  2/  4  00.01 1300.437  19
+  3 KAZIK/11      1657   IF 19 SCH   BLK    15:29:40 283.313 06.15 1279.637  18
+  4 Szady/21      1348   IF 19 SCH   BB   H 15:37:17 287.209 08.37 1272.301  17
+  5 Szady           10   IF 19 NCC   BBSP H 15:37:32  2/ 21  08.52 1271.501  16
+  6 Hardluck Loft 2682   AU 19 BMM   BB   C 15:29:07  3/  4  09.28 1268.873  15
+  7 Sho-Time L/11 14150  AU 19 ARPU  CHOC H 15:49:53 293.610 12.33 1260.688  14
+--------------------------------- Above are 10 percent ------------------------
+  8 Sho-Time Loft 23905  AU 19 JEDD  BB   H 15:49:56  2/ 11  12.36 1260.554  13
+  9 Szady         1373   IF 19 SCH   BB   H 15:41:15  3/ 21  12.36 1259.693  12
+ 10 RONS LOFT/10  2238   AU 19 FOYS  BC     15:26:06 273.899 15.26 1248.540  11
+ 11 Szady         1366   IF 19 SCH   BB   H 15:45:55  4/ 21  17.16 1245.221  10
+ 12 Szady           24   IF 19 NCC   BB   H 15:45:56  5/ 21  17.17 1245.175   9
+ 13 Szady         1308   IF 19 SCH   BB   H 15:45:57  6/ 21  17.18 1245.119   8
+--------------------------------- Above are 20 percent ------------------------
+ 14 Szady         1347   IF 19 SCH   BB   H 15:45:57  7/ 21  17.18 1245.119   7
+ 15 Szady          719   IF 19 SCH   BB   H 15:46:00  8/ 21  17.20 1244.991   6
+ 16 Szady           21   IF 19 NCC   BB   H 15:46:01  9/ 21  17.21 1244.940   5
+ 17 Szady         1349   IF 19 SCH   BC   H 15:46:01 10/ 21  17.22 1244.915   4
+ 18 Szady          404   IF 19 NCC   BB   H 15:46:04 11/ 21  17.24 1244.787   3
+ 19 Szady          406   IF 19 NCC   BBWF H 15:46:05 12/ 21  17.26 1244.710   2
+ 20 RONS LOFT     1043   IF 19 SCH   BC   H 15:30:23  2/ 10  19.43 1234.841   1
+ 21 Sho-Time Loft  777   IF 19 SCH   BC   H 16:00:55  3/ 11  23.35 1227.657   0
+ 22 Szady           22   IF 19 NCC   BB   H 15:51:59 13/ 21  23.20 1226.881   0
+ 23 Szady           19   IF 19 NCC   BB   H 15:52:07 14/ 21  23.27 1226.504   0
+ 24 Szady          728   IF 19 SCH   BB   H 15:52:12 15/ 21  23.33 1226.231   0
+ 25 RONS LOFT      891   IF 19 SCH   BB     15:36:03  3/ 10  25.23 1217.173   0
+ 26 Chesterlove/7 1907   IF 19 SCH   BB   H 15:43:50 278.782 26.33 1214.996   0
+ 27 Sho-Time Loft 14156  AU 19 ARPU  BC   H 16:06:34  4/ 11  29.14 1211.373   0
+ 28 Sho-Time Loft  733   IF 19 SCH   BBSP H 16:06:53  5/ 11  29.33 1210.474   0
+ 29 Chesterlove   1773   IF 19 SCH   BB   H 15:47:42  2/  7  30.25 1203.473   0
+ 30 Chesterlove   1738   IF 19 SCH   BC   H 15:47:44  3/  7  30.27 1203.375   0
+ 31 KAZIK         1626   IF 19 SCH   BB   H 15:54:29  2/ 11  31.04 1203.020   0
+ 32 KAZIK         1660   IF 19 SCH          15:54:49  3/ 11  31.24 1202.053   0
+ 33 KAZIK         1664   IF 19 SCH   CHSP H 16:01:25  4/ 11  38.00 1183.227   0
+ 34 KAZIK         1661   IF 19 SCH   BLK  H 16:07:36  5/ 11  44.11 1166.117   0
+ 35 Chesterlove   1764   IF 19 SCH          16:16:08  4/  7  58.51 1125.014   0
+ 36 KAZIK         1638   IF 19 SCH   SIL  H 16:37:35  6/ 11  01:14 1089.707   0
+ 37 Chesterlove   1751   IF 19 SCH   BB   H 16:30:24  5/  7  01:13 1089.378   0
+ 38 Szady         1333   IF 19 SCH   BB   H 16:51:03 16/ 21  01:22 1073.037   0
+ 39 Sho-Time Loft 1411   IF 19 SCH   RED  H 17:37:56  6/ 11  02:00  997.705   0
+ 40 KAZIK         1628   IF 19 SCH   BB   H 17:27:48  7/ 11  02:04  981.945   0
+ 41 Sho-Time Loft 1901   IF 19 SCH   BC   H 17:59:59  7/ 11  02:22  956.956   0
+ 42 Sho-Time Loft 1360   IF 19 SCH   PIED H 18:13:24  8/ 11  02:36  933.744   0
+ 43 KAZIK         1614   IF 19 SCH   BB   H 18:22:35  8/ 11  02:59  886.325   0
+ 44 Sho-Time Loft 3389   IF 19 BONA  SISP H-08:33:29  9/ 11  05:08  732.450   0
+ 45 Sho-Time Loft 63528  IF 19 E     CHOC H-09:10:04 10/ 11  05:44  696.345   0
+ 46 Szady         1319   IF 19 SCH   BC   H-11:24:00 17/ 21  08:07  577.027   0

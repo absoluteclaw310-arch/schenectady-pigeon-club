@@ -1,0 +1,82 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         06/06/21-10:34
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ARCADE 2                      Old Bird Race             Flown: 06/05/2021
+Release(A): 06:15  Birds: 88    Lofts: 6                      Station: ARCADE 2
+Weather (Rel) CLEAR, SW 15 MPH, 65 degrees  (Arr) CLEAR, SW 17 MPH, 86 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/10 1824   IF 20 SCH   RC   C 09:46:01 219.743 00.00 1832.757  20
+  2 Chesterlov/25 1488   F  20 SCH   BCWF C 09:46:12 217.984 01.52 1816.516  19
+  3 Chesterlove    235   IF 18 SCH        C 09:50:44  2/ 25  06.24 1778.344  18
+  4 Hardluck Loft  762   IF 20 SCH   WHTE C 10:02:34  2/ 10  16.33 1699.445  17
+  5 Chesterlove     90   F  20 SCH   BLBR C 10:05:19  3/ 25  20.59 1665.741  16
+  6 LaDuke & So/7 34498  AU 20 AA    BC   H 10:39:30 243.323 30.50 1619.046  15
+  7 Kazik/18       459   IF 19 SCH   BB   H 10:17:07 222.497 28.27 1617.363  14
+  8 Kazik          428   IF 19 SCH   BB   H 10:17:12  2/ 18  28.32 1616.806  13
+  9 ERGLIS/25      462   IF 20 EMPR  BBWF H 10:36:25 239.688 31.15 1613.671  12
+--------------------------------- Above are 10 percent ------------------------
+ 10 Kazik          765   IF 20 NCC        C 10:26:45  3/ 18  38.05 1555.473  11
+ 11 Chesterlove   1753   IF 19 SCH   BB   H 10:21:48  4/ 25  37.28 1554.488  10
+ 12 Chesterlove   1454   F  20 SCH   BLBR C 10:21:59  5/ 25  37.39 1553.334   9
+ 13 Kazik         1550   IF 20 SCH   BB     10:30:56  4/ 18  42.16 1530.048   8
+ 14 Kazik         1567   IF 20 SCH   BB     10:31:00  5/ 18  42.20 1529.650   7
+ 15 Kazik         1547   IF 20 SCH   BB     10:31:04  6/ 18  42.24 1529.251   6
+ 16 Kazik          451   IF 20 SCH   SIL    10:31:09  7/ 18  42.29 1528.754   5
+ 17 Kazik          627   IF 20 SCH   SPL    10:32:45  8/ 18  44.05 1519.264   4
+ 18 Chesterlove   1489   F  20 SCH   BLCK C 10:29:44  6/ 25  45.24 1506.075   3
+--------------------------------- Above are 20 percent ------------------------
+ 19 Chesterlove   1455   F  20 SCH   BLBR C 10:29:46  7/ 25  45.26 1505.878   2
+ 20 Hardluck Loft   92   IF 20 SCH   BC   C 10:34:16  3/ 10  48.14 1491.692   1
+ 21 Kazik          622   IF 18 SCH   BC     10:37:49  9/ 18  49.09 1489.975   0
+ 22 LaDuke & Son   563   IF 19 SCH   DCSP C 11:03:19  2/  7  54.39 1485.305   0
+ 23 LaDuke & Son  34486  AU 20 AA    BCWF H 11:03:21  3/  7  54.42 1485.056   0
+ 24 Hardluck Loft   71   IF 20 SCH   BC   C 10:35:43  4/ 10  49.42 1483.377   0
+ 25 Kazik         1556   IF 20 SCH   BB     10:41:40 10/ 18  53.00 1468.463   0
+ 26 Chesterlove   1477   IF 20 SCH   CHOC   10:43:06  8/ 25  58.46 1430.986   0
+ 27 Kazik         1537   IF 20 SCH   SIL    10:54:15 11/ 18  01:05 1402.292   0
+ 28 Kazik          460   IF 19 SCH     BB C 10:54:51 12/ 18  01:06 1399.285   0
+ 29 Chesterlove   1465   F  20 SCH   BBWF C 10:51:28  9/ 25  01:07 1387.680   0
+ 30 Kazik          867   IF 18 SCH   BC     11:01:10 13/ 18  01:12 1368.398   0
+ 31 Hardluck Loft 1860   IF 20 SCH   BC   C 11:04:23  5/ 10  01:18 1336.434   0
+ 32 LaDuke & Son  34471  AU 20 AA    SPL  C 11:36:49  4/  7  01:28 1330.651   0
+ 33 Hardluck Loft 2682   AU 19 BMM   BB   C 11:10:48  6/ 10  01:24 1307.422   0
+ 34 Hardluck Loft 1807   IF 20 SCH   GRIZ C 11:14:14  7/ 10  01:28 1292.436   0
+ 35 ERGLIS         125   IF 19 EMPR  BB   H 11:41:50  2/ 25  01:36 1290.675   0
+ 36 ERGLIS         492   IF 20 EMPR  BB   H 11:57:37  3/ 25  01:52 1231.183   0
+ 37 ERGLIS         545   IF 20 SCH   BCH  H 11:57:55  4/ 25  01:52 1230.106   0
+ 38 Chesterlove   1460   F  20 SCH   BCWF C 11:31:49 10/ 25  01:47 1210.942   0
+ 39 Button Hill/3 1919   IF 20 SCH   BB   H 11:01:06 196.304 01:37 1207.561   0
+ 40 ERGLIS         312   IF 20 SCH   BCH  H 12:11:37  5/ 25  02:06 1182.880   0
+ 41 Hardluck Loft 1818   IF 20 SCH   SIL  H 12:17:17  8/ 10  02:31 1067.496   0
+ 42 ERGLIS         114   IF 18 EMPR  INDC H 13:02:29  6/ 25  02:57 1035.232   0
+ 43 ERGLIS         183   IF 17 NHF   BC   H 13:08:23  7/ 25  03:03 1020.449   0
+ 44 ERGLIS         185   IF 17 NHF   BC   H 13:17:18  8/ 25  03:12  998.907   0
+ 45 Chesterlove   1458   F  20 SCH   BLAC C 13:00:37 11/ 25  03:16  945.834   0
+ 46 Kazik         1573   IF 20 SCH   BLK    13:29:56 14/ 18  03:41  900.342   0
+ 47 Chesterlove   1478   F  20 SCH   BLCK C 13:24:37 12/ 25  03:40  892.996   0
+ 48 ERGLIS         223   IF 18 EMPR  UNK  H 14:18:20  9/ 25  04:13  872.769   0
+ 49 Chesterlove    152   IF 17 EMP        C 13:49:10 13/ 25  04:04  844.725   0
+ 50 ERGLIS         472   IF 20 EMPR  BCWF H 14:34:36 10/ 25  04:29  844.350   0
+ 51 LaDuke & Son  34504  AU 20 AA    GRIZ C 14:51:13  5/  7  04:42  829.572   0
+ 52 ERGLIS         125   IF 18 EMPR  BC   H 14:44:51 11/ 25  04:39  827.378   0
+ 53 Kazik         1566   IF 20 SCH   BB   C 14:17:47 15/ 18  04:29  811.106   0
+ 54 ERGLIS         204   IF 20 EMPR  DCWF H 15:06:21 12/ 25  05:01  793.908   0
+ 55 ERGLIS          25   IF 19 EMPR  BLK    15:07:45 13/ 25  05:02  791.820   0
+ 56 Kazik         1508   IF 20 SCH     BB C 15:23:56 16/ 18  05:35  713.362   0
+ 57 ERGLIS         402   IF 17 EMPR  BC   H 16:17:13 14/ 25  06:12  700.475   0
+ 58 Chesterlove    566   AU 19 UTK   RC   H 15:29:26 14/ 25  05:45  691.960   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         06/06/21-10:34
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ARCADE 2                      Old Bird Race             Flown: 06/05/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 ERGLIS         135   IF 19 EMPR  RC   H 16:48:41 15/ 25  06:43  665.700   0
+ 60 ERGLIS         122   IF 19 EMP   BB   H 16:58:36 16/ 25  06:53  655.444   0
+ 61 Kazik         1536   IF 20 SCH   SIL    16:16:49 17/ 18  06:28  650.677   0
+ 62 ERGLIS         462   IF 17 EMPR  BB   H 17:12:21 17/ 25  07:07  641.726   0
+ 63 ERGLIS         247   IF 20 EMPR  INDC H 17:15:46 18/ 25  07:10  638.405   0
+ 64 Hardluck Loft 1849   IF 20 SCH   BB   C 16:24:35  9/ 10  06:38  634.440   0
+ 65 ERGLIS        17588  IF 17 TORR  BLK  C 18:02:13 19/ 25  07:57  596.474   0
+ 66 ERGLIS         479   IF 20 EMP   BLK  H-07:43:21 20/ 25  13:43  400.475   0

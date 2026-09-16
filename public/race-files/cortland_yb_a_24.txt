@@ -1,0 +1,106 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/25/24-12:06
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CORTLAND A                   Young Bird Race            Flown: 08/24/2024
+Release(A): 09:00  Birds: 98    Lofts: 7                      Station: CORTLAND
+Weather (Rel) CLOUDY, S 2 MPH, 61 degrees  (Arr) SUNNY, S 5 MPH, 80 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/20  795   IF 24 SCH   BB   H 10:41:37  84.234 00.00 1458.740  20
+  2 Button Hill L   29   AU 24 NCC   BB   H 10:41:39  2/ 20  00.01 1458.333  19
+  3 Button Hill L  776   IF 24 SCH   DC   H 10:41:39  3/ 20  00.01 1458.285  18
+  4 Button Hill L  793   IF 24 SCH   BC   H 10:41:40  4/ 20  00.02 1458.118  17
+  5 Button Hill L   52   AU 24 NCC   SISP H 10:41:41  5/ 20  00.03 1457.975  16
+  6 Button Hill L  437   IF 24 SCH   GRIZ H 10:41:42  6/ 20  00.04 1457.688  15
+  7 Button Hill L  109   IF 24 SCH   SIL  H 10:43:14  7/ 20  01.36 1435.945  14
+  8 Button Hill L  103   IF 24 SCH   BB   H 10:43:23  8/ 20  01.45 1433.908  13
+  9 Button Hill L   75   IF 24 SCH   BBWF H 10:43:46  9/ 20  02.08 1428.565  12
+ 10 Button Hill L  110   IF 24 SCH   RC   H 10:43:46 10/ 20  02.08 1428.542  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 Button Hill L   54   IF 24 SCH   BBWF H 10:43:47 11/ 20  02.10 1428.267  10
+ 12 Button Hill L  107   IF 24 SCH   DC   H 10:43:49 12/ 20  02.11 1427.992   9
+ 13 Button Hill L  433   IF 24 SCH   BB   H 10:43:50 13/ 20  02.12 1427.740   8
+ 14 Button Hill L 1002   IF 24 SCH   BC   H 10:44:02 14/ 20  02.24 1424.926   7
+ 15 Button Hill L   12   IF 24 SCH   BC   H 10:44:03 15/ 20  02.25 1424.698   6
+ 16 Button Hill L   53   IF 24 SCH   BB   H 10:44:04 16/ 20  02.26 1424.470   5
+ 17 Hardluck L/17  563   IF 24 SCH   BB   C 11:14:19 108.267 03.42 1418.536   4
+ 18 Hardluck Loft   46   IF 24 SCH   BC   H 11:14:22  2/ 17  03.44 1418.113   3
+ 19 Hardluck Loft  154   IF 24 SCH   PEN  C 11:14:23  3/ 17  03.45 1417.920   2
+ 20 Hardluck Loft  419   IF 24 SCH   BC   H 11:14:25  4/ 17  03.47 1417.603   1
+--------------------------------- Above are 20 percent ------------------------
+ 21 Hardluck Loft  157   IF 24 SCH   BC   H 11:14:35  5/ 17  03.57 1415.795   0
+ 22 Hardluck Loft   93   IF 24 SCH   BB   H 11:14:37  6/ 17  03.59 1415.445   0
+ 23 Hardluck Loft   59   IF 24 SCH   BB   C 11:14:37  7/ 17  04.00 1415.357   0
+ 24 Hardluck Loft  557   IF 24 SCH   BB   C 11:14:39  8/ 17  04.01 1415.112   0
+ 25 Hardluck Loft  415   IF 24 SCH   BC   H 11:14:47  9/ 17  04.09 1413.660   0
+ 26 Hardluck Loft   87   IF 24 SCH   BB   C 11:14:49 10/ 17  04.11 1413.397   0
+ 27 Hardluck Loft  558   IF 24 SCH   BB   C 11:15:10 11/ 17  04.33 1409.633   0
+ 28 Button Hill L    4   AU 24 NCC   BBSP H 10:46:54 17/ 20  05.16 1386.805   0
+ 29 RONS LOFT/8    149   IF 24 SCH   BBWF H 11:07:52 100.747 06.19 1386.667   0
+ 30 RONS LOFT      122   IF 24 SCH   DCSP H 11:08:00  2/  8  06.27 1385.151   0
+ 31 RONS LOFT      155   IF 24 SCH   GRZ  H 11:08:01  3/  8  06.28 1384.935   0
+ 32 RONS LOFT        8   IF 24 SCH   BB   H 11:08:03  4/  8  06.30 1384.610   0
+ 33 Sho-Time L/10  143   AU 24 LAD   GRIZ H 11:38:17 123.817 08.54 1376.668   0
+ 34 Sho-Time Loft   29   AU 24 SHO   CHOC H 11:38:25  2/ 10  09.02 1375.495   0
+ 35 Sho-Time Loft   13   AU 24 SHO   BBSP H 11:38:28  3/ 10  09.05 1375.046   0
+ 36 Hardluck Loft  444   IF 24 SCH   BB   H 11:21:27 12/ 17  10.50 1347.005   0
+ 37 Hardluck Loft  292   IF 24 SCH   BC   C 11:21:36 13/ 17  10.59 1345.578   0
+ 38 Hardluck Loft   84   IF 24 SCH   BB   H 11:21:40 14/ 17  11.03 1344.945   0
+ 39 Chesterlov/19  705   IF 24 SCH   BCWF H 11:21:09 106.470 12.42 1327.401   0
+ 40 Chesterlove    725   IF 24 SCH   BBWF H 11:21:28  2/ 19  13.01 1324.508   0
+ 41 Chesterlove    714   IF 24 SCH   BC   H 11:23:34  3/ 19  15.07 1305.120   0
+ 42 Chesterlove    189   IF 24 SCH   BBWF H 11:23:34  4/ 19  15.07 1305.105   0
+ 43 Chesterlove    749   IF 24 SCH   BC   H 11:26:26  5/ 19  17.59 1279.572   0
+ 44 Chesterlove    750   IF 24 SCH   SIL  H 11:26:31  6/ 19  18.04 1278.830   0
+ 45 Chesterlove    713   IF 24 SCH   BB   H 11:26:32  7/ 19  18.05 1278.699   0
+ 46 Chesterlove    710   IF 24 SCH   BB   H 11:26:33  8/ 19  18.06 1278.467   0
+ 47 Chesterlove     38   IF 24 SCH   BC   H 11:26:35  9/ 19  18.08 1278.263   0
+ 48 NORTHCREST/18  145   IF 24 SCH   GRIZ H 11:36:37 113.613 19.32 1276.688   0
+ 49 NORTHCREST LO  509   IF 24 SCH   GRIZ H 11:36:46  2/ 18  19.41 1275.467   0
+ 50 NORTHCREST LO  538   IF 24 SCH   CHOC H 11:36:51  3/ 18  19.46 1274.803   0
+ 51 Chesterlove    704   IF 24 SCH   BCWF H 11:27:14 10/ 19  18.47 1272.620   0
+ 52 Hardluck Loft  287   IF 24 SCH   BC   C 11:30:03 15/ 17  19.26 1269.794   0
+ 53 Hardluck Loft  227   IF 24 SCH   BB   C 11:30:08 16/ 17  19.31 1269.117   0
+ 54 Sho-Time Loft  152   AU 24 LAD   GRIZ H 11:52:01  4/ 10  22.38 1266.740   0
+ 55 Chesterlove    721   IF 24 SCH   BC   H 11:28:29 11/ 19  20.02 1261.908   0
+ 56 Chesterlove    718   IF 24 SCH   BB   H 11:28:41 12/ 19  20.14 1260.126   0
+ 57 Sho-Time Loft  145   AU 24 LAD   GRIZ H 11:53:03  5/ 10  23.40 1259.213   0
+ 58 NORTHCREST LO   99   AU 24 NCC   BC   H 11:42:10  4/ 18  25.06 1232.959   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/25/24-12:06
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: CORTLAND A                   Young Bird Race            Flown: 08/24/2024
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 S&J Mulinio/6  209   AU 24 YANG  BC     12:08:48 131.872 29.41 1229.319   0
+ 60 S&J Mulinio    226   IF 24 SCH   RED    12:08:48  2/  6  29.41 1229.319   0
+ 61 NORTHCREST LO  151   IF 24 SCH   BCWF H 11:43:39  5/ 18  26.34 1221.834   0
+ 62 NORTHCREST LO   61   IF 24 SCH   SPLS H 11:43:55  6/ 18  26.50 1219.871   0
+ 63 NORTHCREST LO  524   IF 24 SCH   BB   H 11:44:18  7/ 18  27.13 1216.975   0
+ 64 Chesterlove    729   IF 24 SCH   DC   H 11:34:10 13/ 19  25.43 1215.352   0
+ 65 NORTHCREST LO  526   IF 24 SCH   BCWF H 11:45:46  8/ 18  28.42 1206.184   0
+ 66 RONS LOFT      274   IF 24 SCH   BB   H 11:28:02  5/  8  26.29 1197.767   0
+ 67 Chesterlove    701   IF 24 SCH   SIL  H 11:36:37 14/ 19  28.10 1196.329   0
+ 68 NORTHCREST LO  152   IF 24 SCH   SIL  H 11:49:52  9/ 18  32.47 1177.119   0
+ 69 NORTHCREST LO   19   IF 24 SCH   BB   H 11:50:22 10/ 18  33.17 1173.699   0
+ 70 Chesterlove    720   IF 24 SCH   BC   H 11:40:54 15/ 19  32.27 1164.545   0
+ 71 Chesterlove    743   IF 24 SCH   GRIZ H 11:42:03 16/ 19  33.36 1156.281   0
+ 72 Sho-Time Loft   21   IF 24 SCH   YLLW H 12:08:55  6/ 10  39.31 1153.490   0
+ 73 NORTHCREST LO  548   IF 24 SCH   BB   H 11:53:45 11/ 18  36.41 1150.745   0
+ 74 Sho-Time Loft    4   AU 24 SHO   BB   H 12:13:51  7/ 10  44.28 1124.087   0
+ 75 S&J Mulinio    402   IF 24 NCC   VLVT   12:28:51  3/  6  49.44 1111.302   0
+ 76 Sho-Time Loft  146   AU 24 LAD   BBSP H 12:28:19  8/ 10  58.56 1046.028   0
+ 77 NORTHCREST LO  203   IF 24 SCH   BC   H 12:24:23 12/ 18  01:07  978.290   0
+ 78 NORTHCREST LO  534   IF 24 SCH   BC   H 12:24:59 13/ 18  01:07  975.466   0
+ 79 NORTHCREST LO  254   IF 24 SCH   BB   H 12:41:40 14/ 18  01:24  902.017   0
+ 80 Sho-Time Loft   11   AU 24 SHO   DC   H 13:05:10  9/ 10  01:35  888.848   0
+ 81 Chesterlove    747   IF 24 SCH   BC   H 13:00:32 17/ 19  01:52  778.987   0
+ 82 Chesterlove    706   IF 24 SCH   SIL  H 13:06:39 18/ 19  01:58  759.660   0
+ 83 Button Hill L  310   IF 24 SCH   SIL  H 12:15:29 18/ 20  01:33  758.360   0
+ 84 Hardluck Loft  556   IF 24 SCH   BC   C 13:27:12 17/ 17  02:16  713.134   0
+ 85 NORTHCREST LO  143   IF 24 SCH   BB   H 15:30:31 15/ 18  04:13  512.037   0
+ 86 NORTHCREST LO  555   IF 24 SCH   BC   H 15:41:11 16/ 18  04:24  498.405   0
+ 87 RONS LOFT      195   IF 24 SCH   BB   H 16:00:50  6/  8  04:59  421.337   0
+ 88 NORTHCREST LO  146   IF 24 SCH   GRIZ H 17:45:01 17/ 18  06:27  380.863   0
+ 89 RONS LOFT      150   IF 24 SCH   BCK  H 17:18:02  7/  8  06:16  356.028   0
+ 90 Sho-Time Loft   41   IF 24 SCHO  BBSP H 19:29:25 10/ 10  08:00  346.220   0

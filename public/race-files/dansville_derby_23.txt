@@ -1,0 +1,29 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/18/23-17:58
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE DERBY              Young Bird Race            Flown: 09/16/2023
+Release(A): 07:33  Birds: 29    Lofts: 6                     Station: DANSVILLE
+Weather (Rel) CLEAR, S 1MPH, 50 degrees  (Arr) CLEAR, NNW 15, 72 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time Lo/5 1755   IF 23 SCH   DCWF H 11:16:05 196.381 00.00 1549.287  20
+  2 Sho-Time Loft 1736   IF 23 SCH   BB   H 11:16:05  2/  5  00.00 1549.229  19
+  3 Sho-Time Loft   93   AU 23 NCC   SIL  H 11:16:08  3/  5  00.03 1548.928  18
+--------------------------------- Above are 10 percent ------------------------
+  4 TNT LOFT/4    3506   IF 23 SCH   DC   H 10:58:54 180.740 00.35 1544.853  17
+  5 TNT LOFT      3509   IF 23 SCH   DC   H 10:58:59  2/  4  00.40 1544.240  16
+  6 HardLuck Lo/5 3551   IF 23 SCH   BC   H 11:01:46 182.914 00.59 1541.986  15
+--------------------------------- Above are 20 percent ------------------------
+  7 TNT LOFT      3703   IF 23 SCH   DC   H 10:59:30  3/  4  01.11 1540.352  14
+  8 HardLuck Loft 3547   IF 23 SCH   BB   H 11:02:02  2/  5  01.15 1539.995  13
+  9 HardLuck Loft   46   AU 23 NCC   BC   H 11:02:04  3/  5  01.17 1539.761  12
+ 10 Rons Loft/5   3323   IF 23 SCH   BC   H 11:00:06 177.461 05.30 1508.070  11
+ 11 Rons Loft     1135   IF 23 SCH   SILV H 11:00:06  2/  5  05.30 1508.033  10
+ 12 Northcrest /5 3685   IF 23 SCH   RED  H 11:14:04 189.215 06.07 1506.333   9
+ 13 Northcrest Lo 3694   IF 23 SCH   GRIZ H 11:14:10  2/  5  06.13 1505.640   8
+ 14 Northcrest Lo 1074   IF 23 SCH   RC   H 11:14:30  3/  5  06.33 1503.363   7
+ 15 Northcrest Lo   18   AU 23 LADU  WTSP H 11:18:12  4/  5  10.15 1478.687   6
+ 16 Button Hill/5    1   AU 23 NCC   ALM  H 10:43:08 159.393 09.04 1475.357   5
+ 17 Button Hill L   28   AU 23 NCC   BB   H 10:43:15  2/  5  09.11 1474.452   4
+ 18 HardLuck Loft   47   AU 23 NCC   BC   H 11:29:55  4/  5  29.08 1358.748   3
+ 19 Button Hill L 3627   IF 23 SCH   RED  H 11:31:16  3/  5  57.12 1177.361   2

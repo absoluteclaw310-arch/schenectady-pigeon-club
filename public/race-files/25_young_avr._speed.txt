@@ -1,0 +1,94 @@
+WinSpeed-2                       NCC - SCH - COMBINE              10/19/25-22:31
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                    Young Birds
+
+Average speed includes: Hens & Cocks   C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 15 Lofts Competing.  There are 4 races that meet the criteria
+ 
+ 1. BUTTON HILL LOFT     Average speed:  1268.482 YPM         ToWin:  00:00:00
+     4 races.            Total distance: 1032.047 Miles  Total time:  23:51:57
+    -  372   IF 25 SCH   09/28/2025 ARCADE 9-27-25     196.439 MI  1263.104 YPM
+    -  939   IF 25 LIN   10/05/2025 WESTFIELD 10-4 COM 256.821 MI  1250.706 YPM
+    -  248   IF 25 SCH   10/12/2025 WESTFIELD 2 10-11- 256.989 MI  1143.761 YPM
+    -   10   IF 25 SCH   10/17/2025 ASHTABULA OH YOUNG 321.798 MI  1411.032 YPM
+ 
+ 2. EWA LOFT             Average speed:  1234.354 YPM         ToWin:  00:45:27
+     4 races.            Total distance: 1185.073 Miles  Total time:  28:09:44
+    -  205   IF 25 H     09/28/2025 ARCADE 9-27-25     236.251 MI  1269.557 YPM
+    -  309   AU 25 BML   10/05/2025 WESTFIELD 10-4 COM 295.326 MI  1240.362 YPM
+    - 4530   IF 25 CC    10/12/2025 WESTFIELD 2 10-11- 295.585 MI  1081.372 YPM
+    -  309   AU 25 BML   10/17/2025 ASHTABULA OH YOUNG 357.911 MI  1363.225 YPM
+ 
+ 3. SHO-TIME             Average speed:  1210.255 YPM         ToWin:  01:19:30
+     4 races.            Total distance: 1191.127 Miles  Total time:  28:52:11
+    -   33   AU 25 NCC   09/28/2025 ARCADE 9-27-25     236.791 MI  1121.357 YPM
+    -  452   AU 25 NCC   10/05/2025 WESTFIELD 10-4 COM 296.724 MI  1248.916 YPM
+    -   32   IF 25 SCH   10/12/2025 WESTFIELD 2 10-11- 296.933 MI  1132.195 YPM
+    -   31   IF 25 SCHO  10/17/2025 ASHTABULA OH YOUNG 360.678 MI  1320.286 YPM
+ 
+ 4. TOM SIT              Average speed:  1154.069 YPM         ToWin:  02:38:36
+     4 races.            Total distance: 1153.031 Miles  Total time:  29:18:25
+    -   44   AU 25 NCC   09/28/2025 ARCADE 9-27-25     230.355 MI  1182.056 YPM
+    -  617   AU 25 NCC   10/05/2025 WESTFIELD 10-4 COM 287.438 MI  1290.042 YPM
+    -  608   AU 25 NCC   10/12/2025 WESTFIELD 2 10-11- 287.773 MI   952.477 YPM
+    -  617   AU 25 NCC   10/17/2025 ASHTABULA OH YOUNG 347.465 MI  1244.144 YPM
+ 
+ 5. GEIGER BROS LOFT     Average speed:  1123.628 YPM         ToWin:  03:19:41
+     4 races.            Total distance: 1116.382 Miles  Total time:  29:08:39
+    -   27   AU 25 GEIR  09/28/2025 ARCADE 9-27-25     219.068 MI   897.312 YPM
+    -   27   AU 25 GEIR  10/05/2025 WESTFIELD 10-4 COM 278.132 MI  1262.120 YPM
+    -   31   AU 25 GEIR  10/12/2025 WESTFIELD 2 10-11- 278.391 MI  1053.884 YPM
+    -   31   AU 25 GEIR  10/17/2025 ASHTABULA OH YOUNG 340.791 MI  1286.554 YPM
+ 
+ 6. 3 COUSINS LOFT       Average speed:  1084.532 YPM         ToWin:  04:11:21
+     4 races.            Total distance: 1068.089 Miles  Total time:  28:53:19
+    -  517   AU 25 NCC   09/28/2025 ARCADE 9-27-25     206.698 MI  1285.167 YPM
+    -   51   IF 25 VLP   10/05/2025 WESTFIELD 10-4 COM 266.018 MI   812.409 YPM
+    -  502   AU 25 NCC   10/12/2025 WESTFIELD 2 10-11- 266.263 MI  1039.688 YPM
+    -  342   IF 25 SCH   10/17/2025 ASHTABULA OH YOUNG 329.111 MI  1368.650 YPM
+ 
+ -- LaDuke & Son         Average speed:   903.395 YPM
+     3 races.            Total distance:  850.457 Miles  Total time:  27:36:52
+    -  207   IF 25 H     09/28/2025 ARCADE 9-27-25     243.448 MI  1128.488 YPM
+    -   59   AU 25 NCC   10/05/2025 WESTFIELD 10-4 COM 303.401 MI   724.261 YPM
+    -   41   IF 25 SCH   10/12/2025 WESTFIELD 2 10-11- 303.609 MI   989.723 YPM
+ 
+ -- DESSINGUE JR         Average speed:   881.317 YPM
+     3 races.            Total distance:  859.200 Miles  Total time:  28:35:50
+    -  146   IF 25 SCHB  09/28/2025 ARCADE 9-27-25     246.134 MI  1245.234 YPM
+    -  189   IF 25 SCHB  10/05/2025 WESTFIELD 10-4 COM 306.444 MI  1244.636 YPM
+    -  141   IF 25 SCHB  10/12/2025 WESTFIELD 2 10-11- 306.621 MI   577.407 YPM
+ 
+ -- NYP LOFT             Average speed:  1292.625 YPM
+     2 races.            Total distance:  494.062 Miles  Total time:  11:12:42
+    - 38676  AU 25 JEDD  09/28/2025 ARCADE 9-27-25     216.753 MI  1344.995 YPM
+    -  675   AU 25 SCRU  10/05/2025 WESTFIELD 10-4 COM 277.309 MI  1254.446 YPM
+ 
+ -- HARDLUCK LOFT        Average speed:  1043.991 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+     2 races.            Total distance:  500.414 Miles  Total time:  14:03:37
+    - 25682  AU 25 FOB   09/28/2025 ARCADE 9-27-25     219.872 MI  1112.050 YPM
+    -   97   IF 25 SCH   10/12/2025 WESTFIELD 2 10-11- 280.542 MI   996.208 YPM
+ 
+ -- BAJOR FAMLY LOFT     Average speed:  1322.303 YPM
+     1 races.            Total distance:  265.312 Miles  Total time:   5:53:08
+    -  123   IF 25 NCC   10/05/2025 WESTFIELD 10-4 COM 265.312 MI  1322.303 YPM
+ 
+ -- S&J Mulinio          Average speed:  1248.289 YPM
+     1 races.            Total distance:  244.291 Miles  Total time:   5:44:26
+    -  138   IF 25 VLP   09/28/2025 ARCADE 9-27-25     244.291 MI  1248.289 YPM
+ 
+ -- Dessingue Loft       Average speed:   995.287 YPM
+     1 races.            Total distance:  246.202 Miles  Total time:   7:15:22
+    - 25860  AU 25 FOYS  09/28/2025 ARCADE 9-27-25     246.202 MI   995.287 YPM
+ 
+ -- NORTHCREST Loft      Average speed:   883.727 YPM
+     1 races.            Total distance:  286.508 Miles  Total time:   9:30:36
+    -  327   IF 25 SCHB  10/05/2025 WESTFIELD 10-4 COM 286.508 MI   883.727 YPM
+ 
+ -- IRON MOUNTAIN        Average speed:   542.957 YPM
+     1 races.            Total distance:  295.346 Miles  Total time:  15:57:22
+    -  515   AU 25 IMT   10/05/2025 WESTFIELD 10-4 COM 295.346 MI   542.957 YPM

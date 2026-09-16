@@ -1,0 +1,118 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/08/19-17:15
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: PENN YANN                    Young Bird Race            Flown: 09/07/2019
+Release(A): 07:30  Birds: 159   Lofts: 10                  Station: PENN YAN NY
+Weather (Rel) SUNNY, NNW 6 MPH, 51 degrees  (Arr) SUNNY, E 3 MPH, 71 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/25      1347   IF 19 SCH   BB   H 11:00:49 156.563 00.00 1307.029  20
+  2 Szady         1396   IF 19 SCH   RC   H 11:00:51  2/ 25  00.02 1306.770  19
+  3 Szady         1308   IF 19 SCH   BB   H 11:00:57  3/ 25  00.08 1306.151  18
+  4 Szady           44   IF 19 SCH   BC   H 11:01:04  4/ 25  00.15 1305.470  17
+  5 S&J Mulini/12   71   IF 19 SCH   BC   H 11:25:18 174.203 00.44 1302.921  16
+  6 S&J Mulinio     98   IF 19 SCH   BC   H 11:25:25  2/ 12  00.51 1302.266  15
+  7 S&J Mulinio     46   IF 19 SCH   BB   H 11:25:28  3/ 12  00.54 1301.990  14
+  8 S&J Mulinio     61   IF 19 SCH   BB   H 11:25:32  4/ 12  00.57 1301.667  13
+  9 S&J Mulinio    314   IF 19 SCH   CHOC H 11:25:34  5/ 12  00.59 1301.492  12
+ 10 Szady         1336   IF 19 SCH   BB   H 11:01:52  5/ 25  01.03 1300.480  11
+ 11 Szady           34   IF 19 SCH   BBWF H 11:02:08  6/ 25  01.19 1298.835  10
+ 12 Szady          200   IF 19 SCH   BLK  H 11:02:22  7/ 25  01.33 1297.459   9
+ 13 Szady          283   IF 19 SCH   BB   H 11:02:25  8/ 25  01.36 1297.153   8
+ 14 Szady          492   IF 19 SCH   CHOC H 11:02:29  9/ 25  01.40 1296.746   7
+ 15 Szady          728   IF 19 SCH   BB   H 11:02:30 10/ 25  01.41 1296.594   6
+ 16 Szady         1354   IF 19 SCH   BBWF H 11:02:32 11/ 25  01.43 1296.441   5
+--------------------------------- Above are 10 percent ------------------------
+ 17 Szady         1307   IF 19 SCH   BC   H 11:02:34 12/ 25  01.45 1296.187   4
+ 18 Szady         1333   IF 19 SCH   BB   H 11:02:37 13/ 25  01.48 1295.933   3
+ 19 Szady           21   IF 19 NCC   BB   H 11:02:38 14/ 25  01.49 1295.771   2
+ 20 Szady          494   IF 19 SCH   RC   H 11:02:39 15/ 25  01.50 1295.679   1
+ 21 Szady          406   IF 19 NCC   BBWF H 11:02:41 16/ 25  01.52 1295.527   0
+ 22 Szady          112   IF 19 SCH   BC   H 11:02:43 17/ 25  01.54 1295.324   0
+ 23 Szady           19   IF 19 NCC   BB   H 11:02:50 18/ 25  02.01 1294.563   0
+ 24 KAZIK/18      1635   IF 19 SCH   SIL  H 10:57:26 152.415 02.11 1293.191   0
+ 25 Szady          202   IF 19 SCH   BBSP H 11:03:09 19/ 25  02.20 1292.640   0
+ 26 Szady           68   IF 19 SCH   BB   H 11:03:10 20/ 25  02.21 1292.539   0
+ 27 S&J Mulinio   1284   IF 19 SCH   BC   H 11:27:14  6/ 12  02.40 1292.295   0
+ 28 Szady          501   IF 19 SCH   BB   H 11:03:21 21/ 25  02.32 1291.428   0
+ 29 S&J Mulinio   1280   IF 19 SCH   BPD  H 11:27:40  7/ 12  03.05 1289.984   0
+ 30 Sho-Time L/16 1360   IF 19 SCH   PIED H 11:12:49 163.160 03.07 1288.728   0
+ 31 Sho-Time Loft 3389   IF 19 BONA  SISP H 11:12:49  2/ 16  03.07 1288.709   0
+ 32 Sho-Time Loft  732   IF 19 SCH   BBWF H 11:12:50  3/ 16  03.07 1288.651   0
+--------------------------------- Above are 20 percent ------------------------
+ 33 Sho-Time Loft   32   IF 19 SCH   RC   H 11:12:51  4/ 16  03.09 1288.516   0
+ 34 Sho-Time Loft 23905  AU 19 JEDD  BB   H 11:12:52  5/ 16  03.09 1288.468   0
+ 35 Sho-Time Loft   31   IF 19 SCH   BC   H 11:12:52  6/ 16  03.10 1288.449   0
+ 36 Sho-Time Loft  114   IF 19 SCH   BC   H 11:12:53  7/ 16  03.10 1288.362   0
+ 37 Sho-Time Loft 14156  AU 19 ARPU  BC   H 11:12:54  8/ 16  03.12 1288.217   0
+ 38 Sho-Time Loft 1414   IF 19 SCH   BB   H 11:12:55  9/ 16  03.12 1288.198   0
+ 39 Sho-Time Loft 63528  IF 19 E     CHOC H 11:12:57 10/ 16  03.14 1287.986   0
+ 40 Sho-Time Loft  777   IF 19 SCH   BC   H 11:12:57 11/ 16  03.15 1287.929   0
+ 41 Sho-Time Loft  258   IF 19 SCH   BB   H 11:12:59 12/ 16  03.16 1287.813   0
+ 42 Hardluck L/10   43   AU 19 NCC   VLVT C 10:54:38 149.644 03.08 1286.995   0
+ 43 Hardluck Loft  620   IF 19 SCH   BC   H 10:54:46  2/ 10  03.16 1286.146   0
+ 44 Dessingue/25  1438   IF 19 SCH   BCK  H 11:30:52 175.804 04.08 1284.541   0
+ 45 Dessingue     6392   IF 19 FOYS  BB   H 11:30:52  2/ 25  04.08 1284.541   0
+ 46 Dessingue      755   IF 19 SVN          11:30:57  3/ 25  04.13 1284.097   0
+ 47 Dessingue      294   IF 19 SCH   BB   H 11:31:00  4/ 25  04.17 1283.786   0
+ 48 Dessingue      124   IF 19 SCH   BLK  H 11:31:03  5/ 25  04.20 1283.520   0
+ 49 Chesterlov/25 1747   IF 19 SCH   BC   H 10:52:47 147.877 03.39 1283.452   0
+ 50 TWO TOMS/1     145   IF 19 SCH   GRIZ C 11:27:39 173.244 04.22 1282.986   0
+ 51 Dessingue     2419   IF 19 NHF   RCK  H 11:31:10  6/ 25  04.26 1282.943   0
+ 52 Chesterlove    365   IF 19 SCH   BB   H 10:52:53  2/ 25  03.45 1282.819   0
+ 53 Dessingue      757   IF 19 SVN   BB   H 11:31:12  7/ 25  04.29 1282.721   0
+ 54 Dessingue      522   IF 19 SCH   BCK  H 11:31:13  8/ 25  04.29 1282.677   0
+ 55 Chesterlove   1659   IF 19 SCH   BCWF H 10:52:55  3/ 25  03.47 1282.609   0
+ 56 Chesterlove    174   IF 19 SCH   BB   H 10:52:57  4/ 25  03.49 1282.398   0
+ 57 Dessingue     2418   IF 19 NHF   BCK  H 11:31:21  9/ 25  04.37 1281.968   0
+ 58 Szady           24   IF 19 NCC   BB   H 11:05:04 22/ 25  04.15 1281.111   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/08/19-17:15
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: PENN YANN                    Young Bird Race            Flown: 09/07/2019
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Dessingue      569   AU 19 UTK   BB   H 11:33:15 10/ 25  06.31 1271.964   0
+ 60 Dessingue       92   IF 19 SCH   RCH  H 11:33:24 11/ 25  06.40 1271.180   0
+ 61 Dessingue     2421   IF 19 NHF   RCK  H 11:33:30 12/ 25  06.46 1270.658   0
+ 62 Dessingue     29064  IF 19 FOYS  BBWF H 11:33:34 13/ 25  06.50 1270.302   0
+ 63 RONS LOFT/15   740   IF 19 SCH   BB     10:49:21 143.396 06.15 1266.001   0
+ 64 KAZIK           49   AU 19 NCC   BLK    11:07:34  2/ 18  12.19 1232.960   0
+ 65 RONS LOFT     1035   IF 19 SCH   BLK    10:54:44  2/ 15  11.38 1232.713   0
+ 66 KAZIK         1630   IF 19 SCH   WHTE H 11:07:37  3/ 18  12.22 1232.677   0
+ 67 KAZIK         1669   IF 19 SCH   BB   H 11:07:57  4/ 18  12.42 1230.792   0
+ 68 KAZIK         1613   IF 19 SCH   BB     11:07:59  5/ 18  12.44 1230.603   0
+ 69 KAZIK         1614   IF 19 SCH   BB   H 11:08:01  6/ 18  12.46 1230.415   0
+ 70 Hardluck Loft   71   AU 19 NCC   BB   H 11:05:18  3/ 10  13.48 1223.169   0
+ 71 Dessingue      293   IF 19 SCH   SIL  H 11:42:58 14/ 25  16.14 1223.084   0
+ 72 Hardluck Loft  226   IF 19 SCH   BC   C 11:05:22  4/ 10  13.52 1222.790   0
+ 73 Hardluck Loft   70   AU 19 NCC   BB   H 11:05:32  5/ 10  14.02 1221.845   0
+ 74 Hardluck Loft   72   AU 19 NCC   BC   C 11:05:39  6/ 10  14.09 1221.184   0
+ 75 KAZIK         1632   IF 19 SCH   BB   H 11:09:54  7/ 18  14.39 1219.877   0
+ 76 Dessingue     2424   IF 19 NHF   BCK  H 11:43:51 15/ 25  17.07 1218.836   0
+ 77 Chesterlove    173   IF 19 SCH   BB   H 11:03:53  5/ 25  14.45 1216.844   0
+ 78 Chesterlove    426   IF 19 SCH   BC   H 11:03:55  6/ 25  14.47 1216.655   0
+ 79 Chesterlove   1770   IF 19 SCH   SPLS H 11:03:55  7/ 25  14.47 1216.655   0
+ 80 KAZIK         1618   IF 19 SCH   BBSP H 11:10:47  8/ 18  15.32 1214.997   0
+ 81 Chesterlove    432   IF 19 SCH   BC   H 11:04:57  8/ 25  15.49 1210.806   0
+ 82 Chesterlove   1910   IF 19 SCH   BC   H 11:04:57  9/ 25  15.49 1210.806   0
+ 83 Chesterlove   1742   IF 19 SCH   BC   H 11:05:11 10/ 25  16.03 1209.493   0
+ 84 Chesterlove   1743   IF 19 SCH   BB   H 11:08:06 11/ 25  18.58 1193.318   0
+ 85 Chesterlove    566   AU 19 UTK   RC   H 11:09:01 12/ 25  19.53 1188.324   0
+ 86 Chesterlove   1745   IF 19 SCH   GRIZ H 11:10:04 13/ 25  20.56 1182.654   0
+ 87 Chesterlove   1764   IF 19 SCH          11:10:57 14/ 25  21.49 1177.926   0
+ 88 Dessingue        7   IF 19 SCH   BB   H 12:00:40 16/ 25  33.57 1143.084   0
+ 89 KAZIK         1661   IF 19 SCH   BLK  H 11:26:44  9/ 18  31.29 1133.136   0
+ 90 RONS LOFT     2238   AU 19 FOYS  BC     11:14:46  3/ 15  31.40 1122.842   0
+ 91 Dessingue     1048   IF 19 SCH   BBWF H 12:05:40 17/ 25  38.56 1122.399   0
+ 92 Dessingue     2417   IF 19 NHF   SIL  H 12:05:45 18/ 25  39.01 1122.053   0
+ 93 Dessingue     2414   IF 19 NHF   BCK  H 12:05:47 19/ 25  39.03 1121.918   0
+ 94 Dessingue        8   IF 19 SCH   BBWF H 12:05:50 20/ 25  39.07 1121.680   0
+ 95 Dessingue      766   IF 19 SVN   BB   H 12:05:53 21/ 25  39.09 1121.511   0
+ 96 Dessingue     2425   IF 19 NHF   BCWF H 12:05:58 22/ 25  39.14 1121.179   0
+ 97 Dessingue      523   IF 19 SCH   BCK  H 12:06:03 23/ 25  39.19 1120.834   0
+ 98 Dessingue      525   IF 19 SCH   BB   H 12:06:13 24/ 25  39.29 1120.158   0
+ 99 Hardluck Loft  261   IF 19 SCH   BC   C 11:28:11  7/ 10  36.41 1105.710   0
+100 Hardluck Loft   45   AU 19 NCC   BB   C 11:28:16  8/ 10  36.46 1105.284   0
+-------------------------------------------------------------------------------
+No clockings were reported from DESSINGUE JR. out of 12 entries.

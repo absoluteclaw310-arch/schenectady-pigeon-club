@@ -1,0 +1,93 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/26/19-18:18
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ITHACA                       Young Bird Race            Flown: 08/24/2019
+Release(A): 07:00  Birds: 180   Lofts: 10                    Station: ITHACA NY
+Weather (Rel) SUNNY, NNW 5 MPH, 55 degrees  (Arr) SUNNY, NNE 5 MPH, 70 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/25      1366   IF 19 SCH   BB   H 10:02:58 131.174 00.00 1261.704  20
+  2 Szady         1342   IF 19 SCH   BB   H 10:03:38  2/ 25  00.40 1257.089  19
+  3 Szady          112   IF 19 SCH   BC   H 10:03:41  3/ 25  00.43 1256.747  18
+  4 Szady          719   IF 19 SCH   BB   H 10:03:43  4/ 25  00.45 1256.519  17
+  5 Szady         1373   IF 19 SCH   BB   H 10:03:44  5/ 25  00.46 1256.405  16
+  6 Sho-Time L/14  223   IF 19 SCH   SBB  H 10:12:35 137.208 01.11 1253.866  15
+  7 Sho-Time Loft  258   IF 19 SCH   BB   H 10:12:36  2/ 14  01.12 1253.790  14
+  8 Szady          491   IF 19 SCH   BC   H 10:04:07  6/ 25  01.09 1253.778  13
+  9 Sho-Time Loft  598   IF 19 SCH   BC   H 10:12:36  3/ 14  01.12 1253.757  12
+ 10 Sho-Time Loft  732   IF 19 SCH   BBWF H 10:12:37  4/ 14  01.13 1253.649  11
+ 11 Sho-Time Loft   28   IF 19 SCH   PEN  H 10:12:39  5/ 14  01.15 1253.421  10
+ 12 Szady         1327   IF 19 SCH   BB   H 10:04:32  7/ 25  01.34 1250.993   9
+ 13 Szady         1308   IF 19 SCH   BB   H 10:04:42  8/ 25  01.44 1249.807   8
+ 14 Szady         1322   IF 19 SCH   BC   H 10:04:49  9/ 25  01.50 1249.120   7
+ 15 Szady          501   IF 19 SCH   BB   H 10:04:53 10/ 25  01.54 1248.670   6
+ 16 Szady         1389   IF 19 SCH   SBB  H 10:04:55 11/ 25  01.57 1248.377   5
+ 17 Szady         1313   IF 19 SCH   CHOC H 10:05:01 12/ 25  02.03 1247.702   4
+ 18 Szady         1336   IF 19 SCH   BB   H 10:05:06 13/ 25  02.08 1247.141   3
+--------------------------------- Above are 10 percent ------------------------
+ 19 Szady         1374   IF 19 SCH   SIL  H 10:05:17 14/ 25  02.19 1245.895   2
+ 20 Sho-Time Loft  105   IF 19 SCH   BC   H 10:13:53  6/ 14  02.30 1245.427   1
+ 21 Sho-Time Loft   31   IF 19 SCH   BC   H 10:13:59  7/ 14  02.35 1244.859   0
+ 22 Hardluck L/12 54367  AU 19 ARPU  SIL  H 09:58:43 126.396 02.24 1244.670   0
+ 23 KAZIK/25      1664   IF 19 SCH   CHSP H 10:04:01 129.256 03.42 1236.245   0
+ 24 KAZIK         1636   IF 19 SCH   BB   H 10:04:17  2/ 25  03.58 1234.456   0
+ 25 KAZIK         1661   IF 19 SCH   BLK  H 10:04:21  3/ 25  04.02 1234.010   0
+ 26 Hardluck Loft   43   AU 19 NCC   VLVT C 10:01:11  2/ 12  04.53 1227.681   0
+ 27 Hardluck Loft  310   IF 19 SCH   RC   C 10:01:11  3/ 12  04.53 1227.681   0
+ 28 Chesterlov/25 1731   IF 19 SCH   BB   H 09:59:15 124.589 05.27 1223.300   0
+ 29 Chesterlove    365   IF 19 SCH   BB   H 09:59:17  2/ 25  05.29 1223.073   0
+ 30 Chesterlove   1733   IF 19 SCH   CHOC H 09:59:19  3/ 25  05.31 1222.845   0
+ 31 Chesterlove    173   IF 19 SCH   BB   H 09:59:20  4/ 25  05.32 1222.732   0
+ 32 Chesterlove   1909   IF 19 SCH   BB   H 09:59:20  5/ 25  05.32 1222.732   0
+ 33 Chesterlove   1732   IF 19 SCH   CHOC H 09:59:29  6/ 25  05.41 1221.710   0
+ 34 Chesterlove   1911   IF 19 SCH   BC   H 09:59:30  7/ 25  05.42 1221.596   0
+ 35 Chesterlove    174   IF 19 SCH   BB   H 09:59:31  8/ 25  05.43 1221.483   0
+ 36 ERGLIS/25       14   IF 19 EMPR  BC     10:29:42 144.955 07.29 1216.596   0
+--------------------------------- Above are 20 percent ------------------------
+ 37 ERGLIS          25   IF 19 EMPR  BLK    10:29:44  2/ 25  07.31 1216.402   0
+ 38 ERGLIS          15   IF 19 EMPR         10:29:52  3/ 25  07.39 1215.629   0
+ 39 Szady         1319   IF 19 SCH   BC   H 10:10:11 15/ 25  07.13 1213.820   0
+ 40 Chesterlove    426   IF 19 SCH   BC   H 10:01:00  9/ 25  07.12 1211.473   0
+ 41 Sho-Time Loft 3389   IF 19 BONA  SISP H 10:19:38  8/ 14  08.15 1209.547   0
+ 42 Sho-Time Loft   27   IF 19 SCH   BC   H 10:19:47  9/ 14  08.24 1208.649   0
+ 43 RONS LOFT/12   740   IF 19 SCH   BB     09:52:54 117.667 08.45 1197.767   0
+ 44 Hardluck Loft   94   AU 19 NCC   BBSP C 10:07:32  4/ 12  11.13 1186.135   0
+ 45 Hardluck Loft  583   IF 19 SCH   GRIZ H 10:07:39  5/ 12  11.21 1185.345   0
+ 46 Hardluck Loft  311   IF 19 SCH   VLVT C 10:07:46  6/ 12  11.27 1184.662   0
+ 47 MANGE MOOSE/6  187   IF 19 SCH   DCWF H 10:20:01 133.802 13.22 1177.303   0
+ 48 Hardluck Loft  426   IF 19 NCC   SLTE C 10:10:08  7/ 12  13.50 1169.875   0
+ 49 RONS LOFT     2238   AU 19 FOYS  BC     09:57:05  2/ 12  12.56 1169.472   0
+ 50 Hardluck Loft  309   IF 19 SCH   RC   H 10:14:13  8/ 12  17.54 1145.341   0
+ 51 Sho-Time Loft 63528  IF 19 E     CHOC H 10:32:07 10/ 14  20.44 1138.378   0
+ 52 Szady         1309   IF 19 SCH   BBWF H 10:27:20 16/ 25  24.22 1113.414   0
+ 53 Chesterlove   1907   IF 19 SCH   BB   H 10:17:09 10/ 25  23.21 1112.232   0
+ 54 MANGE MOOSE    510   IF 19 SCH   BB   H 10:34:19  2/  6  27.40 1098.787   0
+ 55 Sho-Time Loft 14156  AU 19 ARPU  BC   H 10:42:55 11/ 14  31.31 1083.286   0
+ 56 Szady           24   IF 19 NCC   BB   H 10:33:10 17/ 25  30.11 1082.981   0
+ 57 KAZIK          301   IF 19 NWC   BC   H 10:30:14  4/ 25  29.55 1082.082   0
+ 58 MANGE MOOSE    567   AU 19 UTK   SISP H 10:37:50  3/  6  31.12 1080.974   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/26/19-18:18
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ITHACA                       Young Bird Race            Flown: 08/24/2019
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Szady          283   IF 19 SCH   BB   H 10:35:34 18/ 25  32.36 1070.883   0
+ 60 Szady         1323   IF 19 SCH   BB   H 10:35:42 19/ 25  32.44 1070.213   0
+ 61 Sho-Time Loft  113   IF 19 SCH   BC   H 10:46:09 12/ 14  34.45 1067.751   0
+ 62 Thank God /24 1350   IF 19 SCH          10:45:15 136.142 35.20 1063.747   0
+ 63 Szady         1347   IF 19 SCH   BB   H 10:37:04 20/ 25  34.06 1063.475   0
+ 64 Thank God 4 J   99   AU 19 EWA          10:47:09  2/ 24  37.14 1054.849   0
+ 65 Thank God 4 J 1057   IF 19 SCH          10:48:30  3/ 24  38.35 1048.617   0
+ 66 Szady          200   IF 19 SCH   BLK  H 10:40:17 21/ 25  37.19 1047.963   0
+ 67 Szady          202   IF 19 SCH   BBSP H 10:40:56 22/ 25  37.57 1044.919   0
+ 68 Sho-Time Loft  597   IF 19 SCH   BB   H 10:53:01 13/ 14  41.38 1036.272   0
+ 69 Szady         1398   IF 19 SCH   BB   H 10:51:00 23/ 25  48.02  999.349   0
+ 70 Hardluck Loft   99   IF 19 SCH   SISP H 10:46:21  9/ 12  50.02  982.758   0
+ 71 RONS LOFT     2245   AU 19 FOYS  BC     10:30:58  3/ 12  46.49  981.643   0
+ 72 MANGE MOOSE    210   IF 19 SCH   BB   H 11:03:31  4/  6  56.52  967.033   0
+ 73 MANGE MOOSE    346   IF 19 SCH   BC   H 11:15:43  5/  6  01:09  920.867   0
+ 74 Sho-Time Loft  257   IF 19 SCH   BB   H 11:31:05 14/ 14  01:19  890.785   0
+ 75 Szady          492   IF 19 SCH   CHOC H 16:19:58 24/ 25  06:16  412.278   0
+-------------------------------------------------------------------------------
+No clockings were reported from Schillinger loft out of 12 entries.

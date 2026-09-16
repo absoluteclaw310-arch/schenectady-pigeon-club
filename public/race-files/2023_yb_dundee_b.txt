@@ -1,0 +1,63 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/04/23-17:24
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DUNDEE B                     Young Bird Race            Flown: 09/02/2023
+Release(A): 09:30  Birds: 70    Lofts: 5                      Station: DUNDEE A
+Weather (Rel) PT CLOUDY, ssw 5MPH, 55 degrees  (Arr) PTLY CLOUD, SW 6MPH, 78 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/20 3627   IF 23 SCH   RED  H 11:50:18 123.202 00.00 1545.481  20
+  2 HardLuck L/25 1285   IF 23 SCH   GRIZ H 12:23:04 147.112 05.32 1496.010  19
+  3 HardLuck Loft  760   IF 23 NCC   BC   H 12:23:22  2/ 25  05.50 1493.350  18
+  4 HardLuck Loft 3761   IF 23 SCH   BBSP H 12:24:58  3/ 25  07.26 1479.765  17
+  5 HardLuck Loft 3739   IF 23 SCH   RC   C 12:24:58  4/ 25  07.26 1479.723  16
+  6 HardLuck Loft 1282   IF 23 SCH   RC   H 12:24:59  5/ 25  07.27 1479.667  15
+  7 HardLuck Loft 1216   IF 23 PGC   SLTE H 12:25:01  6/ 25  07.29 1479.385  14
+--------------------------------- Above are 10 percent ------------------------
+  8 HardLuck Loft 1291   IF 23 SCH   GRIZ H 12:25:01  7/ 25  07.29 1479.342  13
+  9 HardLuck Loft 3642   IF 23 SCH   SIL  H 12:25:01  8/ 25  07.29 1479.342  12
+ 10 HardLuck Loft 3633   IF 23 SCH   RED  C 12:25:03  9/ 25  07.31 1479.075  11
+ 11 HardLuck Loft 1280   IF 23 SCH   GRIZ H 12:25:03 10/ 25  07.31 1479.033  10
+ 12 HardLuck Loft 1279   IF 23 SCH   BB   H 12:25:04 11/ 25  07.32 1478.892   9
+ 13 HardLuck Loft 3004   IF 23 SCH   GRIZ H 12:25:05 12/ 25  07.33 1478.737   8
+ 14 HardLuck Loft 1278   IF 23 SCH   RC   H 12:25:06 13/ 25  07.35 1478.554   7
+--------------------------------- Above are 20 percent ------------------------
+ 15 HardLuck Loft 3632   IF 23 SCH   GRIZ H 12:25:17 14/ 25  07.45 1477.092   6
+ 16 HardLuck Loft 3631   IF 23 SCH   RC   H 12:25:18 15/ 25  07.46 1476.909   5
+ 17 HardLuck Loft 1288   IF 23 SCH   SIL  H 12:25:18 16/ 25  07.47 1476.867   4
+ 18 HardLuck Loft 3637   IF 23 SCH   BB   C 12:25:19 17/ 25  07.47 1476.797   3
+ 19 HardLuck Loft 3641   IF 23 SCH   SIL  H 12:25:19 18/ 25  07.47 1476.741   2
+ 20 TNT LOFT/6    3509   IF 23 SCH   DC   H 12:22:52 144.956 07.47 1475.776   1
+ 21 TNT LOFT      3506   IF 23 SCH   DC   H 12:22:56  2/  6  07.51 1475.307   0
+ 22 Chesterlov/10 1236   IF 23 SCH   BCWF H 12:24:20 145.324 08.51 1467.027   0
+ 23 Chesterlove   3701   IF 23 SCH   BC   H 12:24:44  2/ 10  09.15 1463.585   0
+ 24 Chesterlove   3706   IF 23 SCH   BB   H 12:24:49  3/ 10  09.20 1462.943   0
+ 25 Button Hill L 1489   IF 23 SCH   SILV H 11:58:37  2/ 20  08.19 1458.948   0
+ 26 Button Hill L 3722   IF 23 SCH   GRIZ H 11:58:37  3/ 20  08.19 1458.899   0
+ 27 Button Hill L 3317   IF 23 SCH   BRZ  H 11:58:38  4/ 20  08.20 1458.801   0
+ 28 Button Hill L 22761  AU 23 OOO   BC   H 11:58:40  5/ 20  08.22 1458.507   0
+ 29 Button Hill L   29   AU 23 NCC   GRIZ H 11:58:40  6/ 20  08.22 1458.474   0
+ 30 Button Hill L 3564   IF 23 SCH   BC   H 11:58:42  7/ 20  08.23 1458.196   0
+ 31 Button Hill L 1490   IF 23 SCH   BB   H 11:58:42  8/ 20  08.24 1458.163   0
+ 32 Button Hill L 3787   IF 23 SCH   BB   H 11:58:44  9/ 20  08.26 1457.837   0
+ 33 Chesterlove   1255   IF 23 SCH   BB   H 12:26:36  4/ 10  11.07 1448.185   0
+ 34 Chesterlove   1243   IF 23 SCH   BC   H 12:26:39  5/ 10  11.10 1447.775   0
+ 35 HardLuck Loft 1289   IF 23 SCH   GRIZ H 12:29:11 19/ 25  11.39 1444.970   0
+ 36 HardLuck Loft 1287   IF 23 SCH   SIL  H 12:29:14 20/ 25  11.42 1444.527   0
+ 37 HardLuck Loft 3558   IF 23 SCH   SIL  H 12:29:14 21/ 25  11.42 1444.473   0
+ 38 HardLuck Loft 3593   IF 23 SCH   GRIZ H 12:29:15 22/ 25  11.43 1444.379   0
+ 39 HardLuck Loft 3562   IF 23 SCH   GRIZ C 12:29:15 23/ 25  11.44 1444.325   0
+ 40 Button Hill L 3578   IF 23 SCH   SLV  H 12:04:44 10/ 20  14.26 1401.279   0
+ 41 Button Hill L 3577   IF 23 SCH   SILV H 12:04:48 11/ 20  14.30 1400.720   0
+ 42 Button Hill L 3684   IF 23 SCH   SLV    12:04:50 12/ 20  14.32 1400.344   0
+ 43 Northcrest /9 3691   IF 23 SCH   BB   H 12:47:38 152.685 23.46 1359.630   0
+ 44 Northcrest Lo 3606   IF 23 SCH   BC   H 12:48:08  2/  9  24.15 1356.290   0
+ 45 Northcrest Lo 3688   IF 23 SCH   BCWF H 12:53:03  3/  9  29.10 1323.384   0
+ 46 Chesterlove   1242   IF 23 SCH   BC   H 12:50:22  6/ 10  34.53 1276.397   0
+ 47 HardLuck Loft 3561   IF 23 SCH   GRIZ H 12:57:41 24/ 25  40.10 1246.601   0
+ 48 TNT LOFT      3511   IF 23 SCH   GRIZ H 12:57:40  3/  6  42.35 1228.520   0
+ 49 Northcrest Lo 3692   IF 23 SCH   BCWF H 13:21:47  4/  9  57.54 1159.369   0
+ 50 Northcrest Lo 3778   IF 23 SCH   BB   H 14:19:05  5/  9  01:55  929.554   0
+ 51 Northcrest Lo 1074   IF 23 SCH   RC   H 17:06:17  6/  9  04:42  588.935   0
+ 52 Northcrest Lo   39   AU 23 NCC   BBWF H 17:09:05  7/  9  04:45  585.341   0
+ 53 Northcrest Lo 3790   IF 23 SCH   BB   H 19:00:14  8/  9  06:36  471.253   0

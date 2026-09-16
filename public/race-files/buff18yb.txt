@@ -1,0 +1,72 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            10/14/18-19:24
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: BUFFALO                      Young Bird Race            Flown: 10/14/2018
+Release(B): 09:00  Birds: 77    Lofts: 9                       Station: BUFFALO
+Weather (Rel) SUNNY, SSW 7 MPH, 45 degrees  (Arr) SUNNY, N 7 MPH, 55 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/23      1913   IF 18 SCH   BB   H 14:10:29 246.446 00.00 1396.892  20
+  2 Szady         1881   IF 18 SCH   BB   H 14:10:31  2/ 23  00.02 1396.742  19
+  3 Szady         1561   IF 18 SCH   BC   H 14:10:32  3/ 23  00.02 1396.705  18
+  4 Szady         1577   IF 18 SCH   SIL  H 14:10:35  4/ 23  00.06 1396.442  17
+  5 Szady          890   IF 18 SCH   BB   H 14:10:39  5/ 23  00.09 1396.180  16
+  6 Szady         1547   IF 18 SCH   BB   H 14:10:40  6/ 23  00.11 1396.068  15
+  7 Szady         1541   IF 18 SCH   BCWF H 14:10:42  7/ 23  00.12 1395.955  14
+  8 Szady         1873   IF 18 SCH   BB   H 14:10:46  8/ 23  00.16 1395.656  13
+--------------------------------- Above are 10 percent ------------------------
+  9 Szady          851   IF 18 SCH   BB   H 14:10:49  9/ 23  00.20 1395.394  12
+ 10 Szady         1813   IF 18 SCH   BC   H 14:10:51 10/ 23  00.21 1395.274  11
+ 11 Szady          832   IF 18 SCH   BWF  H 14:11:10 11/ 23  00.40 1393.862  10
+ 12 TAll Tree /12 1015   IF 18 SCH   BB     14:14:22 246.772 03.27 1381.508   9
+ 13 TAll Tree lof 1113   IF 18 SCH   BB     14:14:37  2/ 12  03.42 1380.410   8
+ 14 TAll Tree lof 1910   IF 18 SCH   BB     14:14:46  3/ 12  03.51 1379.752   7
+ 15 Sho-Time L/11 1616   IF 18 SCH   BB   H 14:23:33 253.445 04.13 1378.623   6
+ 16 Sho-Time Loft 1629   IF 18 SCH   BB   H 14:23:38  2/ 11  04.19 1378.247   5
+--------------------------------- Above are 20 percent ------------------------
+ 17 Sho-Time Loft 1005   IF 18 SCH   BC   H 14:23:39  3/ 11  04.19 1378.211   4
+ 18 Hardluck Lo/3 1060   IF 18 SCH   BC   C 14:09:25 237.658 10.00 1351.746   3
+ 19 Hardluck Loft 24166  AU 18 ARPU  BC   C 14:11:10  2/  3  11.45 1344.115   2
+ 20 KAZIK/8        638   IF 18 SCH   BB     14:19:16 240.278 16.31 1324.563   1
+ 21 KAZIK          626   IF 18 SCH   BC     14:19:52  2/  8  17.07 1322.079   0
+ 22 TAll Tree lof 1902   IF 18 SCH   BB   H 14:31:12  4/ 12  20.18 1311.235   0
+ 23 Sho-Time Loft 1664   IF 18 SCH   BB   H 14:43:27  4/ 11  24.07 1298.752   0
+ 24 Sho-Time Loft 1663   IF 18 SCH   PEN  H 14:44:25  5/ 11  25.06 1295.069   0
+ 25 Sho-Time Loft 1598   IF 18 SCH   SIL  C 14:45:56  6/ 11  26.37 1289.410   0
+ 26 Hardluck Loft 1067   IF 18 SCH   BC   H 14:24:35  3/  3  25.10 1288.560   0
+ 27 Chesterlove/3  545   IF 18 SCH          14:22:21 235.969 25.02 1288.365   0
+ 28 RONS LOFT/8   1267   IF 18 SCH   BB     14:19:37 233.733 25.07 1287.071   0
+ 29 Szady         1914   IF 18 SCH   BB   H 14:43:50 12/ 23  33.20 1261.439   0
+ 30 Szady         1682   IF 18 SCH   BC   H 14:57:31 13/ 23  47.01 1213.161   0
+ 31 KAZIK          613   IF 18 SCH   BC     14:59:32  3/  8  56.47 1176.216   0
+ 32 Creekside l/5  927   AU 18 SYR   BB     15:07:24 245.219 58.26 1174.703   0
+ 33 Szady         1569   IF 18 SCH   RC   H 15:14:51 14/ 23  01:04 1157.060   0
+ 34 Szady         1675   IF 18 SCH   CHOC H 15:14:53 15/ 23  01:04 1156.958   0
+ 35 TAll Tree lof 1909   IF 18 SCH   SIL    15:21:40  5/ 12  01:10 1137.905   0
+ 36 TAll Tree lof 1020   IF 18 SCH   BC     15:24:26  6/ 12  01:13 1129.696   0
+ 37 RONS LOFT     1221   IF 18 SCH   RC     15:05:54  2/  8  01:11 1124.267   0
+ 38 Szady         24106  AU 18 ARPU  BWF  H 15:28:31 16/ 23  01:18 1116.327   0
+ 39 Szady         1915   IF 18 SCH   BB   H 15:28:33 17/ 23  01:18 1116.231   0
+ 40 TAll Tree lof 1723   IF 18 SCH   BB   C 15:30:29  7/ 12  01:19 1112.199   0
+ 41 RONS LOFT     1239   IF 18 SCH   RED    15:19:28  3/  8  01:24 1084.072   0
+ 42 TAll Tree lof 1014   IF 18 SCH   BB   H 15:47:27  8/ 12  01:36 1065.892   0
+ 43 Szady         1674   IF 18 SCH   BB   H 15:55:49 18/ 23  01:45 1043.053   0
+ 44 Szady         1659   IF 18 SCH   RC   H 16:06:14 19/ 23  01:55 1017.559   0
+ 45 Creekside lof 1816   IF 18 SCH   BLK    16:06:33  2/  5  01:57 1011.806   0
+ 46 RONS LOFT     1223   IF 18 SCH          15:52:15  4/  8  01:57  997.863   0
+ 47 RONS LOFT     1242   IF 18 SCH   VLVT   15:52:20  5/  8  01:57  997.662   0
+ 48 MANGE MOOSE/4 1777   IF 18 SCH   BBWF H 16:16:59 245.897 02:07  990.376   0
+ 49 Sho-Time Loft 1612   IF 18 SCH   BB   H 16:33:57  7/ 11  02:14  982.618   0
+ 50 RONS LOFT     1265   IF 18 SCH   BKPD   16:11:24  6/  8  02:16  953.568   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            10/14/18-19:24
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: BUFFALO                      Young Bird Race            Flown: 10/14/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 TAll Tree lof 1978   IF 18 SCH   BCSP H 16:36:41  9/ 12  02:25  950.979   0
+ 52 MANGE MOOSE   1785   IF 18 SCH   BC   H 17:04:42  2/  4  02:54  892.872   0
+ 53 RONS LOFT     1226   IF 18 SCH   BC     16:51:39  7/  8  02:57  872.192   0
+ 54 Szady         1916   IF 18 SCH   BB   H 17:47:31 20/ 23  03:37  822.192   0
+ 55 TAll Tree lof 1018   IF 18 SCH   SIL    18:20:47 10/ 12  04:09  774.454   0
+ 56 Chesterlove    249   IF 18 SCH          18:25:28  2/  3  04:28  734.446   0

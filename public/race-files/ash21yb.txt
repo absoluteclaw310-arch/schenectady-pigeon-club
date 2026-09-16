@@ -1,0 +1,35 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/19/21-19:10
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ASHTABULA                    Young Bird Race            Flown: 10/18/2021
+Release(A): 08:30  Birds: 38    Lofts: 4                  Station: ASHTABULA OH
+Weather (Rel) CLOUDY, NW 11 MPH, 47 degrees  (Arr) RAIN SHOWERS, NW 15 MPH, 61 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time L/12 2294   IF 21 SCH   RED  H 15:25:23 359.544 00.00 1523.352  20
+  2 Sho-Time Loft 1302   IF 21 SCH   BB   H 15:25:26  2/ 12  00.03 1523.162  19
+  3 Sho-Time Loft 2388   IF 21 SCH   BB   H 15:37:00  3/ 12  11.36 1481.944  18
+  4 Sho-Time Loft 2093   IF 21 SCH   BC   H 15:51:54  4/ 12  26.30 1431.975  17
+--------------------------------- Above are 10 percent ------------------------
+  5 Sho-Time Loft 2241   IF 21 SCH   BB   H 15:51:56  5/ 12  26.32 1431.846  16
+  6 Sho-Time Loft 2032   IF 21 SCH   BBSP H 16:01:46  6/ 12  36.23 1400.664  15
+  7 RONS LOFT/16  2358   IF 21 SCH   BC   H 15:39:28 339.988 36.40 1393.254  14
+  8 RONS LOFT     2260   IF 21 SCH   CHCK H 15:39:29  2/ 16  36.42 1393.178  13
+--------------------------------- Above are 20 percent ------------------------
+  9 RONS LOFT     2303   IF 21 SCH   BC   H 15:41:23  3/ 16  38.35 1387.074  12
+ 10 Sho-Time Loft 1338   IF 21 SCH   BB   H 16:07:53  7/ 12  42.30 1381.949  11
+ 11 RONS LOFT     2188   IF 21 SCH   BC   H 15:46:46  4/ 16  43.59 1369.952  10
+ 12 Hardluck Lo/8 2202   IF 21 SCH   PIED H 16:04:54 347.755 53.07 1345.438   9
+ 13 Hardluck Loft 21875  AU 21 ARPU  BBWF C 16:04:55  2/  8  53.09 1345.359   8
+ 14 Hardluck Loft 2035   IF 21 SCH   BC   H 16:04:57  3/  8  53.11 1345.275   7
+ 15 Sho-Time Loft 2113   IF 21 SCH   BC   H 16:43:37  8/ 12  01:18 1281.919   6
+ 16 Hardluck Loft 21874  AU 21 ARPU  BB   H 16:35:03  4/  8  01:23 1261.794   5
+ 17 Hardluck Loft 2229   IF 21 SCH   BC   H 16:53:45  5/  8  01:41 1214.935   4
+ 18 Sho-Time Loft 2094   IF 21 SCH   BB   H 17:25:17  9/ 12  01:59 1182.132   3
+ 19 Sho-Time Loft 2124   IF 21 SCH   BB   H 17:25:19 10/ 12  01:59 1182.070   2
+ 20 RONS LOFT     2368   IF 21 SCH   BB   H 16:58:34  5/ 16  01:55 1176.565   1
+ 21 Sho-Time Loft 1329   IF 21 SCH   BC   H 17:32:03 11/ 12  02:06 1167.379   0
+ 22 RONS LOFT     2365   IF 21 SCH   BB   H 17:09:05  6/ 16  02:06 1152.698   0
+ 23 RONS LOFT     2259   IF 21 SCH   GRIZ H 17:29:40  7/ 16  02:26 1108.748   0
+ 24 RONS LOFT     2017   IF 21 SCH   SILV H 17:29:40  8/ 16  02:26 1108.731   0
+ 25 LaDuke & So/2 15203  AU 21 FOYS        -09:56:58 369.375 06:14  811.644   0

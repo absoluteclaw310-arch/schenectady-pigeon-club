@@ -1,0 +1,122 @@
+WinSpeed-1                      NCC SCH UTK COMBINE             05/24/19-21:37
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CLEVELAND 19                  Old Bird Race             Flown: 05/24/2019
+Release(A): 07:00  Birds: 145   Lofts: 12                 Station: CLEVELAND-19
+Weather (Rel) CLEAR, WSW 7, 53 degrees   (Arr) PARTLY CLD, WNW 17, 78 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 EWA LOFT/8      49   AU 17 EWA   SIL  C 14:54:35 410.069 00.00 1520.747  20
+  2 KAZIK/20      1634   IF 17 SCH   SIL    14:50:39 402.988 04.15 1506.976  19
+  3 HARDLUCK L/10  965   IF 17 SCH   RC   H 14:48:00 400.150 04.53 1504.838  18
+  4 HARDLUCK LOFT  320   IF 16 SCH   GRIZ H 14:48:03  2/ 10  04.56 1504.678  17
+  5 KAZIK         1354   IF 18 SCH   BC   H 14:52:56  2/ 20  06.32 1499.700  16
+  6 Andrew Rej/25 1680   AU 15 UTK   BBWF H 13:59:28 352.043 12.02 1477.102  15
+  7 Andrew Rejman  367   AU 17 UTK   BC   H 13:59:47  2/ 25  12.21 1475.987  14
+  8 EWA LOFT       506   IF 17 SCH   SIL  C 15:14:51  2/  8  20.16 1458.464  13
+  9 HARDLUCK LOFT  968   IF 17 SCH   BB   H 15:08:08  3/ 10  25.01 1442.770  12
+ 10 HARDLUCK LOFT   34   IF 17 EMP   BB   H 15:11:01  4/ 10  27.54 1434.298  11
+ 11 IRON MOUNTA/5 1738   IF 17 CMC   BB   C 15:25:40 407.873 33.37 1419.625  10
+ 12 HARDLUCK LOFT 1060   IF 18 SCH   BC   C 15:17:42  5/ 10  34.35 1415.038   9
+ 13 ERGLIS/25      444   IF 17 EMP   BB   H 15:41:35 418.936 36.44 1413.634   8
+ 14 ERGLIS         100   IF 15 EMP   BB   C 15:44:35  2/ 25  39.44 1405.550   7
+ 15 KAZIK         1353   IF 18 SCH   BC   H 15:24:46  3/ 20  38.22 1405.121   6
+--------------------------------- Above are 10 percent ------------------------
+ 16 ERGLIS          82   IF 15 EMP   RC   H 15:44:59  3/ 25  40.08 1404.479   5
+ 17 Lopez Loft/13  431   AU 17 UTK   BBWF C 14:09:25 340.825 34.58 1396.898   4
+ 18 Andrew Rejman  362   AU 17 UTK   BBWF H 14:24:10  3/ 25  36.44 1394.960   3
+ 19 Andrew Rejman  184   AU 16 UTK   BCSP H 14:24:18  4/ 25  36.52 1394.542   2
+ 20 Andrew Rejman  114   AU 16 UTK   BBWF C 14:24:19  5/ 25  36.53 1394.489   1
+ 21 KAZIK          616   IF 18 SCH   BB   H 15:28:47  4/ 20  42.23 1394.028   0
+ 22 ERGLIS         407   IF 17 EMP   BC   H 15:49:07  4/ 25  44.16 1393.507   0
+ 23 Andrew Rejman  349   AU 17 UTK   BLK  H 14:26:17  6/ 25  38.51 1388.344   0
+ 24 HARDLUCK LOFT  612   IF 16 SCH   WHGR C 15:27:51  6/ 10  44.44 1386.757   0
+ 25 CHESTER LOV/6  155   IF 13 EMP   BC   H 15:27:13 398.352 46.11 1382.247   0
+ 26 RANCH LOFT/5   720   IF 17 NCC   BC   C 15:38:15 405.591 48.50 1377.405   0
+ 27 ERGLIS         218   IF 18 EMPR  INDB H 15:56:25  5/ 25  51.34 1374.543   0
+ 28 KAZIK         1587   IF 18 SCH   BB   H 15:37:42  5/ 20  51.18 1370.018   0
+ 29 Andrew Rejman 1678   AU 15 UTK   DCWF C 14:32:39  7/ 25  45.13 1368.817   0
+--------------------------------- Above are 20 percent ------------------------
+ 30 CHESTER LOVE   180   IF 13 EMP   BB   H 15:32:23  2/  6  51.21 1368.309   0
+ 31 Lopez Loft     215   AU 17 UTK   BCWF H 14:19:14  2/ 13  44.47 1365.678   0
+ 32 Andrew Rejman 1023   AU 17 SYR   BLK  C 14:34:03  8/ 25  46.37 1364.596   0
+ 33 Andrew Rejman   74   AU 18 UTK   BB   C 14:35:33  9/ 25  48.07 1360.103   0
+ 34 Andrew Rejman  356   AU 17 UTK   BB   H 14:35:41 10/ 25  48.15 1359.705   0
+ 35 ERGLIS         200   IF 16 EMP   RC   H 16:03:26  6/ 25  58.35 1356.796   0
+ 36 Lopez Loft     288   AU 16 UTK   BC   H 14:24:10  3/ 13  49.43 1350.509   0
+ 37 Savage lof/19 8960   AU 18 NYKA  BC   H 14:48:44 355.921 56.49 1336.411   0
+ 38 CHESTER LOVE   267   IF 16 EMP   BC   C 15:45:03  3/  6  01:04 1335.299   0
+ 39 EWA LOFT       311   AU 18 UTK   BC   H 16:02:06  3/  8  01:07 1331.343   0
+ 40 Lopez Loft     219   AU 17 UTK   BCWF H 14:31:39  4/ 13  57.12 1328.133   0
+ 41 ERGLIS         203   IF 16 EMP   BB   H 16:16:37  7/ 25  01:11 1324.660   0
+ 42 ERGLIS         180   IF 17 NHF   BC   H 16:20:28  8/ 25  01:15 1315.561   0
+ 43 Andrew Rejman 1616   AU 15 UTK   BB   C 14:53:05 11/ 25  01:05 1309.695   0
+ 44 Lopez Loft     408   AU 18 UTK   BCWF H 14:39:40  5/ 13  01:05 1304.970   0
+ 45 Andrew Rejman  341   AU 17 UTK   BKSP C 14:55:35 12/ 25  01:08 1302.810   0
+ 46 Lopez Loft     237   AU 17 UTK   BBWF H 14:43:08  6/ 13  01:08 1295.202   0
+ 47 EWA LOFT      1139   IF 17 SCH   BC   H 16:21:52  4/  8  01:27 1284.506   0
+ 48 KAZIK          612   IF 18 SCH   BC   C 16:13:49  6/ 20  01:27 1280.673   0
+ 49 KAZIK          778   IF 18 NCC   BB   C 16:19:15  7/ 20  01:32 1268.231   0
+ 50 KAZIK         1962   IF 18 SCH   BB   H 16:19:51  8/ 20  01:33 1266.872   0
+ 51 Andrew Rejman 1003   IF 17 SCH   BB   C 15:12:52 13/ 25  01:25 1257.125   0
+ 52 HARDLUCK LOFT  182   IF 17 PJL   VELV C 16:21:23  7/ 10  01:38 1254.516   0
+ 53 Andrew Rejman 1554   AU 15 UTK   BC   H 15:14:14 14/ 25  01:26 1253.649   0
+ 54 ERGLIS         105   IF 18 EMPR  BB   H 16:54:19  9/ 25  01:49 1240.631   0
+ 55 Andrew Rejman  355   AU 17 UTK   BB   H 15:21:41 15/ 25  01:34 1235.032   0
+ 56 Savage loft    501   AU 16 UTK   GRIZ C 15:28:28  2/ 19  01:36 1231.979   0
+ 57 Savage loft    510   AU 18 UTK   BC   C 15:28:31  3/ 19  01:36 1231.858   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             05/27/19-21:37
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: CLEVELAND 19                  Old Bird Race             Flown: 05/24/2019
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 Savage loft   5607   AU 18 AA    BC   H 15:28:45  4/ 19  01:36 1231.293   0
+ 59 ERGLIS         304   IF 16 NHF   INDI C 16:59:23 10/ 25  01:54 1230.144   0
+ 60 Savage loft    511   AU 18 UTK   DC   C 15:30:04  5/ 19  01:38 1228.115   0
+ 61 Savage loft   8274   AU 18 FFF   RC   H 15:30:28  6/ 19  01:38 1227.152   0
+ 62 KAZIK         1629   IF 17 SCH   BRN    16:47:52  9/ 20  02:01 1206.495   0
+ 63 IRON MOUNTAIN  137   AU 17 NCC        C 16:55:04  2/  5  02:03 1206.348   0
+ 64 CHESTER LOVE   204   IF 15 EMP   SLT  C 16:41:25  4/  6  02:00 1205.846   0
+ 65 Andrew Rejman  181   AU 16 UTK   BBSP H 15:36:57 16/ 25  01:49 1198.559   0
+ 66 HARDLUCK LOFT 1930   IF 18 SCH   BB   C 16:48:46  8/ 10  02:05 1196.169   0
+ 67 Lopez Loft      11   AU 16 UTK   BBSP C 15:21:50  7/ 13  01:47 1195.320   0
+ 68 KAZIK          603   IF 18 SCH   BC     16:55:03 10/ 20  02:08 1191.930   0
+ 69 CHESTER LOVE   211   IF 15 EMP   BCWF   16:49:16  5/  6  02:08 1189.782   0
+ 70 ERGLIS         125   IF 18 EMPR  BC   H 17:24:18 11/ 25  02:19 1181.048   0
+ 71 Andrew Rejman  302   AU 17 UTK   BB   C 15:45:23 17/ 25  01:57 1179.320   0
+ 72 Lopez Loft     437   AU 18 UTK   BC   C 15:38:41  8/ 13  02:04 1156.488   0
+ 73 Savage loft   2044   AU 15 UTK   BB   C 16:05:24  7/ 19  02:13 1148.552   0
+ 74 Savage loft   5606   AU 18 AA    BC   H 16:05:51  8/ 19  02:13 1147.605   0
+ 75 IRON MOUNTAIN  128   AU 17 NCC        C 17:27:47  3/  5  02:35 1143.479   0
+ 76 Lopez Loft     405   AU 18 UTK   BCSP H 15:45:30  9/ 13  02:11 1141.487   0
+ 77 Lopez Loft     227   AU 17 UTK   BC   H 15:45:46 10/ 13  02:11 1140.908   0
+ 78 Andrew Rejman  314   AU 17 UTK   DCSP C 16:05:08 18/ 25  02:17 1136.593   0
+ 79 ERGLIS         184   IF 17 NHF   DC   H 17:49:49 12/ 25  02:44 1134.671   0
+ 80 ERGLIS         217   IF 18 EMPR  BLK  H 17:49:51 13/ 25  02:45 1134.613   0
+ 81 Andrew Rejman  158   AU 16 UTK   BBSP H 16:07:52 19/ 25  02:20 1130.923   0
+ 82 IRON MOUNTAIN  474   AU 17 NCC        C 17:42:59  4/  5  02:50 1116.448   0
+ 83 Savage loft    514   AU 18 UTK   BC   C 16:25:47  9/ 19  02:33 1107.174   0
+ 84 Savage loft   8954   AU 18 NYKA  BB   H 16:27:27 10/ 19  02:35 1103.922   0
+ 85 Andrew Rejman  342   AU 17 UTK   BKWF C 16:21:19 20/ 25  02:33 1103.824   0
+ 86 Savage loft     85   AU 17 UTK   DBWF C 16:31:18 11/ 19  02:39 1096.482   0
+ 87 RANCH LOFT     786   IF 17 NCC   BC   H 17:51:53  2/  5  03:02 1095.043   0
+ 88 RANCH LOFT     865   IF 18 NCC   BB   C 17:52:26  3/  5  03:03 1094.120   0
+ 89 EWA LOFT      1938   IF 18 SCH   BB   C 18:07:11  5/  8  03:12 1081.743   0
+ 90 Savage loft    504   AU 18 UTK   BC   H 16:39:20 12/ 19  02:47 1081.278   0
+ 91 Lopez Loft      20   AU 16 UTK   GRIZ C 16:33:32 11/ 13  02:59 1045.887   0
+ 92 ERGLIS         316   IF 16 NHF   INDI H 18:50:48 14/ 25  03:45 1037.321   0
+ 93 RANCH LOFT     864   IF 18 NCC   BB   H 18:33:02  4/  5  03:43 1030.023   0
+ 94 Lopez Loft    1509   AU 15 UTK   BCWF C 16:54:32 12/ 13  03:20 1008.945   0
+ 95 Savage loft   1224   AU 15 SYR   CHOC C 17:25:30 13/ 19  03:33 1001.472   0
+ 96 HARDLUCK LOFT 1933   IF 18 SCH   SIL  C 18:45:33  9/ 10  04:02  998.178   0
+ 97 Andrew Rejman 1664   AU 15 UTK   DC   H 17:32:52 21/ 25  03:45  979.029   0
+ 98 TOM SIT/5      742   IF 15 NCC   SIL  C 18:56:41 397.348 04:16  975.790   0
+ 99 Andrew Rejman  345   AU 17 UTK   BBWF C 17:51:10 22/ 25  04:03  951.515   0
+100 Savage loft    521   AU 18 UTK   BC   C 18:48:29 14/ 19  04:56  884.171   0
+101 Savage loft   8663   AU 18 NYKA  BB   H 18:49:43 15/ 19  04:57  882.635   0
+102 Lopez Loft     241   AU 17 UTK   BC   H 18:48:12 13/ 13  05:13  847.008   0
+103 Andrew Rejman  129   AU 16 UTK   BB   C 19:29:52 23/ 25  05:42  826.273   0
+-------------------------------------------------------------------------------
+No clockings were reported from MICKEYS LOFT out of 4 entries.

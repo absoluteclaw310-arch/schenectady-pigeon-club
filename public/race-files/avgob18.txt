@@ -1,0 +1,111 @@
+WinSpeed-2                Schenectady Homing Pigeon Club          08/17/18-17:50
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                     Old Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 10 Lofts Competing.  There are 9 races that meet the criteria
+ 
+ 1. Hardluck Loft        Average speed:  1289.682 YPM         ToWin:  00:00:00
+     9 races.            Total distance: 2601.405 Miles  Total time:  59:10:05
+    -  101   IF 15 PJ    04/28/2018 CORTLAND A         106.069 MI  1255.846 YPM
+    -  182   IF 17 SCH   05/05/2018 GENEVA A           143.874 MI  1641.073 YPM
+    -  182   IF 17 PJL   05/13/2018 BUFFALO            237.660 MI  1192.076 YPM
+    -   34   IF 17 EMP   05/25/2018 WESTFIELD          280.727 MI  1558.064 YPM
+    -  612   IF 16 SCH   06/02/2018 CLEVELAND          404.788 MI  1039.109 YPM
+    -  184   IF 17 PJL   06/09/2018 BATAVIA            216.055 MI  1505.226 YPM
+    -  310   IF 16 SCH   06/16/2018 TOLEDO, OH         486.922 MI  1258.301 YPM
+    - 1147   IF 17 SCH   06/22/2018 LYONS              145.022 MI  1204.851 YPM
+    -  284   IF 15 EMP   06/30/2018 FORT WAYNE         580.289 MI  1365.406 YPM
+ 
+ 2. Chester Love         Average speed:  1260.481 YPM         ToWin:  01:21:44
+     9 races.            Total distance: 2585.656 Miles  Total time:  60:10:20
+    -  467   IF 10 EMP   04/28/2018 CORTLAND A         104.272 MI  1549.777 YPM
+    -  291   IF 16 EMP   05/05/2018 GENEVA A           142.182 MI  1667.896 YPM
+    -  349   IF 12 EMP   05/13/2018 BUFFALO            235.971 MI  1160.241 YPM
+    -  467   IF 10 EMP   05/25/2018 WESTFIELD          278.961 MI  1554.772 YPM
+    -  467   IF 10 EMP   06/02/2018 CLEVELAND          402.991 MI  1046.525 YPM
+    -  286   IF 16 EMP   06/09/2018 BATAVIA            214.248 MI  1501.798 YPM
+    -   54   IF 15 EMP   06/16/2018 TOLEDO, OH         485.156 MI  1226.155 YPM
+    -   50   IF 15 EMP   06/22/2018 LYONS              143.365 MI  1205.941 YPM
+    -  204   IF 15 EMP   06/30/2018 FORT WAYNE         578.510 MI  1221.252 YPM
+ 
+ 3. Larrys Loft          Average speed:  1259.362 YPM         ToWin:  01:40:38
+     9 races.            Total distance: 3063.326 Miles  Total time:  71:21:06
+    - 1046   IF 16 NWC   04/28/2018 CORTLAND A         156.614 MI  1393.770 YPM
+    - 3352   IF 17 CLASS 05/05/2018 GENEVA A           198.999 MI  1781.627 YPM
+    -  467   AU 17 NCC   05/13/2018 BUFFALO            292.377 MI  1189.973 YPM
+    -  690   IF 17 S     05/25/2018 WESTFIELD          331.864 MI  1504.977 YPM
+    - 2375   IF 17 CMC   06/02/2018 CLEVELAND          452.446 MI  1016.063 YPM
+    - 3352   IF 17 CLASS 06/09/2018 BATAVIA            262.888 MI  1424.591 YPM
+    - 2400   IF 17 CMC   06/16/2018 TOLEDO, OH         537.462 MI  1194.284 YPM
+    - 2375   IF 17 CMC   06/22/2018 LYONS              200.997 MI  1178.527 YPM
+    - 2375   IF 17 CMC   06/30/2018 FORT WAYNE         629.678 MI  1280.454 YPM
+ 
+ -- Kazik                Average speed:  1245.125 YPM
+     8 races.            Total distance: 2043.726 Miles  Total time:  48:08:50
+    - 1634   IF 17 SCH   04/28/2018 CORTLAND A         108.963 MI  1359.457 YPM
+    -  537   IF 17 SCH   05/05/2018 GENEVA A           146.629 MI  1677.029 YPM
+    - 1626   IF 17 SCH   05/13/2018 BUFFALO            240.410 MI  1168.736 YPM
+    - 2362   IF 17 CMC   05/25/2018 WESTFIELD          283.581 MI  1516.570 YPM
+    - 1634   IF 17 SCH   06/02/2018 CLEVELAND          407.681 MI   966.594 YPM
+    - 1634   IF 17 SCH   06/09/2018 BATAVIA            218.958 MI  1513.314 YPM
+    - 1611   IF 17 SCH   06/16/2018 TOLEDO, OH         489.776 MI  1251.310 YPM
+    - 1626   IF 17 SCH   06/22/2018 LYONS              147.728 MI  1198.715 YPM
+ 
+ -- Thanks to Jimmy G    Average speed:   850.877 YPM
+     8 races.            Total distance: 2228.338 Miles  Total time:  76:49:13
+    -   25   AU 17 EWA   04/28/2018 CORTLAND A         119.927 MI  1237.348 YPM
+    -   15   AU 17 NCC   05/05/2018 GENEVA A           165.199 MI  1795.128 YPM
+    -  156   AU 17 NCC   05/13/2018 BUFFALO            257.028 MI  1025.586 YPM
+    -  156   AU 17 NCC   05/25/2018 WESTFIELD          293.462 MI  1221.553 YPM
+    -  740   AU 17 SYR   06/02/2018 CLEVELAND          412.019 MI   495.250 YPM
+    -  442   AU 17 NCC   06/09/2018 BATAVIA            222.761 MI   741.508 YPM
+    -  740   AU 17 SYR   06/22/2018 LYONS              168.207 MI  1196.379 YPM
+    -  443   AU 17 NCC   06/30/2018 FORT WAYNE         589.736 MI   885.333 YPM
+ 
+ -- Erglis               Average speed:  1228.843 YPM
+     7 races.            Total distance: 1672.910 Miles  Total time:  39:56:01
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    -  488   IF 17 EMP   04/28/2018 CORTLAND A         125.241 MI  1285.268 YPM
+    -   86   IF 15 EMP   05/05/2018 GENEVA A           164.641 MI  1650.478 YPM
+    -  180   IF 17 NHF   05/13/2018 BUFFALO            258.416 MI  1124.995 YPM
+    -  188   IF 17 NHF   05/25/2018 WESTFIELD          300.526 MI  1569.845 YPM
+    -  402   IF 17 EMPR  06/02/2018 CLEVELAND          423.656 MI   996.817 YPM
+    -  183   IF 17 NHF   06/09/2018 BATAVIA            234.413 MI  1422.150 YPM
+    -  315   IF 16 NHF   06/22/2018 LYONS              166.016 MI  1083.706 YPM
+ 
+ -- S&J Mulino           Average speed:   913.025 YPM
+     7 races.            Total distance: 1705.791 Miles  Total time:  54:48:11
+    - 1165   IF 17 NHF   04/28/2018 CORTLAND A         129.665 MI  1254.827 YPM
+    -  348   AU 13 SYR   05/05/2018 GENEVA A           169.914 MI  1728.753 YPM
+    - 1219   IF 17 SCH   05/13/2018 BUFFALO            263.634 MI  1028.948 YPM
+    - 1019   IF 16 SCH   05/25/2018 WESTFIELD          305.115 MI  1177.115 YPM
+    -  348   AU 13 SYR   06/02/2018 CLEVELAND          427.704 MI   523.471 YPM
+    -  437   IF 16 SCH   06/09/2018 BATAVIA            238.295 MI  1411.147 YPM
+    -  348   AU 13 SYR   06/22/2018 LYONS              171.464 MI  1037.149 YPM
+ 
+ -- Dessingue Loft       Average speed:  1110.820 YPM
+     6 races.            Total distance: 1544.295 Miles  Total time:  40:46:48
+    -   42   IF 13 SCH   04/28/2018 CORTLAND A         131.424 MI  1037.406 YPM
+    -  587   IF 16 SCH   05/05/2018 GENEVA A           171.147 MI  1781.189 YPM
+    -  796   IF 16 SCH   05/13/2018 BUFFALO            264.910 MI  1134.131 YPM
+    - 1575   AU 15 VIPE  05/25/2018 WESTFIELD          306.796 MI  1582.577 YPM
+    - 1575   AU 15 VIPE  06/02/2018 CLEVELAND          429.677 MI   771.272 YPM
+    -  673   IF 15 SVN   06/09/2018 BATAVIA            240.341 MI  1313.921 YPM
+ 
+ -- Creekside Loft       Average speed:  1205.926 YPM
+     5 races.            Total distance: 1591.149 Miles  Total time:  38:42:13
+    -  611   IF 15 SCH   05/05/2018 GENEVA A           151.507 MI  1594.021 YPM
+    -  627   AU 16 CAP   05/13/2018 BUFFALO            245.297 MI  1079.263 YPM
+    - 1108   IF 16 SCH   05/25/2018 WESTFIELD          288.118 MI  1490.483 YPM
+    -  611   IF 15 SCH   06/02/2018 CLEVELAND          411.918 MI  1045.135 YPM
+    -  627   AU 16 CAP   06/16/2018 TOLEDO, OH         494.309 MI  1206.579 YPM
+ 
+ -- Schillinger Loft     Average speed:  1155.491 YPM
+     3 races.            Total distance:  561.882 Miles  Total time:  14:15:50
+    -  480   IF 15 EMP   04/28/2018 CORTLAND A         127.128 MI  1333.006 YPM
+    -  463   IF 15 EMP   05/05/2018 GENEVA A           171.007 MI  1169.253 YPM
+    -  464   IF 15 EMP   05/13/2018 BUFFALO            263.748 MI  1078.064 YPM

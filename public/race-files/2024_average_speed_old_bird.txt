@@ -1,0 +1,62 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          07/09/24-19:12
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 6 Lofts Competing.  There are 8 races that meet the criteria
+ 
+ 1. LaDuke & Son         Average speed:  1280.629 YPM         ToWin:  00:00:00
+     8 races.            Total distance: 2773.707 Miles  Total time:  63:31:58
+    -   67   AU 23 LADU  05/06/2024 DUNDEE             169.538 MI  1018.701 YPM
+    - 24891  AU 21 FOYS  05/18/2024 ARCADE             243.330 MI   900.227 YPM
+    -  280   IF 22 SCH   05/25/2024 COLLINS            269.082 MI  1296.233 YPM
+    -   70   AU 23 LADU  06/01/2024 WESTFIELD          303.582 MI  1374.352 YPM
+    -   70   AU 23 LADU  06/15/2024 AVON               439.887 MI  1408.103 YPM
+    -   62   AU 23 LADU  06/22/2024 SANDUSKY           471.288 MI  1387.950 YPM
+    -   97   AU 23 LADU  07/01/2024 COLLINS 2          269.082 MI  1495.878 YPM
+    -  280   IF 22 SCH   07/07/2024 FORT WAYNE         607.920 MI  1296.601 YPM
+ 
+ 2. Hardluck Loft        Average speed:  1258.108 YPM         ToWin:  01:03:48
+     8 races.            Total distance: 2593.653 Miles  Total time:  60:28:20
+    - 1491   IF 23 SCH   05/06/2024 DUNDEE             147.108 MI  1057.506 YPM
+    - 1491   IF 23 SCH   05/18/2024 ARCADE             219.750 MI  1066.503 YPM
+    - 1824   IF 20 SCH   05/25/2024 COLLINS            245.493 MI  1315.721 YPM
+    -  484   IF 22 SCH   06/01/2024 WESTFIELD          280.545 MI  1434.521 YPM
+    - 2572   IF 21 SCH   06/15/2024 AVON               418.940 MI  1327.397 YPM
+    -  372   IF 22 SCH   06/22/2024 SANDUSKY           450.050 MI  1183.269 YPM
+    -  484   IF 22 SCH   07/01/2024 COLLINS 2          245.493 MI  1471.540 YPM
+    - 21875  AU 21 ARPU  07/07/2024 FORT WAYNE         586.274 MI  1243.526 YPM
+ 
+ -- NORTHCREST LOFT      Average speed:  1108.193 YPM
+     7 races.            Total distance: 2185.058 Miles  Total time:  57:50:15
+    -  331   IF 22 SCH   05/06/2024 DUNDEE             152.708 MI  1013.849 YPM
+    - 1485   IF 21 CMC   05/18/2024 ARCADE             226.141 MI   987.644 YPM
+    - 3606   IF 23 SCH   05/25/2024 COLLINS            251.914 MI  1188.240 YPM
+    - 5377   IF 22 SCH   06/01/2024 WESTFIELD          286.672 MI  1373.549 YPM
+    - 5377   IF 22 SCH   06/15/2024 AVON               423.974 MI  1383.858 YPM
+    - 5378   IF 22 SCH   07/01/2024 COLLINS 2          251.914 MI  1447.480 YPM
+    - 5378   IF 22 SCH   07/07/2024 FORT WAYNE         591.734 MI   856.325 YPM
+ 
+ -- Button Hill Loft     Average speed:   982.012 YPM
+     7 races.            Total distance: 1978.010 Miles  Total time:  59:05:04
+    - 1094   IF 21 SCH   05/06/2024 DUNDEE             123.222 MI   985.807 YPM
+    - 1087   IF 20 SCH   05/18/2024 ARCADE             196.311 MI  1068.172 YPM
+    - 3684   IF 23 SCH   05/25/2024 COLLINS            222.079 MI  1341.455 YPM
+    - 1029   IF 23 SCH   06/01/2024 WESTFIELD          256.975 MI  1315.718 YPM
+    -  236   AU 22 NCC   06/15/2024 AVON               394.919 MI  1194.495 YPM
+    -  202   IF 22 SCH   07/01/2024 COLLINS 2          222.079 MI  1142.720 YPM
+    - 1090   IF 20 SCH   07/07/2024 FORT WAYNE         562.425 MI   686.183 YPM
+ 
+ -- Bajor Family Loft    Average speed:  1139.837 YPM
+     4 races.            Total distance:  835.157 Miles  Total time:  21:29:33
+    -  347   IF 21 NCC   05/06/2024 DUNDEE             132.008 MI   959.963 YPM
+    - 1317   IF 23 SCH   05/18/2024 ARCADE             206.012 MI   961.496 YPM
+    - 1360   IF 23 SCH   05/25/2024 COLLINS            231.616 MI  1253.898 YPM
+    -  504   IF 20 NCC   06/01/2024 WESTFIELD          265.522 MI  1353.273 YPM
+ 
+ -- Dessingue            Average speed:   814.664 YPM
+     2 races.            Total distance:  616.733 Miles  Total time:  22:12:23
+    -   45   AU 23 NCC   05/06/2024 DUNDEE             172.693 MI   428.340 YPM
+    - 1994   IF 23 SCH   06/15/2024 AVON               444.040 MI  1254.806 YPM

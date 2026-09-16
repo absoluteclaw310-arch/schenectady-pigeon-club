@@ -1,0 +1,111 @@
+WinSpeed-1                       NCC SCH UTK COMBINE             09/08/18-22:38
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILL 9-8-18              Young Bird Race            Flown: 09/08/2018
+Release(B): 09:00  Birds: 255   Lofts: 21             Station: DANSVILLE 9-8-18
+Weather (Rel) MOSTLY CLD, EAST 7, 56 degrees  (Arr) MOSTLY CLD, NE 8, 64 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 MICKEYS LO/15  982   F  18 NCC   BB   H 13:35:53 177.793 00.00 1134.233  20
+  2 MICKEYS LOFT   989   F  18 NCC   BB   C 13:35:53  2/ 15  00.00 1134.233  19
+  3 RANCH LOFT/3   808   IF 18 NCC   SIL  C 14:13:36 201.106 01.32 1128.654  18
+  4 MICKEYS LOFT   219   U  18 NCC   BC   C 13:52:26  3/ 15  16.33 1070.042  17
+  5 CHESTER LOV/6  249   IF 18 SCH          14:11:40 181.307 30.19 1023.854  16
+  6 Internatio/25  383   AU 18 UTK   BB   H 12:46:30 131.551 22.22 1022.203  15
+  7 International  384   AU 18 UTK   BC   H 12:46:39  2/ 25  22.31 1021.527  14
+  8 MOOS/3        1826   IF 18 SCH   BB   H 14:32:18 190.988 35.56 1011.552  13
+  9 HARDLUCK LO/5 1060   IF 18 SCH   BC   C 14:21:11 183.074 37.06 1003.196  12
+ 10 Dessingue /25 1323   IF 18 SCH          15:07:07 209.215 42.28 1003.001  11
+ 11 Dessingue Lof 1995   IF 18 SCH          15:07:14  2/ 25  42.35 1002.683  10
+ 12 Dessingue Lof  921   IF 18 NHF          15:07:17  3/ 25  42.38 1002.546   9
+ 13 D&L KNIGHT/16 1819   IF 18 SCH   SIL  H 14:38:48 192.434 40.11  999.657   8
+ 14 S&J Mulinio/5  910   IF 18 NHF   BBSP H 15:05:47 207.583 43.40  998.805   7
+ 15 D&L KNIGHTES   973   IF 18 NCC   CHOC H 14:40:09  2/ 16  41.32  995.690   6
+ 16 Andrew Rej/19   14   AU 18 UTK   BBWF C 12:55:39 133.119 29.05  994.224   5
+ 17 THREE COUSI/6  360   AU 18 NCC          14:01:13 169.905 37.34  992.751   4
+ 18 Andrew Rejman   28   AU 18 UTK   BB   C 13:00:05  2/ 19  33.31  975.865   3
+ 19 KAZIK/12       626   IF 18 SCH   BC     14:35:11 185.842 46.48  975.827   2
+ 20 Andrew Rejman    9   AU 18 UTK   RGRZ C 13:00:16  3/ 19  33.42  975.120   1
+ 21 TWO TOMS/25    134   IF 18 T     BBSP H 15:14:54 206.503 54.28  969.445   0
+ 22 TWO TOMS      97930  IF 18 SCHOL CHSP H 15:15:19  2/ 25  54.53  968.369   0
+ 23 S&J Mulinio    299   IF 18 EMP          15:18:48  2/  5  56.41  964.484   0
+ 24 SHOW-TIME/5   1598   IF 18 SCH   SIL  C 15:10:26 196.447 01:05  933.359   0
+ 25 SHOW-TIME     1612   IF 18 SCH   BB   H 15:19:03  2/  5  01:14  912.141   0
+ 26 International  355   AU 18 UTK   BC   C 13:17:35  3/ 25  53.27  898.851   0
+--------------------------------- Above are 10 percent ------------------------
+ 27 International  353   AU 18 UTK   DCWF C 13:17:37  4/ 25  53.29  898.735   0
+ 28 MICKEYS LOFT   207   U  18 NCC   RC   H 14:49:15  4/ 15  01:13  895.966   0
+ 29 MICKEYS LOFT   213   U  18 NCC   BC   C 14:49:19  5/ 15  01:13  895.795   0
+ 30 MICKEYS LOFT   226   U  18 NCC   BCWF H 14:49:19  6/ 15  01:13  895.795   0
+ 31 S&J Mulinio    901   IF 18 NHF   BB   H 15:48:21  3/  5  01:26  894.689   0
+ 32 HARDLUCK LOFT 1098   IF 18 SCH   BBWF H 15:00:35  2/  5  01:16  893.579   0
+ 33 RANCH LOFT     864   IF 18 NCC   BB   H 15:37:37  2/  3  01:25  890.169   0
+ 34 Savage lof/25  511   AU 18 UTK   DC   C 13:34:18 138.605 59.13  889.334   0
+ 35 Savage loft   1047   AU 18 RAC   BBWF H 13:34:19  2/ 25  59.14  889.280   0
+ 36 Savage loft    523   AU 18 UTK   BCWF H 13:34:20  3/ 25  59.15  889.226   0
+ 37 Savage loft    510   AU 18 UTK   BC   C 13:34:36  4/ 25  59.31  888.362   0
+ 38 RANCH LOFT     865   IF 18 NCC   BB   C 15:43:42  3/  3  01:31  876.755   0
+ 39 KAZIK          635   IF 18 SCH   BB     15:16:31  2/ 12  01:28  868.703   0
+ 40 International  365   AU 18 UTK   RGRZ C 13:30:24  5/ 25  01:06  856.246   0
+ 41 MICKEYS LOFT   254   U  18 NCC   DC   C 15:05:54  7/ 15  01:30  855.195   0
+ 42 SHOW-TIME     1663   IF 18 SCH   PEN  H 15:50:41  3/  5  01:45  841.883   0
+ 43 CHESTER LOVE   232   IF 18 SCH          15:26:39  2/  6  01:45  825.297   0
+ 44 EWA LOFT/9      12   IF 18 CMC   BB   H 16:23:33 199.776 02:13  792.707   0
+ 45 THANKS TO J/1  703   IF 18 SCH          16:17:52 197.143 02:11  792.415   0
+ 46 International  364   AU 18 UTK   BC   C 14:02:03  6/ 25  01:37  766.525   0
+ 47 Savage loft    519   AU 18 UTK   BBSP H 14:23:44  5/ 25  01:48  753.535   0
+ 48 Savage loft   8274   AU 18 FFF   RC   H 14:23:46  6/ 25  01:48  753.457   0
+ 49 Andrew Rejman   53   AU 18 UTK   DC   C 14:27:32  4/ 19  02:00  715.313   0
+ 50 D&L KNIGHTES   336   AU 18 SRI   BB   H 16:54:32  3/ 16  02:55  713.720   0
+ 51 Savage loft   5606   AU 18 AA    BC   H 14:45:07  7/ 25  02:10  706.846   0
+--------------------------------- Above are 20 percent ------------------------
+ 52 Andrew Rejman   29   AU 18 UTK   BB   C 14:32:48  5/ 19  02:06  703.993   0
+ 53 RONS LOFT/16  1392   IF 18 SCH   GRIZ   16:36:12 176.697 03:02  681.688   0
+ 54 EWA LOFT      1662   IF 18 SCH   BB   H 17:36:07  2/  9  03:26  681.251   0
+ 55 Lopez Loft/11  302   AU 18 UTK   BC   H 14:19:31 122.244 02:09  673.357   0
+ 56 KAZIK          622   IF 18 SCH   BC     17:10:25  3/ 12  03:22  666.945   0
+ 57 KAZIK          613   IF 18 SCH   BC     17:19:03  4/ 12  03:30  655.407   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             09/11/18-22:38
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: DANSVILL 9-8-18              Young Bird Race            Flown: 09/09/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 KAZIK          638   IF 18 SCH   BB     17:20:16  5/ 12  03:31  653.814   0
+ 59 International  378   AU 18 UTK   BC   C 14:54:47  7/ 25  02:30  652.593   0
+ 60 International  375   AU 18 UTK   BC   C 15:01:12  8/ 25  02:37  640.999   0
+ 61 International  363   AU 18 UTK   BC   C 15:01:21  9/ 25  02:37  640.733   0
+ 62 Savage loft   8960   AU 18 NYKA  BC   H 15:38:59  8/ 25  03:03  611.415   0
+ 63 MICKEYS LOFT   247   U  18 NCC   DC   C 17:37:07  8/ 15  04:01  605.117   0
+ 64 KAZIK          625   IF 18 SCH   CHOC   18:12:19  6/ 12  04:23  592.199   0
+ 65 D&L KNIGHTES   873   IF 18 CMC   BLK  H 18:46:37  4/ 16  04:48  577.351   0
+ 66 Andrew Rejman   59   AU 18 UTK   BB   C 15:54:39  6/ 19  03:28  565.028   0
+ 67 Andrew Rejman   73   AU 18 UTK   BB   C 15:54:45  7/ 19  03:28  564.892   0
+ 68 Savage loft   8270   AU 18 FFF   SBCK H 16:59:16  9/ 25  04:24  508.995   0
+ 69 S&J Mulinio    298   IF 18 EMP   BC   H-07:43:04  4/  5  07:25  475.670   0
+ 70 Savage loft   5607   AU 18 AA    BC   H 17:46:01 10/ 25  05:10  463.758   0
+ 71 Andrew Rejman   70   AU 18 UTK   BBSP C 17:29:04  8/ 19  05:02  460.232   0
+ 72 D&L KNIGHTES  1812   IF 18 SCH   BC   H-09:15:57  5/ 16  09:22  393.384   0
+ 73 SHOW-TIME     1630   IF 18 SCH   DC   H-09:40:52  4/  5  09:41  390.293   0
+ 74 EWA LOFT      1807   IF 18 SCH   BC   C-11:06:53  3/  9  11:01  361.777   0
+ 75 EWA LOFT      1804   IF 18 SCH   DC   C-12:12:32  4/  9  12:07  338.886   0
+ 76 Savage loft    530   AU 18 UTK   CHOC H-08:46:38 11/ 25  10:16  293.332   0
+ 77 International  356   AU 18 UTK   BC   C-08:25:09 10/ 25  10:06  285.785   0
+ 78 MOOS          1840   IF 18 SCH   BB   H-14:50:01  2/  3  14:58  281.284   0
+ 79 Andrew Rejman   20   AU 18 UTK   BB   C-09:04:22  9/ 19  10:42  275.839   0
+ 80 Savage loft    513   AU 18 UTK   BLK  H-09:40:14 12/ 25  11:10  275.571   0
+ 81 Savage loft    521   AU 18 UTK   BC   C-10:02:04 13/ 25  11:31  268.938   0
+ 82 Savage loft   8663   AU 18 NYKA  BB   H-10:24:39 14/ 25  11:54  262.404   0
+ 83 Savage loft    516   AU 18 UTK   WGRZ C-10:45:10 15/ 25  12:15  256.738   0
+ 84 International  354   AU 18 UTK   BC   C-10:58:25 11/ 25  12:39  240.321   0
+ 85 Andrew Rejman   67   AU 18 UTK   BLK  C-12:10:06 10/ 19  13:48  226.344   0
+ 86 International  380   AU 18 UTK   BC   H-12:06:13 12/ 25  13:47  224.520   0
+ 87 Andrew Rejman   42   AU 18 UTK   BB   C-12:46:34 11/ 19  14:25  218.641   0
+ 88 International  368   AU 18 UTK   BB   C-13:04:24 13/ 25  14:45  212.529   0
+ 89 International  154   AU 18 UTK   BRNB H-13:11:55 14/ 25  14:52  211.073   0
+ 90 International  392   AU 18 UTK   CHOL H-14:22:04 15/ 25  16:02  198.385   0
+ 91 Andrew Rejman   69   AU 18 UTK   BB   C-15:41:25 12/ 19  17:19  187.970   0
+-------------------------------------------------------------------------------
+No clockings were reported from Tall Trees out of 5 entries.
+No clockings were reported from DESSINGUE JR out of 18 entries.

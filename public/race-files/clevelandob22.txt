@@ -1,0 +1,50 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         06/01/22-17:40
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CLEVELAND                     Old Bird Race             Flown: 05/29/2022
+Release(A): 06:30  Birds: 63    Lofts: 7                     Station: CLEVELAND
+Weather (Rel) CLEAR, 9 SSW, 62 degrees   (Arr) PRTLY CLDY, 4 SW, 72 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hill/7 1094   IF 21 SCH   BB   H 14:53:14 391.801 00.00 1370.228  20
+  2 Bajor Fami/14 1291   IF 20 SCH   BBWF H 15:02:32 398.678 00.28 1368.955  19
+  3 LaDuke & So/6 34498  AU 20 AA    BC   H 15:59:57 437.680 07.47 1351.513  18
+  4 Hardluck L/10 21875  AU 21 ARPU  BBWF C 15:32:28 415.575 08.41 1348.275  17
+  5 LaDuke & Son  34486  AU 20 AA    BCWF H 16:04:31  2/  6  12.20 1340.789  16
+  6 RONS LOFT/10  2304   IF 20 SCH   SILV H 15:29:56 408.201 15.38 1330.551  15
+  7 Button Hill L 1087   IF 20 SCH   BC   H 15:08:19  2/  7  15.04 1330.374  14
+--------------------------------- Above are 10 percent ------------------------
+  8 Bajor Family   959   IF 20 NWJ   BCWF H 15:23:23  2/ 14  21.19 1315.463  13
+  9 Bajor Family   528   IF 20 NCC   BC   H 15:23:23  3/ 14  21.19 1315.455  12
+ 10 Hardluck Loft 1849   IF 20 SCH   BB   C 15:54:31  2/ 10  30.45 1295.588  11
+ 11 Hardluck Loft 2146   IF 21 SCH   BB   C 15:56:01  3/ 10  32.14 1292.166  10
+ 12 Hardluck Loft  953   IF 17 SCH   BBP  H 15:56:02  4/ 10  32.15 1292.124   9
+ 13 Button Hill L 1099   IF 20 SCH   BB   H 15:25:33  3/  7  32.18 1287.552   8
+--------------------------------- Above are 20 percent ------------------------
+ 14 Button Hill L 1098   IF 20 SCH   BLK  H 15:40:36  4/  7  47.22 1252.354   7
+ 15 Bajor Family   513   IF 20 NCC   RCWF H 15:56:16  4/ 14  54.11 1239.113   6
+ 16 RONS LOFT      232   IF 20 SCH   BB   C 16:14:29  2/ 10  01:00 1229.133   5
+ 17 Chesterlove/6  566   AU 19 UTK   RC   H 16:30:57 413.797 01:09 1211.886   4
+ 18 RONS LOFT     2368   IF 21 SCH   BB   H 16:23:09  3/ 10  01:08 1211.201   3
+ 19 Chesterlove    258   AU 18 SYR          16:39:20  2/  6  01:17 1195.213   2
+ 20 Bajor Family    53   AU 20 NCC   RDWF H 16:27:46  5/ 14  01:25 1173.817   1
+ 21 RONS LOFT     2128   IF 21 SCH   BB   H 16:48:35  4/ 10  01:34 1161.388   0
+ 22 RONS LOFT      364   IF 20 SCH   BB   C 16:51:49  5/ 10  01:37 1155.342   0
+ 23 Bajor Family   281   AU 21 EWA   BB   H 16:43:37  6/ 14  01:41 1143.483   0
+ 24 Bajor Family  1294   IF 20 SCH   BBWF H 16:47:27  7/ 14  01:45 1136.384   0
+ 25 Button Hill L 1866   IF 20 SCH   DCSP H 16:47:52  5/  7  01:54 1116.012   0
+ 26 Bajor Family   520   IF 20 NCC   BCWF H 17:08:21  8/ 14  02:06 1099.182   0
+ 27 Hardluck Loft 2141   IF 21 SCH   RC   C 17:44:11  5/ 10  02:20 1084.860   0
+ 28 Hardluck Loft 2214   IF 21 SCH   PEN  H 17:44:13  6/ 10  02:20 1084.828   0
+ 29 Kazik/10      1561   IF 21 SCH   BLK    17:49:04 418.364 02:21 1084.313   0
+ 30 Bajor Family   936   IF 21 GEF   BC   H 17:17:36  9/ 14  02:15 1083.490   0
+ 31 RONS LOFT     2260   IF 21 SCH   BC   C 18:01:24  6/ 10  02:47 1039.073   0
+ 32 Chesterlove   1476   IF 21 SCH   BB     18:29:44  3/  6  03:08 1011.879   0
+ 33 Hardluck Loft  232   AU 21 NCC   BB   C 18:56:44  7/ 10  03:32  979.472   0
+ 34 Hardluck Loft 2137   IF 21 SCH   RC   C 19:13:18  8/ 10  03:49  958.198   0
+ 35 RONS LOFT     2311   IF 21 SCH   RC   C 18:59:47  7/ 10  03:45  958.172   0
+ 36 Kazik         2878   IF 21 SCH   WHTE   19:26:21  2/ 10  03:58  948.439   0
+ 37 Chesterlove   2509   IF 21 SCH   BB     19:21:24  4/  6  03:59  944.105   0
+ 38 Bajor Family  1255   IF 20 SCH   RC   H 19:49:25 10/ 14  04:47  877.715   0
+ 39 Kazik         2159   IF 21 SCH   BLK   -06:34:55  3/ 10  06:02  818.210   0
+ 40 Chesterlove    286   IF 16 EMP   BB   H-06:49:47  5/  6  06:23  796.126   0

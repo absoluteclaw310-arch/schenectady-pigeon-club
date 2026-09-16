@@ -1,0 +1,106 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          06/13/21-19:47
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 11 Lofts Competing.  There are 8 races that meet the criteria
+ 
+ 1. Hardluck Loft        Average speed:  1272.819 YPM         ToWin:  00:00:00
+     8 races.            Total distance: 2559.508 Miles  Total time:  58:59:11
+    - 1860   IF 20 SCH   04/24/2021 PENN YANN          149.365 MI  1838.125 YPM
+    -  243   IF 19 SCH   05/01/2021 ARCADE NY          215.404 MI  1697.298 YPM
+    - 1807   IF 20 SCH   05/09/2021 COLLINS            241.618 MI  1547.383 YPM
+    - 1930   IF 18 SCH   05/15/2021 WESTFIELD NY       280.910 MI  1491.223 YPM
+    -  567   IF 19 SCH   05/22/2021 CLEVELAND, OH      374.912 MI  1500.999 YPM
+    -  244   IF 19 SCH   05/29/2021 TOLEDO             491.709 MI  1055.116 YPM
+    - 1824   IF 20 SCH   06/05/2021 ARCADE 2           219.743 MI  1832.757 YPM
+    - 1933   IF 18 SCH   06/12/2021 FORT WAYNE         585.846 MI   941.104 YPM
+ 
+ 2. LaDuke & Son         Average speed:  1153.682 YPM         ToWin:  06:31:38
+     8 races.            Total distance: 2742.692 Miles  Total time:  69:44:07
+    - 34486  AU 20 AA    04/24/2021 PENN YANN          173.100 MI  1766.808 YPM
+    - 1056   IF 20 SCH   05/01/2021 ARCADE NY          238.905 MI  1723.925 YPM
+    - 34505  AU 20 AA    05/09/2021 COLLINS            265.147 MI  1473.270 YPM
+    - 34472  AU 20 AA    05/15/2021 WESTFIELD NY       303.927 MI  1477.486 YPM
+    - 34471  AU 20 AA    05/22/2021 CLEVELAND, OH      396.192 MI  1540.403 YPM
+    - 34498  AU 20 AA    05/29/2021 TOLEDO             514.459 MI   830.594 YPM
+    - 34498  AU 20 AA    06/05/2021 ARCADE 2           243.323 MI  1619.046 YPM
+    - 34498  AU 20 AA    06/12/2021 FORT WAYNE         607.639 MI   834.405 YPM
+ 
+ 3. Chesterlove          Average speed:  1109.016 YPM         ToWin:  08:39:51
+     8 races.            Total distance: 2545.363 Miles  Total time:  67:19:28
+    - 1452   IF 20 SCH   04/24/2021 PENN YANN          147.600 MI  1767.184 YPM
+    - 1907   IF 19 SCH   05/01/2021 ARCADE NY          213.643 MI  1663.917 YPM
+    -  191   IF 19 SCH   05/09/2021 COLLINS            239.859 MI  1582.377 YPM
+    -  426   IF 19 SCH   05/15/2021 WESTFIELD NY       279.144 MI  1461.819 YPM
+    - 1489   F  20 SCH   05/22/2021 CLEVELAND, OH      373.122 MI  1494.135 YPM
+    -  426   IF 19 SCH   05/29/2021 TOLEDO             489.944 MI   804.076 YPM
+    - 1488   F  20 SCH   06/05/2021 ARCADE 2           217.984 MI  1816.516 YPM
+    -  152   IF 17 EMP   06/12/2021 FORT WAYNE         584.067 MI   766.848 YPM
+ 
+ -- Kazik                Average speed:  1307.736 YPM
+     7 races.            Total distance: 1993.038 Miles  Total time:  44:42:18
+    -  765   IF 20 NCC   04/24/2021 PENN YANN          152.131 MI  1601.377 YPM
+    - 1508   IF 20 SCH   05/01/2021 ARCADE NY          218.162 MI  1685.364 YPM
+    - 1537   IF 20 SCH   05/09/2021 COLLINS            244.370 MI  1590.602 YPM
+    - 1537   IF 20 SCH   05/15/2021 WESTFIELD NY       283.678 MI  1490.514 YPM
+    -  977   IF 20 SCH   05/22/2021 CLEVELAND, OH      377.728 MI  1541.845 YPM
+    -  537   IF 17 SCH   05/29/2021 TOLEDO             494.473 MI   862.827 YPM
+    -  459   IF 19 SCH   06/05/2021 ARCADE 2           222.497 MI  1617.363 YPM
+ 
+ -- Button Hill Loft     Average speed:  1166.545 YPM
+     7 races.            Total distance: 1808.704 Miles  Total time:  45:28:51
+    - 1826   IF 20 SCH   04/24/2021 PENN YANN          125.883 MI  1822.235 YPM
+    - 1099   IF 20 SCH   05/01/2021 ARCADE NY          191.933 MI  1636.073 YPM
+    - 1097   IF 20 SCH   05/09/2021 COLLINS            218.181 MI  1412.613 YPM
+    - 1919   IF 20 SCH   05/15/2021 WESTFIELD NY       257.334 MI  1498.694 YPM
+    - 1099   IF 20 SCH   05/22/2021 CLEVELAND, OH      350.942 MI  1567.125 YPM
+    - 1097   IF 20 SCH   05/29/2021 TOLEDO             468.127 MI   718.621 YPM
+    - 1919   IF 20 SCH   06/05/2021 ARCADE 2           196.304 MI  1207.561 YPM
+ 
+ -- ERGLIS               Average speed:  1520.728 YPM
+     6 races.            Total distance: 1600.596 Miles  Total time:  30:52:26
+    -  484   IF 20 EMPR  04/24/2021 PENN YANN          169.267 MI  1694.600 YPM
+    -  542   IF 20 SCH   05/01/2021 ARCADE NY          235.315 MI  1554.982 YPM
+    -    6   IF 19 EMPR  05/09/2021 COLLINS            261.564 MI  1485.589 YPM
+    -  185   IF 17 NHF   05/15/2021 WESTFIELD NY       300.695 MI  1336.499 YPM
+    -   70   IF 20 SCH   05/22/2021 CLEVELAND, OH      394.066 MI  1565.537 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    -  462   IF 20 EMPR  06/05/2021 ARCADE 2           239.688 MI  1613.671 YPM
+ 
+ -- Broken Oak Loft      Average speed:   767.907 YPM
+     6 races.            Total distance: 1828.738 Miles  Total time:  69:51:22
+    -  189   IF 20 PJ    04/24/2021 PENN YANN          164.597 MI  1651.603 YPM
+    -   24   AU 20 OLBA  05/01/2021 ARCADE NY          229.253 MI  1633.985 YPM
+    -  177   IF 20 PJ    05/09/2021 COLLINS            255.299 MI  1481.862 YPM
+    -  195   AU 20 EWA   05/15/2021 WESTFIELD NY       293.284 MI  1437.027 YPM
+    - 1028   IF 20 SCH   05/22/2021 CLEVELAND, OH      383.469 MI  1552.578 YPM
+    -  197   IF 20 PJ    05/29/2021 TOLEDO             502.837 MI   331.220 YPM
+ 
+ -- Sho-Time Loft        Average speed:   764.898 YPM
+     6 races.            Total distance: 1831.835 Miles  Total time:  70:14:59
+    -  287   IF 19 SCH   04/24/2021 PENN YANN          163.007 MI  1837.873 YPM
+    -   18   IF 20 SCH   05/01/2021 ARCADE NY          228.856 MI  1689.219 YPM
+    -  429   IF 20 SCH   05/09/2021 COLLINS            255.104 MI  1517.875 YPM
+    -  419   IF 20 SCH   05/15/2021 WESTFIELD NY       293.937 MI  1486.977 YPM
+    -  526   IF 20 SCH   05/22/2021 CLEVELAND, OH      386.406 MI  1493.127 YPM
+    -  526   IF 20 SCH   05/29/2021 TOLEDO             504.526 MI   326.307 YPM
+ 
+ -- RONS LOFT            Average speed:  1467.044 YPM
+     4 races.            Total distance: 1085.594 Miles  Total time:  21:42:23
+    -  248   IF 20 SCH   05/01/2021 ARCADE NY          209.108 MI  1622.551 YPM
+    -  354   IF 20 FOYS  05/09/2021 COLLINS            235.358 MI  1387.258 YPM
+    -   21   IF 20 SCH   05/15/2021 WESTFIELD NY       274.228 MI  1336.009 YPM
+    -  421   IF 20 SCH   05/22/2021 CLEVELAND, OH      366.900 MI  1553.377 YPM
+ 
+ -- Bajor Family Loft    Average speed:  1462.424 YPM
+     2 races.            Total distance:  493.504 Miles  Total time:   9:53:55
+    -  528   IF 20 NCC   05/09/2021 COLLINS            227.653 MI  1510.975 YPM
+    - 1294   IF 20 SCH   05/15/2021 WESTFIELD NY       265.851 MI  1423.261 YPM
+ 
+ -- Dessingue            Average speed:  1622.173 YPM
+     1 races.            Total distance:  241.621 Miles  Total time:   4:22:09
+    -  523   IF 19 SCH   05/01/2021 ARCADE NY          241.621 MI  1622.173 YPM

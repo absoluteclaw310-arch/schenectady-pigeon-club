@@ -1,0 +1,39 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/22/24-12:48
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE                    Young Bird Race            Flown: 09/21/2024
+Release(A): 07:30  Birds: 70    Lofts: 5                     Station: DANSVILLE
+Weather (Rel) CLEAR, S 9 MPH, 55 degrees  (Arr) CLEAR, NE 3 MPH, 70 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/15   76   IF 24 SCH   BC   H 11:28:30 160.177 00.00 1182.016  20
+  2 Button Hill L  793   IF 24 SCH   BC   H 11:28:47  2/ 15  00.17 1180.572  19
+  3 Button Hill L   28   AU 24 NCC   BCWF H 11:28:48  3/ 15  00.17 1180.531  18
+  4 Hardluck L/14   32   AU 24 NCC   BBSP C 12:06:52 183.711 03.19 1167.790  17
+  5 Hardluck Loft  285   IF 24 SCH   SIL  C 12:07:07  2/ 14  03.35 1166.722  16
+  6 NORTHCREST/11  520   IF 24 SCH   BB   H 12:25:29 189.965 12.38 1131.476  15
+  7 NORTHCREST LO  526   IF 24 SCH   BCWF H 12:25:49  2/ 11  12.58 1130.163  14
+--------------------------------- Above are 10 percent ------------------------
+  8 NORTHCREST LO  548   IF 24 SCH   BB   H 12:29:35  3/ 11  16.43 1116.004  13
+  9 Chesterlov/10  189   IF 24 SCH   BBWF H 12:21:35 181.945 20.41 1098.151  12
+ 10 NORTHCREST LO  549   IF 24 SCH   BB   H 12:53:46  4/ 11  40.54 1032.646  11
+ 11 Hardluck Loft  430   IF 24 SCH   GRIZ H 12:50:42  3/ 14  47.10 1008.170  10
+ 12 Hardluck Loft   77   AU 24 PJ    BB   C 12:50:48  4/ 14  47.15 1007.887   9
+ 13 Hardluck Loft  558   IF 24 SCH   BB   C 12:54:23  5/ 14  50.50  996.748   8
+ 14 Hardluck Loft  556   IF 24 SCH   BC   C 13:32:48  6/ 14  01:29  891.212   7
+--------------------------------- Above are 20 percent ------------------------
+ 15 Button Hill L  784   IF 24 SCH   GRIZ H 12:51:39  4/ 15  01:23  876.438   6
+ 16 Button Hill L 1509   AU 24 UTK   BB   H 12:57:27  5/ 15  01:28  860.910   5
+ 17 Chesterlove    705   IF 24 SCH   BCWF H 14:35:50  2/ 10  02:34  751.960   4
+ 18 Button Hill L  104   IF 24 SCH   BB   H 14:06:33  6/ 15  02:38  710.882   3
+ 19 Chesterlove    734   IF 24 SCH   BC   H 15:02:40  3/ 10  03:01  707.402   2
+ 20 Hardluck Loft  288   IF 24 SCH   GRIZ C 15:41:23  7/ 14  03:37  657.994   1
+ 21 Chesterlove    726   IF 24 SCH   BBWF H 15:59:47  4/ 10  03:58  628.128   0
+ 22 Button Hill L  310   IF 24 SCH   SIL  H 15:01:40  7/ 15  03:33  624.148   0
+ 23 RONS LOFT/20   155   IF 24 SCH   GRZ  H 16:38:21 177.328 04:44  569.155   0
+ 24 NORTHCREST LO  145   IF 24 SCH   GRIZ H 17:27:34  5/ 11  05:14  559.493   0
+ 25 Hardluck Loft   31   AU 24 NCC   BC   H 18:15:04  8/ 14  06:11  501.238   0
+ 26 NORTHCREST LO  506   IF 24 SCH   RC   H 18:39:20  6/ 11  06:26  499.503   0
+ 27 Chesterlove    718   IF 24 SCH   BB   H 18:15:19  5/ 10  06:14  496.210   0
+ 28 NORTHCREST LO  509   IF 24 SCH   GRIZ H-09:25:01  7/ 11  10:22  369.423   0
+ 29 NORTHCREST LO  538   IF 24 SCH   CHOC H-09:57:55  8/ 11  10:55  356.465   0

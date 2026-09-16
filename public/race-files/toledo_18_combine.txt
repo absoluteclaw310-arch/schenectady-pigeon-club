@@ -1,0 +1,68 @@
+WinSpeed-1                      NCC SCH UTK COMBINE             06/16/18-13:50
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: TOLEDO OH 18                  Old Bird Race             Flown: 06/16/2018
+Release(B): 06:20  Birds: 125   Lofts: 13                 Station: TOLEDO OH 18
+Weather (Rel) PARLY CLD, NE-1, 65 degrees  (Arr) PARTLY CLD, SW-6, 83 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 HARDLUCK L/10  310   IF 16 SCH   RCSP   17:41:03 486.922 00.00 1258.325  20
+  2 KAZIK/16      1611   IF 17 SCH   BLK    17:48:53 489.687 03.57 1251.081  19
+  3 KAZIK           70   IF 17 NCC   BLK    17:54:05  2/ 16  09.09 1241.708  18
+  4 KAZIK          537   IF 17 SCH   BB     17:56:05  3/ 16  11.09 1238.141  17
+  5 CHESTER LO/10   54   IF 15 EMP   BBWF   17:56:23 485.156 17.48 1226.155  16
+  6 CREEKSIDE L/5  627   AU 16 CAP   BB   H 18:21:02 494.309 29.39 1206.579  15
+  7 HARDLUCK LOFT  284   IF 15 EMP   SIL  C 18:11:44  2/ 10  30.41 1204.078  14
+  8 HARDLUCK LOFT  320   IF 16 SCH   GRIZ C 18:13:28  3/ 10  32.25 1201.152  13
+  9 LARRYS LOF/25 2400   IF 17 CMC   BB   C 19:32:03 537.462 40.18 1194.284  12
+ 10 HARDLUCK LOFT  612   IF 16 SCH   WHGR C 18:19:27  4/ 10  38.24 1191.163  11
+ 11 LARRYS LOFT   1057   IF 16 SCH   BC   C 19:39:38  2/ 25  47.53 1182.958  10
+ 12 EWA LOFT/7      28   IF 16 SVN   BB   C 19:04:40 500.945 01:04 1153.004   9
+ 13 CHESTER LOVE   286   IF 16 EMP          19:03:05  2/ 10  01:24 1118.979   8
+--------------------------------- Above are 10 percent ------------------------
+ 14 LARRYS LOFT   2390   IF 17 CMC   BB   H 20:28:31  3/ 25  01:36 1114.807   7
+ 15 LARRYS LOFT    632   IF 17 S     BC   C 20:30:21  4/ 25  01:38 1112.403   6
+ 16 Andrew Rej/24 1784   AU 15 UTK   BC   C 17:57:49 435.677 01:28 1098.845   5
+ 17 Andrew Rejman 1680   AU 15 UTK   BBWF C 18:37:35  2/ 24  02:08 1039.601   4
+ 18 HARDLUCK LOFT  601   IF 16 SCH   BB   C 20:13:28  5/ 10  02:32 1028.214   3
+ 19 Andrew Rejman  355   AU 17 UTK   BB   H 19:02:01  3/ 24  02:32 1006.267   2
+ 20 Andrew Rejman  175   AU 16 UTK   BC   H 19:05:36  4/ 24  02:36 1001.557   1
+ 21 CHESTER LOVE   204   IF 15 EMP   SLT    20:34:39  3/ 10  02:56  999.092   0
+ 22 LARRYS LOFT   2389   IF 17 CMC   BB   H-05:53:52  5/ 25  03:19  994.811   0
+ 23 LARRYS LOFT   2378   IF 17 CMC   BC   C-05:59:11  6/ 25  03:24  989.279   0
+ 24 CHESTER LOVE   289   IF 16 EMP          20:44:10  4/ 10  03:05  988.090   0
+ 25 LARRYS LOFT   1032   IF 16 NWC   GRIZ  -06:00:22  7/ 25  03:25  988.056   0
+--------------------------------- Above are 20 percent ------------------------
+ 26 HARDLUCK LOFT  968   IF 17 SCH   BB   H 21:03:08  6/ 10  03:22  970.388   0
+ 27 CREEKSIDE LOF 1108   IF 16 SCH   BB   H-05:26:25  2/  5  03:52  942.136   0
+ 28 Andrew Rejman  158   AU 16 UTK   BBSP H 20:07:37  5/ 24  03:38  926.506   0
+ 29 LARRYS LOFT    594   IF 17 CMC   BBSP H-07:12:04  8/ 25  04:37  919.214   0
+ 30 HARDLUCK LOFT 26514  AU 15 ARPU  BB   H-06:35:59  7/ 10  05:11  863.038   0
+ 31 LARRYS LOFT    449   IF 16 NWC   BB   C-08:25:12  9/ 25  05:50  858.222   0
+ 32 LARRYS LOFT   26251  AU 16 BBR   BB   C-08:26:11 10/ 25  05:51  857.457   0
+ 33 THANKS TO J/3  193   AU 17 NCC        C-07:32:14 497.976 05:52  835.312   0
+ 34 LARRYS LOFT    467   IF 17 NCC   BB    -09:16:59 11/ 25  06:42  819.711   0
+ 35 LARRYS LOFT   1003   IF 16 NWC   BBSP  -09:54:08 12/ 25  07:19  794.145   0
+ 36 Lopez Loft/10   33   AU 16 UTK   BC   C-05:50:58 425.668 05:52  790.298   0
+ 37 Andrew Rejman 1554   AU 15 UTK   BC   C-06:25:55  6/ 24  06:13  780.119   0
+ 38 Andrew Rejman  113   AU 16 UTK   DC   C-06:50:26  7/ 24  06:38  761.134   0
+ 39 Andrew Rejman   52   AU 13 UTK   GRIZ H-07:06:15  8/ 24  06:53  749.369   0
+ 40 Andrew Rejman  184   AU 16 UTK   BCSP H-07:08:37  9/ 24  06:56  747.640   0
+ 41 LARRYS LOFT   85029  AU 16 ARPU  BB   H-11:10:46 13/ 25  08:36  746.141   0
+ 42 LARRYS LOFT   3352   IF 17 CLAS  BB   C-11:14:08 14/ 25  08:39  744.165   0
+ 43 Savage loft/4 13334  AU 13 FOYS  BCSD H-07:41:19 435.090 07:29  723.563   0
+ 44 LARRYS LOFT   1047   IF 16 NWC   BB   C-12:14:20 15/ 25  09:39  710.515   0
+ 45 EWA LOFT       595   IF 17 S     VELV H-11:07:57  2/  7  09:24  696.995   0
+ 46 Andrew Rejman 1616   AU 15 UTK   BB   C-08:55:13 10/ 24  08:42  677.249   0
+ 47 Savage loft     85   AU 17 UTK   DBWF C-09:00:28  2/  4  08:48  673.214   0
+ 48 Andrew Rejman  375   AU 17 UTK   BC   H-09:20:25 11/ 24  09:08  662.503   0
+ 49 HARDLUCK LOFT  546   IF 15 SCH   BC   H-11:39:33  8/ 10  10:15  660.971   0
+ 50 Savage loft   1224   AU 15 SYR   CHOC C-09:53:07  3/  4  09:41  643.432   0
+ 51 Andrew Rejman  114   AU 16 UTK   BBWF C-10:18:06 12/ 24  10:05  631.053   0
+ 52 MICKEYS LOF/7  825   AU 16 IEIC  BC   H-12:12:39 475.856 11:04  629.870   0
+ 53 LARRYS LOFT   3345   IF 17 CLAS  BC   H-15:44:34 16/ 25  13:09  613.618   0
+ 54 Andrew Rejman 1664   AU 15 UTK   DC   H-11:41:49 13/ 24  11:29  590.378   0
+ 55 Lopez Loft     384   AU 11 UTK   BC   C-15:37:05  2/ 10  15:38  488.354   0
+-------------------------------------------------------------------------------
+No clockings were reported from IRON MOUNTAIN out of 4 entries.

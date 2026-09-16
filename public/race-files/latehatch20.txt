@@ -1,0 +1,52 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/18/20-11:19
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: LATE HATCH SPECIAL           Young Bird Race            Flown: 10/17/2020
+Release(B): 08:15  Birds: 59    Lofts: 10                     Station: ARCADE B
+Weather (Rel) SUNNY, S 4 MPH, 48 degrees  (Arr) SUNNY, W 7 MPH, 64 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time L/11  965   IF 20 SCH   BB   H 12:47:22 232.652 00.00 1503.322  20
+  2 Sho-Time Loft  961   IF 20 SCH   BC   H 12:47:25  2/ 11  00.02 1503.065  19
+  3 Sho-Time Loft  738   IF 20 SCH   CHOC H 12:49:06  3/ 11  01.44 1493.816  18
+  4 Sho-Time Loft  716   IF 20 SCH   BB   H 12:51:01  4/ 11  03.39 1483.443  17
+  5 Ewa Loft/9     952   IF 20 SCH   GRIZ C 12:55:54 235.709 04.56 1476.854  16
+  6 Sho-Time Loft  960   IF 20 SCH   BB   H 12:56:56  5/ 11  09.33 1452.312  15
+--------------------------------- Above are 10 percent ------------------------
+  7 Szady/5        963   IF 20 SCH   BB   H 12:50:11 226.131 10.28 1446.143  14
+  8 Thank God 4/3  721   IF 20 SCH          13:00:19 233.017 12.30 1437.388  13
+  9 Sho-Time Loft  743   IF 20 SCH   SIL  H 13:00:05  6/ 11  12.42 1436.266  12
+ 10 MANGE MOOSE/5  795   IF 20 SCH   BLK  H 12:56:12 227.141 15.17 1421.564  11
+ 11 Hardluck Lo/8  769   IF 20 SCH   BC   H 12:46:35 219.195 14.58 1420.396  10
+ 12 Hardluck Loft  765   IF 20 SCH   SIL  H 12:46:43  2/  8  15.06 1419.743   9
+--------------------------------- Above are 20 percent ------------------------
+ 13 Hardluck Loft  770   IF 20 SCH   BCSP H 12:47:06  3/  8  15.29 1417.699   8
+ 14 Hardluck Loft  971   IF 20 SCH   BB   C 12:47:51  4/  8  16.14 1413.846   7
+ 15 Hardluck Loft  762   IF 20 SCH   WHTE C 12:47:53  5/  8  16.16 1413.630   6
+ 16 Hardluck Loft  972   IF 20 SCH   BBSP H 12:47:56  6/  8  16.19 1413.371   5
+ 17 Hardluck Loft  973   IF 20 SCH   BB   H 12:48:13  7/  8  16.36 1411.949   4
+ 18 LaDuke & So/6  752   IF 20 SCH   SPL  C 13:21:04 242.700 21.56 1395.518   3
+ 19 LaDuke & Son   759   IF 20 SCH   BC   C 13:21:08  2/  6  22.01 1395.191   2
+ 20 Kazik/2        789   IF 20 SCH   BC     12:55:43 221.952 20.52 1391.527   1
+ 21 Kazik          977   IF 20 SCH     BB C 12:56:00  2/  2  21.09 1390.124   0
+ 22 EGOR/5         809   IF 20 SCH          14:30:48 292.633 33.12 1370.499   0
+ 23 Sho-Time Loft  712   IF 20 SCH   BB   H 13:14:17  7/ 11  26.54 1368.144   0
+ 24 Sho-Time Loft  966   IF 20 SCH   BC   H 13:14:17  8/ 11  26.55 1368.114   0
+ 25 Sho-Time Loft  748   IF 20 SCH   DC   H 13:14:41  9/ 11  27.18 1366.318   0
+ 26 Sho-Time Loft  967   IF 20 SCH   BB   H 13:14:52 10/ 11  27.29 1365.468   0
+ 27 LaDuke & Son   755   IF 20 SCH   DC   C 13:33:05  3/  6  33.58 1342.793   0
+ 28 Ewa Loft       953   IF 20 SCH   BBWF H 13:25:37  2/  9  34.39 1335.563   0
+ 29 Ewa Loft       717   IF 20 SCH   BB   H 13:26:19  3/  9  35.21 1332.560   0
+ 30 Ewa Loft       709   IF 20 SCH   BC   C 13:26:22  4/  9  35.24 1332.346   0
+ 31 Hardluck Loft  764   IF 20 SCH   BC   H 13:13:48  8/  8  42.11 1291.075   0
+ 32 Szady          749   IF 20 SCH   BB   H 13:25:33  2/  5  45.49 1281.503   0
+ 33 Szady          727   IF 20 SCH   BB   H 13:25:36  3/  5  45.52 1281.262   0
+ 34 Szady          730   IF 20 SCH   BB   H 13:25:38  4/  5  45.54 1281.152   0
+ 35 Ewa Loft       951   IF 20 SCH   BB   H 13:42:22  5/  9  51.24 1267.228   0
+ 36 Creekside l/5  713   F  20 SCH   BLBR C 13:48:13 226.537 01:08 1196.535   0
+ 37 Creekside lof  827   F  20 SCH   REDC C 13:48:15  2/  5  01:08 1196.416   0
+ 38 Ewa Loft       701   IF 20 SCH   BB   H 14:08:24  6/  9  01:17 1173.877   0
+ 39 Creekside lof  984   F  20 SCH   BLBR C 13:56:29  3/  5  01:16 1167.569   0
+ 40 Szady          962   IF 20 SCH   BB   H 14:18:37  5/  5  01:38 1094.485   0
+ 41 EGOR           980   IF 20 SCH          16:24:46  2/  5  02:27 1051.589   0
+ 42 LaDuke & Son   756   IF 20 SCH   RED  H 16:43:42  4/  6  03:44  839.680   0

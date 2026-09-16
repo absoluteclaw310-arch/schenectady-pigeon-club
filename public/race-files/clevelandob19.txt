@@ -1,0 +1,51 @@
+WinSpeed-1                Schenectady Homing Pigeon Club         05/25/19-10:44
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CLEVELAND                     Old Bird Race             Flown: 05/24/2019
+Release(A): 07:00  Birds: 61    Lofts: 4                     Station: CLEVELAND
+Weather (Rel) SUNNY, WSW 7MPH, 55 degrees  (Arr) SUNNY, WSW 15 MPH, 60 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Kazik/20      1634   IF 17 SCH   SIL    14:50:39 403.045 00.00 1507.155  20
+  2 Hardluck L/10  965   IF 17 SCH   RC   C 14:48:00 400.150 00.44 1504.775  19
+  3 Hardluck Loft  320   IF 16 SCH   GRIZ H 14:48:03  2/ 10  00.47 1504.614  18
+  4 Kazik         1354   IF 18 SCH     BC H 14:52:56  2/ 20  02.17 1499.878  17
+  5 Hardluck Loft  968   IF 17 SCH   BB   H 15:08:08  3/ 10  20.51 1442.731  16
+  6 Hardluck Loft   34   IF 17 EMP   BB   H 15:11:01  4/ 10  23.45 1434.225  15
+  7 Hardluck Loft 1060   IF 18 SCH   BC   C 15:17:42  5/ 10  30.25 1415.005  14
+--------------------------------- Above are 10 percent ------------------------
+  8 Erglis/25      444   IF 17 EMPR  BB   H 15:41:35 418.936 32.22 1413.616  13
+  9 Erglis         100   IF 15 EMP          15:44:35  2/ 25  35.22 1405.527  12
+ 10 Kazik         1353   IF 18 SCH     BC H 15:24:46  3/ 20  34.07 1405.290  11
+ 11 Erglis          82   IF 15 EMP   RC   H 15:44:59  3/ 25  35.46 1404.434  10
+ 12 Kazik          616   IF 18 SCH   BB   H 15:28:47  4/ 20  38.08 1394.196   9
+ 13 Erglis         407   IF 17 EMPR  BC   H 15:49:07  4/ 25  39.54 1393.481   8
+--------------------------------- Above are 20 percent ------------------------
+ 14 Hardluck Loft  612   IF 16 SCH   GRIZ C 15:27:51  6/ 10  40.35 1386.716   7
+ 15 Chester Lov/6  155   F  13 EMP   BCXX C 15:27:13 398.352 42.02 1382.247   6
+ 16 Erglis         218   IF 18 EMPR  INDB H 15:56:25  5/ 25  47.12 1374.509   5
+ 17 Kazik         1587   IF 18 SCH     BB H 15:37:42  5/ 20  47.03 1370.183   4
+ 18 Chester Love   180   F  13 EMP   BBXX C 15:32:23  2/  6  47.12 1368.309   3
+ 19 Erglis         200   IF 16 EMP   RC   H 16:03:26  6/ 25  54.13 1356.774   2
+ 20 Chester Love   267   F  16 EMP   DCXX C 15:45:03  3/  6  59.52 1335.299   1
+ 21 Erglis         203   IF 16 EMP   BB   H 16:16:37  7/ 25  01:07 1324.608   0
+ 22 Erglis         180   IF 17 NHF          16:20:28  8/ 25  01:11 1315.544   0
+ 23 Kazik          612   IF 18 SCH     BC C 16:13:49  6/ 20  01:23 1280.829   0
+ 24 Kazik          778   IF 18 NCC     BB C 16:19:15  7/ 20  01:28 1268.386   0
+ 25 Kazik         1962   IF 18 SCH     BB H 16:19:51  8/ 20  01:29 1267.026   0
+ 26 Hardluck Loft  182   IF 17 PJL   VELV C 16:21:23  7/ 10  01:34 1254.489   0
+ 27 Erglis         105   IF 18 EMPR  BB   C 16:54:19  9/ 25  01:45 1240.606   0
+ 28 Erglis         304   IF 16 NHF          16:59:23 10/ 25  01:50 1230.129   0
+ 29 Kazik         1629   IF 17 SCH   BRWN   16:47:52  9/ 20  01:57 1206.643   0
+ 30 Chester Love   204   F  15 EMP    SLA C 16:41:25  4/  6  01:56 1205.846   0
+ 31 Hardluck Loft 1930   IF 18 SCH   BB   C 16:48:46  8/ 10  02:01 1196.131   0
+ 32 Kazik          603   IF 18 SCH   BC     16:55:03 10/ 20  02:04 1192.077   0
+ 33 Chester Love   211   F  15 EMP   BCWF C 16:49:16  5/  6  02:04 1189.782   0
+ 34 Erglis         125   IF 18 EMPR  BC   C 17:24:18 11/ 25  02:15 1181.033   0
+ 35 Erglis         184   IF 17 NHF   DC   H 17:49:49 12/ 25  02:40 1134.640   0
+ 36 Erglis         217   IF 18 EMPR  BLK  H 17:49:51 13/ 25  02:40 1134.596   0
+ 37 Erglis         316   IF 16 NHF   INDI H 18:50:58 14/ 25  03:41 1037.054   0
+ 38 Hardluck Loft 1933   IF 18 SCH   SIL  C 18:45:33  9/ 10  03:58  998.153   0
+ 39 Erglis         402   IF 17 EMPR        -08:08:45 15/ 25  08:56  718.797   0
+ 40 Erglis           8   IF 15 EMPI  BCSP H-09:09:29 16/ 25  09:57  678.623   0
+ 41 Chester Love   163   IF 16 EMP         -10:00:34  6/  6  11:12  616.315   0

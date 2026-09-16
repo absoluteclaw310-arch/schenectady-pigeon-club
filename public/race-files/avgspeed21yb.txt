@@ -1,0 +1,135 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          10/26/21-19:07
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 11 Lofts Competing.  There are 12 races that meet the criteria
+ 
+ 1. Sho-Time Loft        Average speed:  1344.724 YPM         ToWin:  00:00:00
+    12 races.            Total distance: 2474.843 Miles  Total time:  53:59:07
+    - 2241   IF 21 SCH   08/28/2021 CORTLAND A         119.790 MI  1125.859 YPM
+    - 2922   IF 21 SCH   08/28/2021 CORTLAND B         119.790 MI  1070.793 YPM
+    - 2922   IF 21 SCH   09/04/2021 ITHACA A           137.137 MI  1374.322 YPM
+    - 2870   IF 21 SCH   09/04/2021 ITHACA B           137.137 MI  1384.062 YPM
+    - 1315   IF 21 SCH   09/11/2021 PENN YANN A        163.035 MI  1437.057 YPM
+    - 2124   IF 21 SCH   09/11/2021 PENN YANN B        163.035 MI  1496.568 YPM
+    - 2580   IF 21 SCH   09/18/2021 DANSVILLE          196.427 MI  1271.878 YPM
+    - 2032   IF 21 SCH   09/25/2021 ARCADE NY          233.150 MI  1325.392 YPM
+    - 1329   IF 21 SCH   10/02/2021 COLLINS            258.649 MI  1577.056 YPM
+    - 1310   IF 21 SCH   10/10/2021 WESTFIELD NY       293.575 MI  1122.344 YPM
+    - 2294   IF 21 SCH   10/18/2021 ASHTABULA          359.544 MI  1523.352 YPM
+    - 2124   IF 21 SCH   10/24/2021 WESTFIELD 2 NY     293.575 MI  1405.116 YPM
+ 
+ 2. Hardluck Loft        Average speed:  1326.832 YPM         ToWin:  00:40:59
+    12 races.            Total distance: 2322.780 Miles  Total time:  51:21:06
+    - 2214   IF 21 SCH   08/28/2021 CORTLAND A         107.634 MI  1035.629 YPM
+    - 2202   IF 21 SCH   08/28/2021 CORTLAND B         107.634 MI   990.910 YPM
+    - 2284   IF 21 SCH   09/04/2021 ITHACA A           126.003 MI  1417.467 YPM
+    - 2142   IF 21 SCH   09/04/2021 ITHACA B           126.003 MI  1326.548 YPM
+    - 2284   IF 21 SCH   09/11/2021 PENN YANN A        149.438 MI  1497.098 YPM
+    - 2202   IF 21 SCH   09/11/2021 PENN YANN B        149.438 MI  1488.821 YPM
+    - 2036   IF 21 SCH   09/18/2021 DANSVILLE          183.077 MI  1307.638 YPM
+    - 2146   IF 21 SCH   09/25/2021 ARCADE NY          219.629 MI  1360.592 YPM
+    - 1606   IF 21 SCH   10/02/2021 COLLINS            245.108 MI  1646.016 YPM
+    - 21868  AU 21 ARPU  10/10/2021 WESTFIELD NY       280.531 MI  1127.589 YPM
+    - 2202   IF 21 SCH   10/18/2021 ASHTABULA          347.755 MI  1345.438 YPM
+    - 2284   IF 21 SCH   10/24/2021 WESTFIELD 2 NY     280.531 MI  1428.339 YPM
+ 
+ 3. RONS LOFT            Average speed:  1256.641 YPM         ToWin:  03:25:21
+    12 races.            Total distance: 2238.482 Miles  Total time:  52:15:08
+    - 2356   IF 21 SCH   08/28/2021 CORTLAND A         100.073 MI  1054.051 YPM
+    - 2357   IF 21 SCH   08/28/2021 CORTLAND B         100.073 MI  1082.014 YPM
+    - 2017   IF 21 SCH   09/04/2021 ITHACA A           117.550 MI  1235.870 YPM
+    - 2128   IF 21 SCH   09/04/2021 ITHACA B           117.550 MI  1361.712 YPM
+    - 1233   IF 21 SCH   09/11/2021 PENN YANN A        143.270 MI  1460.229 YPM
+    - 2040   IF 21 SCH   09/11/2021 PENN YANN B        143.270 MI  1499.702 YPM
+    - 2368   IF 21 SCH   09/18/2021 DANSVILLE          176.677 MI  1222.664 YPM
+    - 2260   IF 21 SCH   09/25/2021 ARCADE NY          213.399 MI  1286.030 YPM
+    - 1258   IF 21 SCH   10/02/2021 COLLINS            238.902 MI  1305.466 YPM
+    - 1233   IF 21 SCH   10/10/2021 WESTFIELD NY       273.865 MI   951.232 YPM
+    - 2358   IF 21 SCH   10/18/2021 ASHTABULA          339.988 MI  1393.254 YPM
+    - 2368   IF 21 SCH   10/24/2021 WESTFIELD 2 NY     273.865 MI  1415.793 YPM
+ 
+ -- Chesterlove          Average speed:  1116.205 YPM
+    11 races.            Total distance: 1955.473 Miles  Total time:  51:23:20
+    - 1476   IF 21 SCH   08/28/2021 CORTLAND A         105.837 MI  1149.593 YPM
+    - 1457   IF 21 SCH   08/28/2021 CORTLAND B         105.837 MI   973.803 YPM
+    - 1457   IF 21 SCH   09/04/2021 ITHACA A           124.199 MI  1300.486 YPM
+    - 2378   IF 21 SCH   09/04/2021 ITHACA B           124.199 MI  1307.226 YPM
+    - 2176   IF 21 SCH   09/11/2021 PENN YANN A        147.672 MI  1498.283 YPM
+    - 1460   IF 21 SCH   09/11/2021 PENN YANN B        147.672 MI  1433.415 YPM
+    - 1457   IF 21 SCH   09/18/2021 DANSVILLE          181.310 MI  1240.449 YPM
+    - 2509   IF 21 SCH   09/25/2021 ARCADE NY          217.869 MI  1288.401 YPM
+    - 1464   IF 21 SCH   10/02/2021 COLLINS            243.351 MI  1164.750 YPM
+    - 1475   IF 21 SCH   10/10/2021 WESTFIELD NY       278.764 MI   635.470 YPM
+    - 1467   IF 21 SCH   10/24/2021 WESTFIELD 2 NY     278.764 MI  1420.935 YPM
+ 
+ -- Northcrest Loft      Average speed:  1299.722 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    10 races.            Total distance: 1858.309 Miles  Total time:  41:56:24
+    - 1487   IF 21 CMC   08/28/2021 CORTLAND A         113.801 MI   993.404 YPM
+    - 2286   IF 21 SCH   08/28/2021 CORTLAND B         113.801 MI  1032.627 YPM
+    - 1487   IF 21 CMC   09/04/2021 ITHACA A           131.571 MI  1431.383 YPM
+    - 2295   IF 21 SCH   09/04/2021 ITHACA B           131.571 MI  1300.290 YPM
+    - 1492   IF 21 CMC   09/11/2021 PENN YANN A        156.644 MI  1421.202 YPM
+    - 2295   IF 21 SCH   09/11/2021 PENN YANN B        156.644 MI  1495.047 YPM
+    - 2286   IF 21 SCH   09/25/2021 ARCADE NY          226.871 MI  1349.695 YPM
+    - 1492   IF 21 CMC   10/02/2021 COLLINS            252.383 MI  1450.698 YPM
+    - 1485   IF 21 CMC   10/10/2021 WESTFIELD NY       287.511 MI  1142.002 YPM
+    - 1485   IF 21 CMC   10/24/2021 WESTFIELD 2 NY     287.511 MI  1415.697 YPM
+ 
+ -- Button Hill Loft     Average speed:  1209.851 YPM
+    10 races.            Total distance: 1457.025 Miles  Total time:  35:19:34
+    - 1094   IF 21 SCH   08/28/2021 CORTLAND A          83.589 MI  1157.695 YPM
+    - 1065   IF 21 SCH   08/28/2021 CORTLAND B          83.589 MI   834.740 YPM
+    - 2090   IF 21 SCH   09/04/2021 ITHACA A           101.797 MI  1386.169 YPM
+    - 1070   IF 21 SCH   09/04/2021 ITHACA B           101.797 MI  1237.076 YPM
+    - 1085   IF 21 SCH   09/11/2021 PENN YANN A        125.938 MI  1480.192 YPM
+    - 1068   IF 21 SCH   09/11/2021 PENN YANN B        125.938 MI  1514.737 YPM
+    - 1089   IF 21 SCH   09/18/2021 DANSVILLE          159.535 MI  1282.275 YPM
+    - 2539   IF 21 SCH   09/25/2021 ARCADE NY          196.188 MI   771.216 YPM
+    - 1094   IF 21 SCH   10/02/2021 COLLINS            221.694 MI  1476.042 YPM
+    - 1065   IF 21 SCH   10/24/2021 WESTFIELD 2 NY     256.960 MI  1435.432 YPM
+ 
+ -- LaDuke & Son         Average speed:  1165.448 YPM
+     7 races.            Total distance: 1711.473 Miles  Total time:  43:04:35
+    - 15209  AU 21 FOYS  09/04/2021 ITHACA A           147.025 MI  1428.856 YPM
+    - 24894  AU 21 FOYS  09/11/2021 PENN YANN A        173.126 MI  1431.618 YPM
+    - 15218  AU 21 FOYS  09/18/2021 DANSVILLE          206.481 MI  1286.186 YPM
+    - 15204  AU 21 FOYS  09/25/2021 ARCADE NY          243.203 MI  1313.483 YPM
+    - 15211  AU 21 FOYS  10/02/2021 COLLINS            268.696 MI  1612.764 YPM
+    - 15203  AL 21 FOYS  10/10/2021 WESTFIELD NY       303.566 MI  1094.775 YPM
+    - 15203  AU 21 FOYS  10/18/2021 ASHTABULA          369.375 MI   811.644 YPM
+ 
+ -- Kazik                Average speed:  1367.851 YPM
+     6 races.            Total distance: 1024.269 Miles  Total time:  21:57:55
+    - 1522   IF 21 SCH   08/28/2021 CORTLAND A         110.469 MI  1148.864 YPM
+    - 2877   IF 21 SCH   09/04/2021 ITHACA A           128.857 MI  1391.199 YPM
+    - 2217   IF 21 CMC   09/04/2021 ITHACA B           128.857 MI  1320.714 YPM
+    - 2126   IF 21 SCH   09/18/2021 DANSVILLE          185.846 MI  1289.695 YPM
+    - 1527   IF 21 SCH   09/25/2021 ARCADE NY          222.383 MI  1344.994 YPM
+    - 1527   IF 21 SCH   10/02/2021 COLLINS            247.857 MI  1619.661 YPM
+ 
+ -- Larrys Loft          Average speed:  1271.463 YPM
+     6 races.            Total distance: 1069.067 Miles  Total time:  24:39:50
+    - 21235  IF 21 S     08/28/2021 CORTLAND A         158.062 MI  1055.282 YPM
+    -  247   IF 21 CLAS  08/28/2021 CORTLAND B         158.062 MI  1043.016 YPM
+    -  420   IF 21 CLAS  09/04/2021 ITHACA A           174.908 MI  1406.765 YPM
+    -  249   IF 21 CLAS  09/04/2021 ITHACA B           174.908 MI  1395.610 YPM
+    - 21243  IF 21 S     09/11/2021 PENN YANN A        201.563 MI  1409.700 YPM
+    - 2098   IF 21 SCH   09/11/2021 PENN YANN B        201.563 MI  1372.609 YPM
+ 
+ -- DEAN LOFT            Average speed:  1337.126 YPM
+     5 races.            Total distance:  911.587 Miles  Total time:  19:59:53
+    - 35248  AU 21 FOYS  08/28/2021 CORTLAND A         158.115 MI  1048.870 YPM
+    - 1488   IF 21 CMC   09/04/2021 ITHACA A           175.410 MI  1394.582 YPM
+    - 35231  AU 21 FOYS  09/04/2021 ITHACA B           175.410 MI  1390.360 YPM
+    - 21212  IF 21 S     09/11/2021 PENN YANN A        201.326 MI  1460.771 YPM
+    - 35231  AU 21 FOYS  09/11/2021 PENN YANN B        201.326 MI  1425.415 YPM
+ 
+ -- S&J Mulinio          Average speed:   953.844 YPM
+     1 races.            Total distance:  131.208 Miles  Total time:   4:02:06
+    - 2902   IF 21 SCH   08/28/2021 CORTLAND A         131.208 MI   953.844 YPM

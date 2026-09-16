@@ -1,0 +1,73 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            10/07/18-19:18
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD II                 Young Bird Race            Flown: 10/06/2018
+Release(B): 10:00  Birds: 80    Lofts: 9                   Station: WESTFIELD 2
+Weather (Rel) CLOUDY, SSW 7 MPH, 52 degrees  (Arr) RAIN, SSE 15 MPH, 62 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck Lo/3 1765   IF 18 SCH   BB   H 16:17:56 280.717 00.00 1307.249  20
+  2 KAZIK/16      1961   IF 18 SCH   SIL    16:24:46 283.483 03.06 1296.708  19
+  3 TAll Tree /12 1910   IF 18 SCH   BB     16:38:16 288.035 10.29 1272.811  18
+  4 D&L KNIGHTE/9 1805   IF 18 SCH   BC   H 16:41:46 289.954 11.24 1270.135  17
+  5 Szady/14      1547   IF 18 SCH   BB   H 16:43:58 287.384 17.03 1252.050  16
+  6 Sho-Time Lo/8 1629   IF 18 SCH   BB   H 16:55:16 293.787 19.44 1245.111  15
+  7 Szady          832   IF 18 SCH   BWF  H 16:47:51  2/ 14  20.56 1240.119  14
+  8 Szady         1881   IF 18 SCH   BB   H 16:47:54  3/ 14  21.00 1239.942  13
+--------------------------------- Above are 10 percent ------------------------
+  9 Szady         1552   IF 18 SCH   BB   H 16:47:55  4/ 14  21.01 1239.891  12
+ 10 Szady         1577   IF 18 SCH   SIL  H 16:47:55  5/ 14  21.01 1239.891  11
+ 11 Szady         1813   IF 18 SCH   BC   H 16:47:57  6/ 14  21.03 1239.790  10
+ 12 Szady         1541   IF 18 SCH   BCWF H 16:48:26  7/ 14  21.32 1238.318   9
+ 13 Szady         1561   IF 18 SCH   BC   H 16:48:38  8/ 14  21.43 1237.737   8
+ 14 Szady         1814   IF 18 SCH   BB   H 16:49:31  9/ 14  22.37 1235.042   7
+ 15 KAZIK          778   IF 18 NCC   BB     16:53:12  2/ 16  31.32 1207.478   6
+ 16 KAZIK         1715   IF 18 SCH   DC     16:53:34  3/ 16  31.54 1206.408   5
+--------------------------------- Above are 20 percent ------------------------
+ 17 RONS LOFT/11  1241   IF 18 SCH          16:41:37 274.075 32.37 1201.077   4
+ 18 RONS LOFT     1267   IF 18 SCH   BB     16:41:42  2/ 11  32.42 1200.828   3
+ 19 KAZIK          608   IF 18 SCH   BB     17:01:05  4/ 16  39.25 1184.872   2
+ 20 TAll Tree lof 1004   IF 18 SCH   BB   H 17:16:30  2/ 12  48.44 1161.302   1
+ 21 Creekside l/5  824   IF 18 SCH   SIL    17:25:01 288.034 57.13 1139.147   0
+ 22 Creekside lof  812   IF 18 SCH   DC     17:36:53  2/  5  01:09 1109.560   0
+ 23 TAll Tree lof 1014   IF 18 SCH   BB   H 17:40:40  3/ 12  01:12 1100.407   0
+ 24 TAll Tree lof 1018   IF 18 SCH   SIL    17:42:47  4/ 12  01:15 1095.378   0
+ 25 Sho-Time Loft 1616   IF 18 SCH   BB   H 17:55:54  2/  8  01:20 1086.493   0
+ 26 RONS LOFT     1285   IF 18 SCH   BB     17:30:11  3/ 11  01:21 1071.502   0
+ 27 RONS LOFT     1221   IF 18 SCH   RC     17:31:18  4/ 11  01:22 1068.851   0
+ 28 Sho-Time Loft 1612   IF 18 SCH   BB   H 18:08:24  3/  8  01:32 1058.693   0
+ 29 TAll Tree lof 1978   IF 18 SCH   BCSP H 18:12:03  5/ 12  01:44 1030.231   0
+ 30 RONS LOFT     1251   IF 18 SCH   BCWF   17:52:12  5/ 11  01:43 1021.543   0
+ 31 RONS LOFT     1226   IF 18 SCH   BC     17:52:19  6/ 11  01:43 1021.290   0
+ 32 RONS LOFT     1239   IF 18 SCH   RED    17:59:08  7/ 11  01:50 1006.760   0
+ 33 Hardluck Loft 1831   IF 18 SCH   BB   C 18:27:27  2/  3  02:09  973.587   0
+ 34 KAZIK          604   IF 18 SCH   SIL    18:54:58  5/ 16  02:33  932.638   0
+ 35 D&L KNIGHTES   766   IF 18 NCC   BB   H-08:22:57  2/  9  04:21  782.727   0
+ 36 Sho-Time Loft 1663   IF 18 SCH   PEN  H-09:11:05  4/  8  05:04  738.567   0
+ 37 KAZIK         1962   IF 18 SCH         -09:04:07  6/ 16  05:11  719.836   0
+ 38 Sho-Time Loft 1664   IF 18 SCH   BB   H-09:32:51  5/  8  05:26  716.306   0
+ 39 Szady         1873   IF 18 SCH   BB   H-09:30:20 10/ 14  05:32  703.124   0
+ 40 Szady         1526   IF 18 SCH   BB   H-09:30:27 11/ 14  05:32  703.009   0
+ 41 Chesterlove/2  258   IF 18 SCH         -09:16:36 278.952 05:30  695.798   0
+ 42 KAZIK         1710   IF 18 SCH   BB    -09:32:58  7/ 16  05:40  691.071   0
+ 43 KAZIK         1587   IF 18 SCH         -09:49:12  8/ 16  05:56  675.874   0
+ 44 D&L KNIGHTES  1860   IF 18 SCH   BB   H-10:28:30  3/  9  06:27  656.346   0
+ 45 D&L KNIGHTES  1951   IF 18 SCH   BB   H-10:32:22  4/  9  06:31  653.092   0
+ 46 TAll Tree lof 1020   IF 18 SCH   BC    -10:37:29  6/ 12  06:38  644.559   0
+ 47 RONS LOFT     1235   IF 18 SCH   SIL   -10:49:38  8/ 11  07:09  603.997   0
+ 48 RONS LOFT     1265   IF 18 SCH   BKPD  -10:49:54  9/ 11  07:09  603.796   0
+ 49 TAll Tree lof 1902   IF 18 SCH   BB   H-11:51:09  7/ 12  07:52  589.355   0
+ 50 D&L KNIGHTES  1896   IF 18 SCH   BC   H-11:59:26  5/  9  07:58  587.612   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            10/07/18-19:18
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD II                 Young Bird Race            Flown: 10/06/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 TAll Tree lof 1909   IF 18 SCH   SIL   -11:59:43  8/ 12  08:00  583.539   0
+ 52 Chesterlove    541   IF 18 SCH         -11:48:21  2/  2  08:01  572.643   0
+ 53 TAll Tree lof 1723   IF 18 SCH   BB   C-13:57:22  9/ 12  09:58  513.935   0
+ 54 D&L KNIGHTES  24193  AU 18 ARPU  BBWF H-15:03:10  6/  9  11:01  485.003   0
+ 55 Szady          147   IF 18 EVA   BC   H-15:28:30 12/ 14  11:30  469.406   0
+ 56 D&L KNIGHTES   973   IF 18 NCC   CHOC H-17:31:12  7/  9  13:29  425.183   0
+ 57 Szady         1925   IF 18 SCH   BB   H-17:52:24 13/ 14  13:54  414.106   0

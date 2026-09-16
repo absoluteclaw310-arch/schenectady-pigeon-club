@@ -1,0 +1,176 @@
+WinSpeed-1                       NCC SCH UTK COMBINE             09/29/18-22:08
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD 9-29-18            Young Bird Race            Flown: 09/20/2018
+Release(B): 08:00  Birds: 176   Lofts: 18               Station: WESTFIELD 9-29
+Weather (Rel) PARLY CLD, WNW 2, 52 degrees  (Arr) PARTLY CLD, WNW 6, 67 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/11      1813   IF 18 SCH   BC   H 13:39:18 287.265 00.00 1490.085  20
+  2 Internatio/16  372   AU 18 UTK   BC   C 12:30:06 228.609 00.04 1489.641  19
+  3 KAZIK/8        613   IF 18 SCH   BC     13:35:21 283.386 00.37 1487.280  18
+  4 KAZIK          612   IF 18 SCH   BC     13:35:29  2/  8  00.45 1486.689  17
+  5 Tall Trees/8  1008   IF 18 SCH   BC   H 13:41:05 287.919 01.00 1485.668  16
+  6 Andrew Rej/21   62   AU 18 UTK   BB   C 12:32:40 229.890 01.07 1483.921  15
+  7 Andrew Rejman   67   AU 18 UTK   BLK  C 12:32:46  2/ 21  01.13 1483.377  14
+  8 Andrew Rejman    5   AU 18 UTK   BBSP C 12:32:47  3/ 21  01.14 1483.286  13
+  9 Andrew Rejman   26   AU 18 UTK   BB   C 12:32:51  4/ 21  01.18 1482.924  12
+ 10 Andrew Rejman   71   AU 18 UTK   BC   C 12:33:02  5/ 21  01.29 1481.928  11
+ 11 Andrew Rejman   70   AU 18 UTK   BBSP C 12:33:06  6/ 21  01.33 1481.566  10
+ 12 Andrew Rejman    1   AU 18 UTK   BLK  C 12:33:14  7/ 21  01.41 1480.843   9
+ 13 Andrew Rejman   42   AU 18 UTK   BB   C 12:33:22  8/ 21  01.49 1480.121   8
+ 14 SHOW-TIME/5   1664   IF 18 SCH   BB   H 13:51:22 293.662 04.30 1470.954   7
+ 15 Szady         1925   IF 18 SCH   BB   H 13:44:16  2/ 11  04.57 1468.588   6
+ 16 Szady         1814   IF 18 SCH   BB   H 13:44:20  3/ 11  05.01 1468.304   5
+ 17 Szady          832   IF 18 SCH   BWF  H 13:44:31  4/ 11  05.12 1467.522   4
+ 18 Szady         1881   IF 18 SCH   BB   H 13:44:33  5/ 11  05.14 1467.380   3
+--------------------------------- Above are 10 percent ------------------------
+ 19 Szady         1873   IF 18 SCH   BB   H 13:44:43  6/ 11  05.24 1466.671   2
+ 20 Tall Trees    1910   IF 18 SCH   BB     13:46:55  2/  8  06.50 1460.687   1
+ 21 International  154   AU 18 UTK   BRNB H 12:38:06  2/ 16  08.04 1446.789   0
+ 22 S&J Mulinio/9  911   IF 18 NHF   SLSP H 14:12:21 304.993 12.06 1441.622   0
+ 23 HARDLUCK LO/3 1060   IF 18 SCH   BC   C 13:42:37 280.619 11.09 1441.524   0
+ 24 International  365   AU 18 UTK   RGRZ C 12:39:48  3/ 16  09.46 1437.999   0
+ 25 International  363   AU 18 UTK   BC   C 12:39:51  4/ 16  09.49 1437.742   0
+ 26 KAZIK          622   IF 18 SCH   BC     13:47:07  3/  8  12.23 1436.864   0
+ 27 KAZIK          635   IF 18 SCH   BB     13:47:09  4/  8  12.25 1436.726   0
+ 28 ERGLIS/16      245   IF 18 EMPR  INDC H 14:09:07 300.410 14.17 1432.397   0
+ 29 S&J Mulinio   1802   IF 18 SCH   BC   H 14:15:56  2/  9  15.41 1427.880   0
+ 30 Szady         1915   IF 18 SCH   BB   H 13:54:23  7/ 11  15.05 1426.664   0
+ 31 Andrew Rejman   73   AU 18 UTK   BB   C 12:44:21  9/ 21  12.48 1422.944   0
+ 32 Andrew Rejman   35   AU 18 UTK   BB   C 12:44:33 10/ 21  13.00 1421.944   0
+ 33 International  354   AU 18 UTK   BC   C 12:43:39  5/ 16  13.37 1418.481   0
+ 34 International  378   AU 18 UTK   BC   C 12:43:39  6/ 16  13.37 1418.481   0
+ 35 Szady         1916   IF 18 SCH   BB   H 13:56:28  8/ 11  17.09 1418.326   0
+ 36 ERGLIS          27   IF 18 NHF   BKSP H 14:13:22  2/ 16  18.32 1416.092   0
+--------------------------------- Above are 20 percent ------------------------
+ 37 ERGLIS         105   IF 18 EMPR  BB   H 14:13:27  3/ 16  18.37 1415.776   0
+ 38 S&J Mulinio     64   IF 18 SFL   BB   C 14:19:12  3/  9  18.57 1415.580   0
+ 39 S&J Mulinio    910   IF 18 NHF   BBSP H 14:19:55  4/  9  19.40 1412.909   0
+ 40 International  375   AU 18 UTK   BC   C 12:47:21  7/ 16  17.19 1400.216   0
+ 41 SHOW-TIME     1612   IF 18 SCH   BB   H 14:09:14  2/  5  22.22 1399.777   0
+ 42 International  392   AU 18 UTK   CHOL H 12:47:46  8/ 16  17.44 1398.188   0
+ 43 Milas Loft/6   105   AU 18 UTK   BB   H 12:52:58 231.743 19.14 1392.200   0
+ 44 Milas Loft    1891   AU 18 GRYF  BCWF H 12:53:03  2/  6  19.19 1391.804   0
+ 45 Lopez Loft/10  345   AU 18 UTK   BB   C 12:37:56 219.531 18.38 1390.171   0
+ 46 Lopez Loft     406   AU 18 UTK   BCWF H 12:37:57  2/ 10  18.39 1390.088   0
+ 47 ERGLIS         126   IF 18 EMPR  BC   H 14:20:22  4/ 16  25.32 1390.031   0
+ 48 Lopez Loft     197   AU 18 UTK   BC   C 12:37:58  3/ 10  18.40 1390.005   0
+ 49 Lopez Loft     348   AU 18 UTK   BC   H 12:37:58  4/ 10  18.40 1390.005   0
+ 50 ERGLIS         104   IF 18 EMPR  INDC H 14:20:30  5/ 16  25.40 1389.544   0
+ 51 International  366   AU 18 UTK   GRIZ C 12:49:49  9/ 16  19.47 1388.298   0
+ 52 International  371   AU 18 UTK   BB   C 12:49:57 10/ 16  19.55 1387.660   0
+ 53 Andrew Rejman   47   AU 18 UTK   BBWF C 12:51:50 11/ 21  20.17 1386.453   0
+ 54 Andrew Rejman   69   AU 18 UTK   BB   C 12:51:55 12/ 21  20.22 1386.058   0
+ 55 ERGLIS         218   IF 18 EMPR  INDB H 14:21:48  6/ 16  26.58 1384.813   0
+ 56 International  364   AU 18 UTK   BC   C 12:50:33 11/ 16  20.31 1384.794   0
+ 57 International  152   AU 18 UTK   WGRZ H 12:50:48 12/ 16  20.46 1383.604   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             10/01/18-22:08
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD 9-29-18            Young Bird Race            Flown: 09/30/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 Andrew Rejman   45   AU 18 UTK   BBWF C 12:52:49 13/ 21  21.16 1381.797   0
+ 59 Lopez Loft     326   AU 18 UTK   BC   H 12:40:00  5/ 10  20.42 1379.911   0
+ 60 Savage lof/12  513   AU 18 UTK   BLK  H 12:56:06 231.743 22.22 1377.467   0
+ 61 Savage loft   8274   AU 18 FFF   RC   H 12:56:09  2/ 12  22.25 1377.234   0
+ 62 Andrew Rejman   29   AU 18 UTK   BB   C 12:54:26 14/ 21  22.53 1374.209   0
+ 63 Andrew Rejman   28   AU 18 UTK   BB   C 12:54:29 15/ 21  22.56 1373.976   0
+ 64 Andrew Rejman   33   AU 18 UTK   DC   C 12:54:51 16/ 21  23.18 1372.267   0
+ 65 International  379   AU 18 UTK   BC   H 12:54:05 13/ 16  24.03 1368.156   0
+ 66 MICKEYS LO/14  264   U  18 NCC   BC   C 13:50:47 272.071 29.25 1365.075   0
+ 67 MICKEYS LOFT   255   U  18 NCC   BWF  C 13:50:49  2/ 14  29.27 1364.945   0
+ 68 MICKEYS LOFT  1129   F  18 SCH   BB   H 13:50:51  3/ 14  29.29 1364.816   0
+ 69 MICKEYS LOFT   272   U  18 NCC   BKWF C 13:50:52  4/ 14  29.30 1364.751   0
+ 70 MICKEYS LOFT  1116   F  18 SCH   BB   H 13:50:55  5/ 14  29.33 1364.556   0
+ 71 MICKEYS LOFT   213   U  18 NCC   BC   C 13:50:59  6/ 14  29.37 1364.297   0
+ 72 RONS LOFT/14  1392   IF 18 SCH   GRIZ   13:54:09 273.952 30.34 1361.443   0
+ 73 RONS LOFT     1235   IF 18 SCH   SIL    13:54:12  2/ 14  30.37 1361.251   0
+ 74 RONS LOFT     1241   IF 18 SCH          13:54:20  3/ 14  30.45 1360.738   0
+ 75 Andrew Rejman   27   AU 18 UTK   BB   C 12:57:35 17/ 21  26.02 1359.662   0
+ 76 Andrew Rejman   59   AU 18 UTK   BB   C 12:57:39 18/ 21  26.06 1359.357   0
+ 77 Andrew Rejman    9   AU 18 UTK   RGRZ C 12:57:44 19/ 21  26.11 1358.977   0
+ 78 HARDLUCK LOFT 1067   IF 18 SCH   BC   H 14:05:13  2/  3  33.45 1352.321   0
+ 79 ERGLIS         235   IF 18 EMPR  REDB H 14:31:23  7/ 16  36.33 1350.905   0
+ 80 CHESTER LOV/2  232   IF 18 SCH          14:04:04 278.853 34.42 1348.054   0
+ 81 EWA LOFT/6    50601  AU 18 ARPU  BC   C 14:26:56 295.852 37.29 1345.708   0
+ 82 International  353   AU 18 UTK   DCWF C 13:01:05 14/ 16  31.03 1336.348   0
+ 83 ERGLIS         114   IF 18 EMPR  INDC H 14:35:45  8/ 16  40.55 1335.999   0
+ 84 RONS LOFT     1285   IF 18 SCH   BB     14:01:52  4/ 14  38.17 1332.411   0
+ 85 RONS LOFT     1265   IF 18 SCH   BKPD   14:02:02  5/ 14  38.27 1331.797   0
+ 86 RONS LOFT     1239   IF 18 SCH   RED    14:02:25  6/ 14  38.50 1330.389   0
+ 87 Andrew Rejman   20   AU 18 UTK   BB   C 13:06:19 20/ 21  34.46 1320.893   0
+ 88 RONS LOFT     1249   IF 18 SCH   WHTE   14:05:36  7/ 14  42.01 1318.805   0
+ 89 RONS LOFT     1221   IF 18 SCH   RC     14:05:41  8/ 14  42.06 1318.504   0
+ 90 HARDLUCK LOFT 24166  AU 18 ARPU  BC   C 14:19:54  3/  3  48.26 1300.053   0
+ 91 RANCH LOFT/13  865   IF 18 NCC   BB   C 14:43:26 295.068 54.55 1287.248   0
+ 92 Lopez Loft     408   AU 18 UTK   BCWF H 13:00:55  6/ 10  41.37 1283.993   0
+ 93 RANCH LOFT     828   IF 18 NCC   BC   C 14:45:27  2/ 13  56.56 1280.846   0
+ 94 Szady         1675   IF 18 SCH   CHOC H 14:35:57  9/ 11  56.38 1276.893   0
+ 95 Savage loft    530   AU 18 UTK   CHOC H 13:20:38  3/ 12  46.54 1272.069   0
+ 96 Savage loft    510   AU 18 UTK   BC   C 13:20:41  4/ 12  46.57 1271.871   0
+ 97 Savage loft    523   AU 18 UTK   BCWF H 13:20:43  5/ 12  46.59 1271.739   0
+ 98 S&J Mulinio   1983   IF 18 SCH   BC   H 15:05:14  5/  9  01:04 1262.337   0
+ 99 SHOW-TIME     1663   IF 18 SCH   PEN  H 14:50:06  3/  5  01:03 1260.289   0
+100 EWA LOFT       620   IF 18 SCH   BB   H 14:55:17  2/  6  01:05 1253.841   0
+101 MICKEYS LOFT   982   F  18 NCC   BB   H 14:25:43  7/ 14  01:04 1241.444   0
+102 RANCH LOFT     808   IF 18 NCC   SIL  C 14:58:55  3/ 13  01:10 1239.671   0
+103 RANCH LOFT     826   IF 18 NCC   DC   H 15:01:13  4/ 13  01:12 1232.902   0
+104 Szady         1913   IF 18 SCH   BB   H 14:52:01 10/ 11  01:12 1227.101   0
+105 RANCH LOFT     197   AU 18 NCC   DC   H 15:06:26  5/ 13  01:17 1217.820   0
+106 SHOW-TIME     1629   IF 18 SCH   BB   H 15:05:36  4/  5  01:18 1214.390   0
+107 Lopez Loft     405   AU 18 UTK   BCSP H 13:18:11  7/ 10  58.53 1214.316   0
+108 Szady         1914   IF 18 SCH   BB   H 14:57:18 11/ 11  01:17 1211.565   0
+109 ERGLIS         219   IF 18 EMPR  INDB H 15:19:43  9/ 16  01:24 1202.414   0
+110 International  383   AU 18 UTK   BB   H 13:35:50 15/ 16  01:05 1198.070   0
+111 EWA LOFT      1789   IF 18 SCH   BB   H 15:15:43  3/  6  01:26 1195.041   0
+112 EWA LOFT      1938   IF 18 SCH   BB   C 15:16:09  4/  6  01:26 1193.853   0
+113 ERGLIS          20   IF 18 NHF   INDC H 15:23:33 10/ 16  01:28 1192.023   0
+114 Savage loft   8270   AU 18 FFF   SBCK H 13:42:35  6/ 12  01:08 1190.565   0
+115 MICKEYS LOFT   247   U  18 NCC   DC   C 14:42:48  8/ 14  01:21 1188.792   0
+116 THREE COUSI/2  361   AU 18 NCC   DC     14:34:40 266.299 01:20 1187.551   0
+117 Tall Trees     975   AU 18 NCC   BB   H 15:10:31  3/  8  01:30 1177.043   0
+118 Savage loft   8663   AU 18 NYKA  BB   H 13:51:29  7/ 12  01:17 1160.419   0
+119 Tall Trees    1017   IF 18 SCH   GRIZ   15:23:06  4/  8  01:43 1143.617   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             10/01/18-22:08
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: WESTFIELD 9-29-18            Young Bird Race            Flown: 09/30/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+120 Tall Trees    1909   IF 18 SCH   SIL    15:23:16  5/  8  01:43 1143.187   0
+121 RONS LOFT     1255   IF 18 SCH          15:02:00  9/ 14  01:38 1142.547   0
+122 KAZIK          626   IF 18 SCH   BC     15:18:13  5/  8  01:43 1138.157   0
+123 RONS LOFT     1267   IF 18 SCH   BB     15:04:37 10/ 14  01:41 1135.507   0
+124 ERGLIS         125   IF 18 EMPR  BC   H 15:50:47 11/ 16  01:55 1123.068   0
+125 Lopez Loft     437   AU 18 UTK   BC   C 13:47:48  8/ 10  01:28 1110.911   0
+126 RANCH LOFT     867   IF 18 NCC   BC   H 16:11:36  6/ 13  02:23 1056.385   0
+127 RONS LOFT     1251   IF 18 SCH   BCWF   15:38:51 11/ 14  02:15 1050.790   0
+128 Lopez Loft     334   AU 18 UTK   BC   H 14:09:04  9/ 10  01:49 1046.898   0
+129 Milas Loft    1888   AU 18 GRYF  SIL  C 14:30:19  3/  6  01:56 1044.967   0
+130 ERGLIS          21   IF 18 NHF   REDC H 16:29:01 12/ 16  02:34 1038.712   0
+131 ERGLIS         131   IF 18 EMPR  INDC H 16:32:45 13/ 16  02:37 1031.149   0
+132 Savage loft   8269   AU 18 FFF   CHWF H 14:35:37  8/ 12  02:01 1030.967   0
+133 ERGLIS         209   IF 18 EMPR  BKWF H 16:33:13 14/ 16  02:38 1030.211   0
+134 RONS LOFT     1226   IF 18 SCH   BC     15:50:21 12/ 14  02:26 1025.098   0
+135 SHOW-TIME     1523   IF 18 SCH   BC   C 16:25:40  5/  5  02:38 1022.105   0
+136 EWA LOFT      1702   IF 18 SCH   BC   C 16:35:12  5/  6  02:45 1010.674   0
+137 KAZIK          625   IF 18 SCH   CHOC   16:28:03  6/  8  02:53  981.713   0
+138 Savage loft    512   AU 18 UTK   DC   C 15:04:43  9/ 12  02:30  960.329   0
+139 S&J Mulinio    221   IF 18 PGC   BB   C 17:19:19  6/  9  03:19  959.721   0
+140 S&J Mulinio    901   IF 18 NHF   BB   H 17:20:36  7/  9  03:20  957.524   0
+141 CHESTER LOVE   545   IF 18 SCH          16:54:53  2/  2  03:25  917.549   0
+142 Tall Trees    1018   IF 18 SCH   SIL    17:25:25  6/  8  03:45  896.218   0
+143 ERGLIS          30   IF 18 NHF   INDC H 17:54:35 15/ 16  03:59  889.230   0
+144 EWA LOFT      1807   IF 18 SCH   BC   C 18:26:04  6/  6  04:36  831.699   0
+145 Tall Trees    1020   IF 18 SCH   BC     18:16:58  7/  8  04:36  821.336   0
+146 Andrew Rejman   52   AU 18 UTK   VELV C 16:44:25 21/ 21  04:12  771.545   0
+147 RANCH LOFT     172   AU 18 NCC   CHOC H-08:53:56  7/ 13  07:55  630.292   0
+148 International  356   AU 18 UTK   BC   C 18:44:20 16/ 16  06:14  624.447   0
+149 RANCH LOFT     889   IF 18 NCC   BB   H-09:29:44  8/ 13  08:31  604.046   0
+150 RONS LOFT     1393   IF 18 SCH   WHTE  -11:27:08 13/ 14  10:53  493.438   0
+151 Tall Trees    1004   IF 18 SCH   BB   H-12:45:10  8/  8  11:55  480.243   0
+152 Savage loft    504   AU 18 UTK   BC   H-13:17:30 10/ 12  13:33  375.051   0
+153 Milas Loft    1026   AU 18 RAC   BC   H-14:24:20  4/  6  14:40  353.337   0

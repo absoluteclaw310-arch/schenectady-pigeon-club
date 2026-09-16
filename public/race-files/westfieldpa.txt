@@ -1,0 +1,84 @@
+WinSpeed-1                Schenectady Homing Pigeon Club         01/30/21-09:36
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD PA                  Old Bird Race             Flown: 06/06/2020
+Release(A): 07:00  Birds: 94    Lofts: 5                  Station: WESTFIELD PA
+Weather (Rel) SUNNY, WSW 6 MPH, 70 degrees  (Arr) SUNNY, WSW 10 MPH, 85 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Larrys Lof/25  255   IF 19 SCH   BB   C 11:37:49 231.592 00.00 1467.164  20
+  2 Larrys Loft    536   IF 19 S     BB   C 11:37:49  2/ 25  00.00 1467.164  19
+  3 Larrys Loft    988   IF 18 NCC   BB   C 11:37:51  3/ 25  00.02 1466.988  18
+  4 Larrys Loft   1805   IF 19 CMC   BB   C 11:38:07  4/ 25  00.17 1465.581  17
+  5 Kazik/25        49   AU 19 NCC   BLK    10:48:29 190.216 00.18 1465.229  16
+  6 Kazik         1635   IF 19 SCH   SIL    10:50:12  2/ 25  02.01 1454.303  15
+  7 Kazik          403   IF 19 SCH   RC     10:50:15  3/ 25  02.04 1453.987  14
+  8 Kazik         1587   IF 18 SCH   BB   H 10:50:17  4/ 25  02.06 1453.776  13
+  9 Hardluck L/17 2672   AU 19 BMM   SIL  C 10:47:15 187.318 02.33 1450.619  12
+ 10 Hardluck Loft  225   IF 19 SCH   BBWF C 10:47:22  2/ 17  02.40 1449.885  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 Hardluck Loft  567   IF 19 SCH   BC   C 10:47:30  3/ 17  02.47 1449.120  10
+ 12 Hardluck Loft  543   IF 19 SCH   BB   H 10:47:33  4/ 17  02.51 1448.760   9
+ 13 Hardluck Loft  243   IF 19 SCH   BB   C 10:47:42  5/ 17  03.00 1447.805   8
+ 14 Hardluck Loft  226   IF 19 SCH   BC   C 10:48:43  6/ 17  04.01 1441.328   7
+ 15 Hardluck Loft  244   IF 19 SCH   BB   C 10:50:58  7/ 17  06.16 1427.298   6
+ 16 Kazik          237   IF 19 SCH   BB     10:55:28  5/ 25  07.17 1421.774   5
+ 17 Kazik          622   IF 18 SCH          10:55:57  6/ 25  07.46 1418.862   4
+ 18 Kazik          778   IF 18 NCC   BB   C 10:56:10  7/ 25  07.59 1417.560   3
+ 19 Kazik         1607   IF 17 SCH   WHT    10:56:21  8/ 25  08.10 1416.461   2
+--------------------------------- Above are 20 percent ------------------------
+ 20 Hardluck Loft   99   IF 19 SCH   SISP H 10:53:04  8/ 17  08.22 1414.439   1
+ 21 Kazik         1962   IF 18 SCH   BB     10:57:03  9/ 25  08.52 1412.278   0
+ 22 Kazik         1710   IF 18 SCH   BB   C 10:57:20 10/ 25  09.09 1410.592   0
+ 23 Hardluck Loft   70   AU 19 NCC   BB   H 10:54:24  9/ 17  09.42 1406.443   0
+ 24 Kazik          616   IF 18 SCH   BB   H 10:59:38 11/ 25  11.27 1397.053   0
+ 25 Chester Lo/15 1508   IF 14 SCH          10:55:36 185.509 13.03 1385.804   0
+ 26 Chester Love  1907   IF 19 SCH          10:55:43  2/ 15  13.10 1385.118   0
+ 27 Chester Love   286   IF 16 EMP          10:55:51  3/ 15  13.18 1384.335   0
+ 28 Larrys Loft    256   IF 19 SCH   BB   C 11:55:40  5/ 25  17.51 1378.588   0
+ 29 Larrys Loft   1957   IF 18 SCH   RC   C 11:56:30  6/ 25  18.41 1374.714   0
+ 30 Larrys Loft     83   AU 19 NCC   RC   C 11:57:17  7/ 25  19.28 1371.091   0
+ 31 Larrys Loft   9392   IF 19 S     BB   C 12:01:48  8/ 25  23.59 1350.572   0
+ 32 Larrys Loft   5677   IF 19 CLAS  BB   C 12:05:53  9/ 25  28.04 1332.543   0
+ 33 Hardluck Loft  181   IF 19 SCH   BB   C 11:08:41 10/ 17  23.59 1325.665   0
+ 34 Chester Love  1911   IF 19 SCH          11:06:37  4/ 15  24.04 1323.898   0
+ 35 Kazik          436   IF 15 SCH   BLK    11:13:53 12/ 25  25.42 1318.639   0
+ 36 Kazik          435   IF 15 SCH   BLK    11:14:07 13/ 25  25.56 1317.428   0
+ 37 Hardluck Loft 54367  AU 19 ARPU  SIL  H 11:10:22 11/ 17  25.39 1316.761   0
+ 38 Hardluck Loft  268   IF 19 SCH   BC   C 11:10:26 12/ 17  25.43 1316.411   0
+ 39 Hardluck Loft  261   IF 19 SCH   BC   C 11:10:30 13/ 17  25.48 1316.052   0
+ 40 Chester Love   426   IF 19 SCH          11:09:01  5/ 15  26.28 1311.138   0
+ 41 Chester Love   232   F  18 SCH   BB   C 11:09:10  6/ 15  26.37 1310.349   0
+ 42 Chester Love   396   IF 19 SCH          11:12:05  7/ 15  29.32 1295.188   0
+ 43 Chester Love  1748   IF 19 SCH          11:13:17  8/ 15  30.44 1289.052   0
+ 44 Hardluck Loft   94   AU 19 NCC   BBSP C 11:16:45 14/ 17  32.02 1284.033   0
+ 45 Kazik         1645   IF 17 SCH   YLW    11:20:50 14/ 25  32.39 1283.503   0
+ 46 Kazik            4   IF 16 EMP   BC     11:20:54 15/ 25  32.43 1283.175   0
+ 47 Kazik          570   AU 19 UTK   BB     11:22:34 16/ 25  34.23 1275.030   0
+ 48 Hardluck Loft  541   IF 19 SCH   BC   H 11:21:53 15/ 17  37.11 1258.840   0
+ 49 Kazik          537   IF 17 SCH   BB     11:31:26 17/ 25  43.15 1233.380   0
+ 50 Larrys Loft   5674   IF 19 CLAS  BB   C 12:35:28 10/ 25  57.39 1215.032   0
+ 51 Kazik            9   F  16 EMPI  BLK  H 11:37:22 18/ 25  49.11 1206.996   0
+ 52 Larrys Loft   5570   IF 19 CLAS  BB   C 12:47:59 11/ 25  01:10 1171.328   0
+ 53 Larrys Loft   5675   IF 19 CLAS  BB   H 12:54:37 12/ 25  01:16 1149.417   0
+ 54 Chester Love  1768   IF 19 SCH          11:53:18  9/ 15  01:10 1113.179   0
+ 55 Larrys Loft    642   IF 19 CMC   BBSP C 13:14:37 13/ 25  01:36 1088.052   0
+ 56 Larrys Loft    547   IF 19 S     BC   C 13:21:13 14/ 25  01:43 1069.215   0
+ 57 Kazik         1654   IF 17 SCH   BB     12:14:17 19/ 25  01:26 1065.219   0
+ 58 Larrys Loft    558   IF 19 S     BC   C 13:24:27 15/ 25  01:46 1060.223   0
+WinSpeed-1                Schenectady Homing Pigeon Club         01/30/21-09:36
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD PA                  Old Bird Race             Flown: 06/06/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Larrys Loft   5676   IF 19 CLAS  SIL  H 13:24:31 16/ 25  01:46 1060.039   0
+ 60 Chester Love  1749   IF 19 SCH          12:27:18 10/ 15  01:44  997.541   0
+ 61 Chester Love  1761   IF 19 SCH          13:29:27 11/ 15  02:46  838.350   0
+ 62 Larrys Loft   5575   IF 19 CLAS  BB   C 17:11:50 17/ 25  05:34  666.199   0
+ 63 Larrys Loft   1806   IF 19 CMC   BB   H 17:48:15 18/ 25  06:10  628.774   0
+ 64 Larrys Loft    540   IF 19 S     SIL  C 18:20:41 19/ 25  06:42  598.814   0
+ 65 Larrys Loft    552   IF 19 S     GRIZ C 18:54:07 20/ 25  07:16  570.779   0
+ 66 Larrys Loft   5572   IF 19 CLAS  BB   C 20:53:50 21/ 25  09:15  489.319   0
+-------------------------------------------------------------------------------
+No clockings were reported from Dessingue Loft out of 12 entries.

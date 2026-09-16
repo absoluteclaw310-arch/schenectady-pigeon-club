@@ -1,0 +1,83 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/20/21-17:47
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE                    Young Bird Race            Flown: 09/18/2021
+Release(A): 08:00  Birds: 116   Lofts: 7                     Station: DANSVILLE
+Weather (Rel) CLEAR, SW 8 MPH, 59 degrees  (Arr) CLEAR, SW 8 MPH, 74 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/18 2036   IF 21 SCH   BB   C 12:06:24 183.077 00.00 1307.638  20
+  2 Hardluck Loft 2818   IF 21 SCH   DC   H 12:06:36  2/ 18  00.11 1306.586  19
+  3 Kazik/23      2126   IF 21 SCH   DUN    12:13:37 185.846 03.28 1289.695  18
+  4 Kazik         2159   IF 21 SCH   BLK    12:13:39  2/ 23  03.30 1289.525  17
+  5 Hardluck Loft 2815   IF 21 SCH   BC   H 12:10:09  3/ 18  03.44 1288.053  16
+  6 Hardluck Loft 2136   IF 21 SCH   BB   H 12:10:17  4/ 18  03.52 1287.393  15
+  7 LaDuke & S/15 15218  AU 21 FOYS  RC   H 12:42:32 206.481 04.38 1286.186  14
+  8 LaDuke & Son  15202  AU 21 FOYS  BC   C 12:42:35  2/ 15  04.41 1285.929  13
+  9 LaDuke & Son   299   AU 21 NCC   BBWF H 12:42:38  3/ 15  04.44 1285.709  12
+ 10 LaDuke & Son  1408   IF 21 SCH   BB   H 12:42:38  4/ 15  04.44 1285.709  11
+ 11 LaDuke & Son  1420   IF 21 SCH   SPL  H 12:42:38  5/ 15  04.44 1285.709  10
+ 12 LaDuke & Son  1423   IF 21 SCH   RED  C 12:42:40  6/ 15  04.46 1285.527   9
+--------------------------------- Above are 10 percent ------------------------
+ 13 Button Hil/13 1089   IF 21 SCH   BB   H 11:38:58 159.535 04.14 1282.275   8
+ 14 Button Hill L 1065   IF 21 SCH   BC   H 11:38:58  2/ 13  04.15 1282.226   7
+ 15 LaDuke & Son  1422   IF 21 SCH   RED  C 12:44:12  7/ 15  06.18 1278.599   6
+ 16 LaDuke & Son  24891  AU 21 FOYS  BB   H 12:44:26  8/ 15  06.32 1277.580   5
+ 17 Hardluck Loft 2146   IF 21 SCH   BB   C 12:13:18  5/ 18  06.53 1272.027   4
+ 18 Sho-Time L/18 2580   IF 21 SCH   BC   H 12:31:48 196.427 07.25 1271.878   3
+ 19 Sho-Time Loft 2071   IF 21 SCH   BC   H 12:31:49  2/ 18  07.26 1271.816   2
+ 20 Sho-Time Loft 2923   IF 21 SCH   BB   H 12:31:49  3/ 18  07.27 1271.784   1
+ 21 Sho-Time Loft 2032   IF 21 SCH   BBSP H 12:31:50  4/ 18  07.28 1271.706   0
+ 22 Sho-Time Loft 2119   IF 21 SCH   BB   H 12:34:55  5/ 18  10.32 1257.460   0
+ 23 Kazik         2160   IF 21 SCH   BCWF   12:21:53  3/ 23  11.44 1248.984   0
+ 24 Kazik         2298   IF 21 SCH   BB     12:21:57  4/ 23  11.48 1248.666   0
+--------------------------------- Above are 20 percent ------------------------
+ 25 Chesterlov/10 1457   IF 21 SCH   BB     12:17:15 181.310 13.13 1240.449   0
+ 26 Hardluck Loft 21875  AU 21 ARPU  BBWF C 12:22:11  6/ 18  15.46 1228.961   0
+ 27 Hardluck Loft 2035   IF 21 SCH   BC   H 12:22:12  7/ 18  15.47 1228.859   0
+ 28 Hardluck Loft 2133   IF 21 SCH   BC   C 12:22:59  8/ 18  16.34 1225.207   0
+ 29 Hardluck Loft 2027   IF 21 SCH   BC   C 12:23:07  9/ 18  16.42 1224.570   0
+ 30 RONS LOFT/19  2368   IF 21 SCH   BB   H 12:14:19 176.677 16.31 1222.664   0
+ 31 Chesterlove   1467   IF 21 SCH   BB     12:21:40  2/ 10  17.38 1219.512   0
+ 32 Sho-Time Loft 1515   IF 21 SCH   BC   H 12:44:42  6/ 18  20.20 1214.243   0
+ 33 Sho-Time Loft 2593   IF 21 SCH   BBSP H 12:44:46  7/ 18  20.23 1213.988   0
+ 34 LaDuke & Son  24889  AU 21 FOYS  CHOC H 13:02:06  9/ 15  24.12 1202.858   0
+ 35 Chesterlove   1475   IF 21 SCH   BB     12:25:30  3/ 10  21.28 1201.904   0
+ 36 Kazik         1561   IF 21 SCH   BLK    12:32:50  5/ 23  22.41 1198.857   0
+ 37 Kazik         2394   IF 21 SCH   BB     12:32:59  6/ 23  22.50 1198.198   0
+ 38 Sho-Time Loft    2   AU 21 NCC   BB   H 12:54:26  8/ 18  30.03 1174.112   0
+ 39 Sho-Time Loft 1338   IF 21 SCH   BB   H 12:54:28  9/ 18  30.05 1174.025   0
+ 40 Sho-Time Loft 2583   IF 21 SCH   BC   H 12:54:29 10/ 18  30.06 1173.932   0
+ 41 Sho-Time Loft 2294   IF 21 SCH   RED  H 12:54:30 11/ 18  30.07 1173.892   0
+ 42 Hardluck Loft 2283   IF 21 SCH   BB   H 12:39:28 10/ 18  33.03 1152.951   0
+ 43 Hardluck Loft 2574   IF 21 SCH   SIL  H 12:53:24 11/ 18  46.59 1098.211   0
+ 44 Hardluck Loft 2572   IF 21 SCH   BB   C 12:53:32 12/ 18  47.07 1097.706   0
+ 45 LaDuke & Son  24882  AU 21 FOYS  DC   C 13:32:13 10/ 15  54.19 1093.809   0
+ 46 LaDuke & Son  15211  AU 21 FOYS  CHOC H 13:44:19 11/ 15  01:06 1055.382   0
+ 47 RONS LOFT     2039   IF 21 SCH   BBWF H 13:02:24  2/ 19  01:04 1028.229   0
+ 48 Sho-Time Loft 1329   IF 21 SCH   BC   H 13:46:08 12/ 18  01:21  998.771   0
+ 49 Chesterlove   1482   IF 21 SCH   BB     13:28:31  4/ 10  01:24  971.353   0
+ 50 Hardluck Loft 2571   IF 21 SCH   BB   H 14:02:41 13/ 18  01:56  888.404   0
+ 51 RONS LOFT     2921   IF 21 SCH   GRIZ H 14:16:05  3/ 19  02:18  826.809   0
+ 52 Chesterlove   2509   IF 21 SCH   BB     14:29:07  5/ 10  02:25  820.077   0
+ 53 Chesterlove   2378   IF 21 SCH   BB     14:34:11  6/ 10  02:30  809.536   0
+ 54 RONS LOFT     2603   IF 21 SCH   BB   H 14:29:26  4/ 19  02:31  798.466   0
+ 55 Sho-Time Loft 2108   IF 21 SCH   BCWF H 15:31:24 13/ 18  03:07  765.848   0
+ 56 Button Hill L 1094   IF 21 SCH   BB   H 14:23:26  3/ 13  02:48  732.258   0
+ 57 RONS LOFT     2259   IF 21 SCH   GRIZ H 16:04:08  5/ 19  04:06  642.286   0
+ 58 RONS LOFT     2356   IF 21 SCH   GRIZ H 16:31:36  6/ 19  04:33  607.791   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/20/21-17:47
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: DANSVILLE                    Young Bird Race            Flown: 09/18/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 RONS LOFT     2311   IF 21 SCH   RC   H 16:31:40  7/ 19  04:33  607.718   0
+ 60 Kazik          294   AU 21 SCH   BB     17:00:11  7/ 23  04:50  605.513   0
+ 61 LaDuke & Son  1414   IF 21 SCH   BB   H 18:36:33 12/ 15  05:58  570.881   0
+ 62 RONS LOFT     2365   IF 21 SCH   BB   H 17:06:48  8/ 19  05:09  568.672   0
+ 63 Sho-Time Loft 2093   IF 21 SCH   BC   H 18:15:30 14/ 18  05:51  561.671   0
+ 64 RONS LOFT     1243   IF 21 SCH   WHTE H 17:20:06  9/ 19  05:22  555.162   0
+ 65 Hardluck Loft 2213   IF 21 SCH   BB   C 17:58:40 14/ 18  05:52  538.211   0
+ 66 RONS LOFT     1258   IF 21 SCH   GRIZ H 18:06:00 10/ 19  06:08  513.112   0
+ 67 Kazik         2404   IF 21 SCH   BLK   -07:07:52  8/ 23  07:43  458.192   0

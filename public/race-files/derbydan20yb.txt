@@ -1,0 +1,59 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/21/20-18:19
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE DERBY              Young Bird Race(Special)   Flown: 09/19/2020
+Release(B): 08:30  Birds: 57    Lofts: 13                    Station: DANSVILLE
+Weather (Rel) SUNNY, SE 2 MPH, 45 degrees  (Arr) SUNNY, NE 8 MPH, 62 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/5       1342   IF 20 SCH   CHOC H 12:36:04 190.230 00.00 1360.521  20
+  2 Szady         1331   IF 20 SCH   BB   H 12:36:10  2/  5  00.06 1359.959  19
+  3 Larrys Loft/5 10300  IF 20 S     BB     13:36:54 235.099 02.46 1348.235  18
+  4 Larrys Loft     20   IF 20 SCH   BB     13:36:59  2/  5  02.51 1347.869  17
+  5 Larrys Loft   6493   IF 20 CLAS  BB     13:37:07  3/  5  02.59 1347.284  16
+  6 Larrys Loft   6492   IF 20 CLAS  BB     13:37:09  4/  5  03.01 1347.138  15
+--------------------------------- Above are 10 percent ------------------------
+  7 RONS LOFT/5    247   IF 20 SCH   BB   H 12:21:53 177.000 02.55 1343.355  14
+  8 Sho-Time Lo/5 1069   AU 20 PSF   CHOC H 12:47:58 196.748 03.26 1342.334  13
+  9 Sho-Time Loft 1070   AU 20 PSF   CHOC H 12:48:01  2/  5  03.30 1342.048  12
+ 10 Sho-Time Loft  742   IF 20 NCC   BB   H 12:48:03  3/  5  03.32 1341.857  11
+ 11 Sho-Time Loft  262   AU 20 NCC   BB   H 12:48:25  4/  5  03.54 1339.988  10
+ 12 Kazik/5        102   IF 20 SCH   BB     12:37:20 186.195 06.28 1324.904   9
+--------------------------------- Above are 20 percent ------------------------
+ 13 RONS LOFT      232   IF 20 SCH   BB   H 12:25:22  2/  5  06.24 1323.521   8
+ 14 Kazik         1536   IF 20 SCH   SIL    12:37:44  2/  5  06.52 1322.765   7
+ 15 Sho-Time Loft 1909   IF 20 SCH   BBSP H 12:52:38  5/  5  08.07 1318.457   6
+ 16 Szady         1308   IF 20 SCH   BB   H 12:47:31  3/  5  11.27 1300.032   5
+ 17 Creekside l/4  255   F  20 SCH   BLCH C 12:55:03 190.736 18.19 1266.497   4
+ 18 Creekside lof   88   F  20 SCH   BLCH C 12:55:06  2/  4  18.22 1266.258   3
+ 19 Creekside lof    4   F  20 SCH   BLBR C 12:55:08  3/  4  18.24 1266.099   2
+ 20 Chesterlove/5 1478   F  20 SCH   BLCK C 12:42:31 181.658 17.31 1266.067   1
+ 21 Hardluck Lo/5 1808   IF 20 SCH   BB   H 12:47:59 183.425 20.42 1251.285   0
+ 22 Hardluck Loft 1807   IF 20 SCH   GRIZ C 12:48:15  2/  5  20.58 1249.993   0
+ 23 RONS LOFT      354   IF 20 FOYS  SBB  H 12:39:56  3/  5  20.58 1246.344   0
+ 24 Kazik         10128  AU 20 JEDS    BB C 12:56:52  3/  5  26.00 1227.930   0
+ 25 Chesterlove   1492   F  20 SCH   BLBR C 12:52:16  2/  5  27.16 1219.001   0
+ 26 Chesterlove   1453   F  20 SCH   BLBR C 12:52:19  3/  5  27.19 1218.769   0
+ 27 Hardluck Loft  762   IF 20 SCH   WHTE C 12:56:53  3/  5  29.36 1209.582   0
+ 28 Hardluck Loft  971   IF 20 SCH   BB   C 12:56:57  4/  5  29.40 1209.272   0
+ 29 Thank God 4/5  153   IF 20 PJ           13:23:30 197.379 38.09 1183.602   0
+ 30 Ewa Loft/5     214   IF 20 SCH   BB     13:30:38 200.019 41.53 1170.973   0
+ 31 Ewa Loft       498   IF 20 SCH   SLT    13:30:50  2/  5  42.05 1170.194   0
+ 32 Thank God 4 J  189   IF 20 PJ           13:27:04  2/  5  41.43 1169.392   0
+ 33 Thank God 4 J 1970   IF 20 SCH          13:29:58  3/  5  44.37 1158.086   0
+ 34 Larrys Loft   10298  IF 20 S     BC     14:27:31  5/  5  53.23 1157.354   0
+ 35 Button Hill/5 1766   IF 20 SCH   BBSP H 12:33:32 159.874 36.43 1155.387   0
+ 36 Button Hill L 1864   IF 20 SCH   BLK  H 12:33:41  2/  5  36.52 1154.628   0
+ 37 Thank God 4 J  169   IF 20 PJ           13:43:01  4/  5  57.40 1109.804   0
+ 38 LaDuke & So/1 1056   IF 20 SCH   BB   H 14:21:44 206.800 01:24 1034.708   0
+ 39 Kazik         1573   IF 20 SCH   BLK    14:41:13  4/  5  02:10  882.761   0
+ 40 Chesterlove   1466   F  20 SCH   RDCH C 14:41:23  4/  5  02:16  860.853   0
+ 41 Chesterlove   1488   F  20 SCH   BCWF C 14:41:25  5/  5  02:16  860.776   0
+ 42 S&J Mulinio/2  384   IF 20 NCC   BWF  H 15:36:57 207.915 02:38  857.038   0
+ 43 Szady         1371   IF 20 SCH   BB   H 15:06:53  4/  5  02:30  843.523   0
+ 44 Kazik          621   IF 20 SCH   BC     15:01:38  5/  5  02:30  836.741   0
+ 45 Ewa Loft       181   IF 20 SCH   BB     15:44:26  3/  5  02:55  810.328   0
+ 46 RONS LOFT      579   IF 20 SCH   BB   H 14:59:08  4/  5  02:40  800.519   0
+ 47 Ewa Loft        36   IF 20 SCH   BB     16:22:42  4/  5  03:33  744.729   0
+ 48 S&J Mulinio    440   IF 20 EMP   RDSP H 17:54:19  2/  2  04:55  648.417   0
+ 49 Ewa Loft       116   AU 20 EWA   SIL   -09:47:04  5/  5  10:31  395.514   0

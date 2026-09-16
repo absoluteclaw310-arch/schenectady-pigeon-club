@@ -1,0 +1,220 @@
+WinSpeed-1                      NCC SCH UTK COMBINE              05/19/22-21:56
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: COLLINS 22                    Old Bird Race             Flown: 05/15/2022
+Release(B): 07:00  Birds: 292   Lofts: 17                   Station: COLLINS 22
+Weather (Rel) CLEAR, SEAST 4, 55 degrees  (Arr) PLCLOUDY, SOUTH 2, 80 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Savage lof/10  610   AU 21 UTK   BC   H 11:10:26 196.291 00.00 1379.497  20
+  2 Andrew Rej/40  124   AU 19 UTK   DC   H 11:13:20 194.369 05.21 1350.355  19
+  3 Andrew Rejman  819   AU 21 UTK   BC   H 11:13:42  2/ 40  05.43 1348.403  18
+  4 Andrew Rejman  838   AU 21 UTK   BKSP H 11:13:56  3/ 40  05.57 1347.164  17
+  5 Andrew Rejman  523   AU 19 UTK   BBSP C 11:14:56  4/ 40  06.57 1341.880  16
+  6 Andrew Rejman    5   AU 18 UTK   BBSP C 11:16:28  5/ 40  08.29 1333.857  15
+  7 Andrew Rejman  534   AU 19 UTK   BBWF H 11:16:29  6/ 40  08.30 1333.771  14
+  8 Andrew Rejman  840   AU 21 UTK   BCSP H 11:16:32  7/ 40  08.33 1333.511  13
+  9 Andrew Rejman  552   AU 18 UTK   BCSP H 11:16:34  8/ 40  08.35 1333.337  12
+ 10 Andrew Rejman  851   AU 21 UTK   BB   H 11:16:39  9/ 40  08.40 1332.905  11
+ 11 Andrew Rejman  692   AU 21 UTK   BB   C 11:16:40 10/ 40  08.41 1332.818  10
+ 12 Andrew Rejman  345   AU 17 UTK   BBWF C 11:16:43 11/ 40  08.44 1332.558   9
+ 13 Andrew Rejman  536   AU 19 UTK   BL   C 11:23:20 12/ 40  15.21 1299.076   8
+ 14 Andrew Rejman  846   AU 21 UTK   BC   H 11:23:21 13/ 40  15.22 1298.994   7
+ 15 Andrew Rejman   28   AU 18 UTK   BB   C 11:23:33 14/ 40  15.34 1298.008   6
+ 16 Lopez Loft/40  849   AU 20 UTK   BC   H 11:10:07 184.145 15.10 1295.778   5
+ 17 Andrew Rejman  367   AU 17 UTK   BC   H 11:24:36 15/ 40  16.37 1292.857   4
+ 18 Andrew Rejman  841   AU 21 UTK   BC   H 11:24:44 16/ 40  16.45 1292.206   3
+ 19 Lopez Loft     855   AU 20 UTK   BC   H 11:10:53  2/ 40  15.56 1291.818   2
+ 20 Andrew Rejman  105   AU 19 UTK   BB   H 11:25:36 17/ 40  17.37 1287.989   1
+ 21 BAJOR FAML/28  537   IF 20 NCC   BB   H 12:17:25 231.625 21.54 1284.308   0
+ 22 Andrew Rejman  847   AU 21 UTK   BC   H 11:27:11 18/ 40  19.12 1280.357   0
+ 23 Andrew Rejman  822   AU 21 UTK   BB   H 11:27:24 19/ 40  19.25 1279.319   0
+ 24 Lopez Loft     419   AU 19 UTK   GRIZ C 11:13:24  3/ 40  18.27 1278.988   0
+ 25 EWA LOFT/30   2147   IF 21 SCH   CHOC H 13:00:30 261.742 26.33 1277.851   0
+ 26 Lopez Loft    12505  AU 19 FOYS  BC   C 11:13:43  4/ 40  18.46 1277.392   0
+ 27 TOM SIT/8      206   IF 21 NCC   BB   C 12:52:12 255.299 26.28 1275.772   0
+ 28 Lopez Loft     108   AU 19 UTK   BB   H 11:14:08  5/ 40  19.11 1275.297   0
+ 29 Andrew Rejman   20   AU 18 UTK   BB   C 11:28:21 20/ 40  20.22 1274.790   0
+ 30 Lopez Loft     462   AU 19 UTK   BC   C 11:14:18  6/ 40  19.21 1274.462   0
+--------------------------------- Above are 10 percent ------------------------
+ 31 Blown money/5 1292   IF 21 CMP   BC   H 11:39:35 200.935 23.13 1264.904   0
+ 32 EWA LOFT      2019   IF 21 SCH   BC   H 13:04:44  2/ 30  30.47 1263.020   0
+ 33 Andrew Rejman  184   AU 16 UTK   BCSP H 11:31:00 21/ 40  23.01 1262.325   0
+ 34 KAZIK/22      1570   IF 20 SCH   BC   C 12:46:40 248.241 29.57 1260.301   0
+ 35 Lopez Loft     827   AU 20 UTK   GRIZ C 11:17:47  7/ 40  22.50 1257.240   0
+ 36 Lopez Loft     752   AU 21 UTK   BC   H 11:17:49  8/ 40  22.52 1257.078   0
+ 37 Lopez Loft     810   AU 20 UTK   BC   H 11:17:52  9/ 40  22.55 1256.834   0
+ 38 Lopez Loft     143   AU 19 UTK   BB   C 11:17:54 10/ 40  22.57 1256.672   0
+ 39 Andrew Rejman   62   AU 18 UTK   BB   C 11:32:27 22/ 40  24.28 1255.606   0
+ 40 Andrew Rejman  856   AU 21 UTK   BBWF C 11:32:32 23/ 40  24.33 1255.222   0
+ 41 Lopez Loft     410   AU 18 UTK   BC   H 11:18:25 11/ 40  23.28 1254.159   0
+ 42 RANCH LOFT/13   87   AU 21 NCC   BB   C 13:09:36 262.274 34.59 1248.922   0
+ 43 Lopez Loft     448   AU 19 UTK   BC   H 11:20:43 12/ 40  25.46 1243.095   0
+ 44 TOM SIT        244   IF 21 NCC   BB   C 13:01:42  2/  8  35.58 1242.264   0
+ 45 LaDuke & S/18 34486  AU 20 AA    BCWF H 13:22:30 269.087 39.11 1238.151   0
+ 46 Andrew Rejman  158   AU 16 UTK   BBSP H 11:36:19 24/ 40  28.20 1238.036   0
+ 47 LaDuke & Son  15203  AU 21 FOYS  BB   H 13:22:33  2/ 18  39.14 1237.989   0
+ 48 Andrew Rejman  506   AU 19 UTK   GRIZ C 11:36:42 25/ 40  28.43 1236.321   0
+ 49 Andrew Rejman  181   AU 16 UTK   BBSP H 11:36:46 26/ 40  28.47 1236.023   0
+ 50 HARDLUCK L/10  232   AU 21 NCC   BB   C 12:50:06 245.493 36.53 1234.124   0
+ 51 HARDLUCK LOFT  953   IF 17 SCH   BBP  H 12:52:04  2/ 10  38.51 1227.230   0
+ 52 BAJOR FAMLY L  529   IF 20 NCC   BC   H 12:32:39  2/ 28  37.08 1225.494   0
+ 53 KAZIK         1537   IF 20 SCH   SIL    12:56:48  2/ 22  40.05 1224.508   0
+ 54 HARDLUCK LOFT 2574   IF 21 SCH   SIL  H 12:52:53  3/ 10  39.40 1224.390   0
+ 55 HARDLUCK LOFT 21875  IF 21 ARPU  BBWF C 12:52:54  4/ 10  39.41 1224.332   0
+ 56 CHESTER LOV/8 1907   IF 19 SCH   BB   H 12:50:27 243.735 39.29 1224.067   0
+ 57 HARDLUCK LOFT 2146   IF 21 SCH   BB   C 12:53:03  5/ 10  39.50 1223.812   0
+ 58 MICKEYS  L/12  217   AU 20 NCC   BBWF C 12:43:56 239.096 38.53 1223.520   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             05/19/22-21:56
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: COLLINS 22                    Old Bird Race             Flown: 05/15/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 BAJOR FAMLY L  321   IF 21 NCC   BB   C 12:33:18  3/ 28  37.47 1223.104   0
+--------------------------------- Above are 20 percent ------------------------
+ 60 BAJOR FAMLY L  376   IF 21 NCC   CHOC H 12:33:21  4/ 28  37.50 1222.921   0
+ 61 CHESTER LOVE   235   IF 18 SCH          12:51:01  2/  8  40.03 1222.091   0
+ 62 Lopez Loft     763   AU 21 UTK   BB   H 11:25:39 13/ 40  30.42 1220.010   0
+ 63 CHESTER LOVE   286   IF 16 EMP   BB   H 12:55:28  3/  8  44.30 1206.792   0
+ 64 BAJOR FAMLY L  281   AU 21 EWA   BB   C 12:38:04  5/ 28  42.33 1205.859   0
+ 65 LaDuke & Son  34498  AU 20 AA    BC   H 13:33:59  3/ 18  50.40 1202.063   0
+ 66 LaDuke & Son  34471  AU 20 AA    SPL  C 13:34:02  4/ 18  50.43 1201.910   0
+ 67 Andrew Rejman  371   AU 17 UTK   DC   H 11:46:37 27/ 40  38.38 1193.545   0
+ 68 Lopez Loft     420   AU 19 UTK   BBWF C 11:31:33 14/ 40  36.36 1193.502   0
+ 69 LaDuke & Son  24891  AU 21 FOYS  BB   H 13:38:22  5/ 18  55.03 1188.836   0
+ 70 RANCH LOFT    8067   IF 20 ISL   BB   C 13:28:38  2/ 13  54.01 1187.756   0
+ 71 MICKEYS  LOFT  247   AU 18 NCC   DC   C 12:54:47  2/ 12  49.44 1186.102   0
+ 72 EWA LOFT      6299   IF 21 CC    BB   C 13:28:49  3/ 30  54.52 1184.788   0
+ 73 LaDuke & Son  15208  AU 21 FOYS  DC   H 13:41:49  6/ 18  58.30 1178.629   0
+ 74 Andrew Rejman  528   AU 19 UTK   BC   C 11:50:22 28/ 40  42.23 1178.131   0
+ 75 LaDuke & Son  2474   IF 21 SCH   GRIZ H 13:42:00  7/ 18  58.41 1178.091   0
+ 76 BAJOR FAMLY L  347   IF 21 NCC   BBWF C 12:46:06  6/ 28  50.35 1177.870   0
+ 77 Andrew Rejman   55   AU 18 UTK   BB   C 11:51:49 29/ 40  43.50 1172.277   0
+ 78 BAJOR FAMLY L  528   IF 20 NCC   BC   H 12:51:09  7/ 28  55.38 1160.930   0
+ 79 BUTTON HILL/9 1866   IF 20 SCH   DCSP   12:37:11 222.081 53.50 1159.198   0
+ 80 BAJOR FAMLY L  333   IF 21 NCC   RDWF C 12:55:46  8/ 28  01:00 1145.865   0
+ 81 BAJOR FAMLY L  339   IF 21 NCC   BB   C 12:55:58  9/ 28  01:00 1145.222   0
+ 82 TOM SIT        213   IF 21 NCC   SIL  C 13:33:04  3/  8  01:07 1143.131   0
+ 83 Lopez Loft     328   AU 18 UTK   BB   H 11:44:46 15/ 40  49.49 1138.109   0
+ 84 Lopez Loft     808   AU 20 UTK   BC   H 11:44:56 16/ 40  49.59 1137.444   0
+ 85 BAJOR FAMLY L  513   IF 20 NCC   RCWF H 12:59:12 10/ 28  01:03 1134.913   0
+ 86 Andrew Rejman   10   AU 18 UTK   BBWF C 12:01:55 30/ 40  53.56 1133.061   0
+ 87 TOM SIT        378   IF 20 NCC   RC   C 13:41:24  4/  8  01:15 1119.399   0
+ 88 Andrew Rejman   74   AU 16 UTK   BB   C 12:07:50 31/ 40  59.51 1111.283   0
+ 89 KAZIK          621   IF 20 SCH   BC     13:34:06  3/ 22  01:17 1108.613   0
+ 90 BUTTON HILL L 2351   IF 21 SCH   SIL  H 12:53:40  2/  9  01:10 1105.172   0
+ 91 Andrew Rejman  809   AU 21 UTK   RGRZ C 12:10:40 32/ 40  01:02 1101.148   0
+ 92 Lopez Loft     406   AU 19 UTK   BC   H 11:55:35 17/ 40  01:00 1096.461   0
+ 93 Lopez Loft     807   AU 20 UTK   BCSP H 11:55:37 18/ 40  01:00 1096.337   0
+ 94 KAZIK         2876   IF 21 SCH   GRIZ   13:38:41  4/ 22  01:21 1095.868   0
+ 95 Andrew Rejman  113   AU 16 UTK   DC   C 12:12:22 33/ 40  01:04 1095.155   0
+ 96 Andrew Rejman   33   AU 18 UTK   DC   C 12:13:50 34/ 40  01:05 1090.037   0
+ 97 BAJOR FAMLY L 1265   IF 20 SCH   BB   H 13:16:14 11/ 28  01:20 1083.532   0
+ 98 EWA LOFT       551   IF 20 VPC   BC   H 14:06:10  4/ 30  01:32 1080.951   0
+ 99 CHESTER LOVE   258   AU 18 SYR          13:37:00  4/  8  01:26 1080.540   0
+100 Lopez Loft     816   AU 20 UTK   BC   H 12:01:39 19/ 40  01:06 1074.409   0
+101 HARDLUCK LOFT 2214   IF 21 SCH   PEN  H 13:47:26  6/ 10  01:34 1060.460   0
+102 Lopez Loft     850   AU 20 UTK   BC   C 12:05:43 20/ 40  01:10 1060.118   0
+103 Lopez Loft     800   AU 20 UTK   BB   H 12:06:13 21/ 40  01:11 1058.387   0
+104 Savage loft    606   AU 21 UTK   SIL  C 12:27:37  2/ 10  01:17 1054.501   0
+105 EWA LOFT      2560   IF 21 SCH   BLK  H 14:20:21  5/ 30  01:46 1046.134   0
+106 BAJOR FAMLY L   56   AU 20 NCC   BBWF H 13:30:08 12/ 28  01:34 1044.927   0
+107 BUTTON HILL L 1098   IF 20 SCH   BLK  H 13:15:16  3/  9  01:31 1041.559   0
+108 LaDuke & Son  1420   IF 21 SCH   SPL  H 14:35:50  8/ 18  01:52 1038.960   0
+109 BUTTON HILL L 1094   IF 21 SCH   BB   H 13:16:58  4/  9  01:33 1036.862   0
+110 Internatio/11  245   AU 19 UTK   BBWF C 12:31:14 193.143 01:24 1026.263   0
+111 Andrew Rejman   52   AU 18 UTK   VELV C 12:34:06 35/ 40  01:26 1023.915   0
+112 KAZIK         2394   IF 21 SCH   BB     14:14:40  5/ 22  01:57 1005.148   0
+113 KAZIK         2933   IF 21 SCH   BLK    14:14:42  6/ 22  01:57 1005.071   0
+114 Andrew Rejman  362   AU 17 UTK   BBWF H 12:40:33 36/ 40  01:32 1004.522   0
+115 KAZIK         1561   IF 21 SCH   BLK    14:16:05  7/ 22  01:59 1001.883   0
+116 HARDLUCK LOFT 2141   IF 21 SCH   RC   C 14:12:17  7/ 10  01:59  999.499   0
+117 EWA LOFT      2096   IF 21 SCH   DC   H 14:47:28  6/ 30  02:13  985.451   0
+118 CHESTER LOVE   426   IF 19 SCH   BC   H 14:15:35  5/  8  02:04  984.827   0
+119 BUTTON HILL L 1091   IF 21 SCH   BB   H 13:37:59  5/  9  01:54  982.107   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             05/19/22-21:56
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: COLLINS 22                    Old Bird Race             Flown: 05/15/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+120 BAJOR FAMLY L  307   IF 21 NCC   BB   C 13:58:39 13/ 28  02:03  973.751   0
+121 BUTTON HILL L 1862   IF 20 SCH   SIL  H 13:41:25  6/  9  01:58  973.707   0
+122 EWA LOFT       708   IF 20 NCC   BB   H 14:54:29  7/ 30  02:20  970.878   0
+123 Lopez Loft     408   AU 18 UTK   BCWF H 12:35:25 22/ 40  01:40  966.248   0
+124 International  648   AU 20 UTK   DC   H 12:52:15  2/ 11  01:45  965.032   0
+125 BAJOR FAMLY L  345   IF 21 NCC   BCWF C 14:04:22 14/ 28  02:08  960.633   0
+126 KAZIK         1555   IF 20 SCH   BC     14:36:56  8/ 22  02:20  956.167   0
+127 KAZIK         1517   IF 20 SCH   BB     14:40:17  9/ 22  02:23  949.208   0
+128 Lopez Loft    9426   AU 19 FDY   WGRZ H 12:42:13 23/ 40  01:47  947.048   0
+129 BUTTON HILL L 1099   IF 20 SCH   BB   H 13:58:38  7/  9  02:15  933.663   0
+130 CHESTER LOVE  2509   IF 21 SCH   BB     14:40:09  6/  8  02:29  932.249   0
+131 KAZIK         1573   IF 20 SCH   BLK    14:49:10 10/ 22  02:32  931.235   0
+132 Savage loft    615   AU 21 UTK   BB   H 13:14:21  3/ 10  02:03  922.859   0
+133 Savage loft    728   AU 20 UTK   BKSP C 13:14:29  4/ 10  02:04  922.530   0
+134 KAZIK         1527   IF 21 SCH   BC   C 14:54:15 11/ 22  02:37  921.253   0
+135 TOM SIT        109   IF 20 NCC   BB   C 15:23:23  5/  8  02:57  892.614   0
+136 LaDuke & Son  24882  AU 21 FOYS  DC   C 15:50:55  9/ 18  03:07  892.028   0
+137 KAZIK         2878   IF 21 SCH   WHT  C 15:09:48 12/ 22  02:53  892.006   0
+138 EWA LOFT       320   IF 21 SLI   BC   C 15:41:05  8/ 30  03:07  884.053   0
+139 RANCH LOFT     112   AU 20 NCC   DCSP C 15:50:41  3/ 13  03:16  869.825   0
+140 Savage loft    732   AU 20 UTK   CHC  C 13:37:35  5/ 10  02:27  868.930   0
+141 Lopez Loft     742   AU 21 UTK   BB   C 13:14:02 24/ 40  02:19  866.489   0
+142 RANCH LOFT      33   IF 21 SCHO  BB   C 15:55:29  4/ 13  03:20  862.028   0
+143 BUTTON HILL L 1919   IF 20 SCH   BB   H 14:38:01  8/  9  02:54  853.380   0
+144 CHESTER LOVE  1454   IF 20 SCH   BLBR H 15:24:07  7/  8  03:13  850.943   0
+145 Lopez Loft     464   AU 19 UTK   BB   C 13:24:06 25/ 40  02:29  843.779   0
+146 BAJOR FAMLY L 1295   IF 20 SCH   BB   H 15:05:53 15/ 28  03:10  839.009   0
+147 Lopez Loft     749   AU 21 UTK   GRIZ C 13:26:35 26/ 40  02:31  838.359   0
+148 TOM SIT         14   AU 21 IMT   BB   H 15:57:55  6/  8  03:32  835.309   0
+149 Lopez Loft     731   AU 21 UTK   BBSP C 13:30:50 27/ 40  02:35  829.242   0
+150 EWA LOFT      2195   IF 21 SCH   BB   H 16:22:17  9/ 30  03:48  819.276   0
+151 Lopez Loft     830   AU 20 UTK   BC   H 13:37:58 28/ 40  02:43  814.379   0
+152 TOM SIT       112045 AU 21 ARPU  BB   C 16:13:30  7/  8  03:47  811.792   0
+153 Andrew Rejman  842   AU 21 UTK   BB   H 14:03:47 37/ 40  02:55  807.228   0
+154 EWA LOFT         5   IF 20 NCC   BB   C 16:31:31 10/ 30  03:57  806.040   0
+155 RANCH LOFT     317   IF 20 EMPI  BB   H 16:42:28  5/ 13  04:07  792.494   0
+156 Lopez Loft     769   AU 21 UTK   DGRZ C 13:56:27 29/ 40  03:01  778.234   0
+157 BAJOR FAMLY L  363   IF 21 NCC   RED  C 15:52:44 16/ 28  03:57  765.225   0
+158 BAJOR FAMLY L  517   IF 20 NCC   RED  H 15:52:59 17/ 28  03:57  764.866   0
+159 EWA LOFT       506   IF 17 SCH   SIL  C 17:06:57 11/ 30  04:33  758.984   0
+160 HARDLUCK LOFT 2573   IF 21 SCH   BC   H 16:38:10  8/ 10  04:24  747.305   0
+161 LaDuke & Son  1408   IF 21 SCH   BB   H 17:41:26 10/ 18  04:58  738.335   0
+162 HARDLUCK LOFT 2137   IF 21 SCH   RC   C 16:52:01  9/ 10  04:38  729.822   0
+163 EWA LOFT       273   AU 20 NCC   BB   C 17:42:18 12/ 30  05:08  717.212   0
+164 Lopez Loft     736   AU 21 UTK   BB   H 14:54:44 30/ 40  03:59  682.690   0
+165 EWA LOFT       289   AU 21 EWA   CHOC C 18:19:57 13/ 30  05:46  677.499   0
+166 KAZIK          459   IF 19 SCH   BB   H 17:45:43 13/ 22  05:29  676.619   0
+167 Lopez Loft     454   AU 19 UTK   RC   H 15:02:38 31/ 40  04:07  671.515   0
+168 Savage loft    701   AU 20 UTK   BC   C 15:35:35  6/ 10  04:25  670.061   0
+169 TOM SIT        234   AU 21 NCC   SIL  C 18:19:02  8/  8  05:53  661.715   0
+170 EWA LOFT       864   IF 20 LIN   BCWF H 18:49:18 14/ 30  06:15  649.465   0
+171 RANCH LOFT    4970   IF 20 CC    BB   C 18:55:00  6/ 13  06:20  645.596   0
+172 Blown money    259   AU 21 EWA   DC   C 16:11:05  2/  5  04:54  641.729   0
+173 BAJOR FAMLY L 1255   IF 20 SCH   RC   H 17:35:56 18/ 28  05:40  641.043   0
+174 International 1035   AU 17 SYR   DC   C 15:51:09  3/ 11  04:44  639.993   0
+175 BAJOR FAMLY L  959   IF 20 NWJ   BCWF H 17:42:13 19/ 28  05:46  634.771   0
+176 EWA LOFT      2112   IF 21 SCH   BBWF H 19:15:06 15/ 30  06:41  626.670   0
+177 EWA LOFT       476   IF 20 SCH   BB   C 19:25:09 16/ 30  06:51  618.218   0
+178 EWA LOFT      96296  AU 21 ARPU  BB   C 19:32:52 17/ 30  06:58  611.882   0
+179 Lopez Loft     450   AU 19 UTK   BB   H 15:56:14 32/ 40  05:01  604.393   0
+180 Lopez Loft     854   AU 20 UTK   GRIZ H 16:07:18 33/ 40  05:12  592.172   0
+181 EWA LOFT        36   IF 20 SCH   BB   C 20:05:48 18/ 30  07:31  586.237   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             05/19/22-21:56
+                                 Weekly Race Report                      Page 4
+                            Open and Junior Category
+Name: COLLINS 22                    Old Bird Race             Flown: 05/15/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+182 BAJOR FAMLY L 1269   IF 20 SCH   BB   H 19:08:08 20/ 28  07:12  559.871   0
+183 Lopez Loft     433   AU 19 UTK   BC   H 17:11:43 34/ 40  06:16  529.813   0
+184 International  353   AU 18 UTK   DCWF C 17:50:01  4/ 11  06:43  522.960   0
+185 Lopez Loft     713   AU 21 UTK   BB   H 17:26:07 35/ 40  06:31  517.628   0
+186 Savage loft    605   AU 21 UTK   RC   C 18:59:00  7/ 10  07:48  480.490   0
+187 International  520   AU 21 UTK   OPEL C 20:12:38  5/ 11  09:06  428.865   0
+188 Lopez Loft     710   AU 21 UTK   BC   H 20:12:38 36/ 40  09:17  408.885   0
+-------------------------------------------------------------------------------
+No clockings were reported from Northcrest Loft out of 3 entries.
+No clockings were reported from ERGLIS out of 25 entries.

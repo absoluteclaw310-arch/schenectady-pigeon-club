@@ -1,0 +1,67 @@
+WinSpeed-1                    NORTHERN CATSKILL CLUB             10/04/20-14:12
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD NY10-03-20           Young Bird Race(Special)   Flown: 10/03/2020
+Release(C): 07:45  Birds: 65    Lofts: 13                 Station: WESTFIELD-20
+Weather (Rel) PARTCLOUDY, NWEST 1, 43 degrees  (Arr) PARTCLOUDY, SWEST  5, 64 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 SHO-TIME/7    1979   IF 20 SCH   BB   H 13:40:19 293.626 00.00 1454.401  20
+  2 SHO-TIME      1069   AU 20 PSF   CHOC H 13:40:21  2/  7  00.02 1454.237  19
+  3 SHO-TIME       262   AU 20 NCC   BB     13:40:24  3/  7  00.05 1454.053  18
+  4 KAZIK/5        765   IF 20 NCC          13:28:19 283.349 00.25 1452.576  17
+  5 HARDLUCK LO/8 1809   IF 20 SCH   BBWF H 13:25:20 280.582 00.48 1450.945  16
+  6 HARDLUCK LOFT 1825   IF 20 SCH   RC   H 13:25:22  2/  8  00.50 1450.831  15
+  7 Szady/7       1829   IF 20 SCH   BB   H 13:34:37 287.229 02.02 1445.873  14
+--------------------------------- Above are 10 percent ------------------------
+  8 Szady         1338   IF 20 SCH   BB     13:34:50  2/  7  02.15 1444.978  13
+  9 LaDuke & So/1  745   IF 20 NCC   GRIZ   13:58:07 303.618 05.42 1432.173  12
+ 10 HARDLUCK LOFT  261   AU 20 NCC   BC   H 13:30:50  3/  8  06.18 1427.877  11
+ 11 Szady         1393   IF 20 SCH   SIL  H 13:51:58  3/  7  19.23 1377.516  10
+ 12 Szady          775   IF 20 NCC   BC     13:52:03  4/  7  19.28 1377.203   9
+ 13 HARDLUCK LOFT 1824   IF 20 SCH   RC   C 13:46:03  4/  8  21.30 1367.732   8
+--------------------------------- Above are 20 percent ------------------------
+ 14 KAZIK         101028 AU 20 JEDS  BB     13:49:42  2/  5  21.48 1367.407   7
+ 15 Szady         1397   IF 20 SCH   BB   H 13:57:56  5/  7  25.21 1355.532   6
+ 16 SHO-TIME      1909   IF 20 SCH   BBSP H 14:11:53  4/  7  31.34 1335.729   5
+ 17 RANCH LOFT/10  787   IF 20 NCC   DC   C 14:16:04 295.038 34.02 1327.823   4
+ 18 RANCH LOFT      10   IF 20 NCC   SIL  H 14:16:10  2/ 10  34.08 1327.483   3
+ 19 RANCH LOFT     798   IF 20 NCC   BB   C 14:16:10  3/ 10  34.08 1327.483   2
+ 20 RANCH LOFT     786   IF 20 NCC   BC   H 14:16:11  4/ 10  34.09 1327.427   1
+ 21 RANCH LOFT     782   IF 20 NCC   BC   H 14:16:15  5/ 10  34.13 1327.200   0
+ 22 EWA LOFT/11    251   AU 20 NCC   DC   C 14:21:43 295.819 38.44 1312.378   0
+ 23 SHO-TIME       742   IF 20 NCC   BB   H 14:20:19  5/  7  39.59 1307.257   0
+ 24 HARDLUCK LOFT 1860   IF 20 SCH   BC   C 14:03:11  5/  8  38.39 1305.734   0
+ 25 SHO-TIME      1070   AU 20 PSF   CHOC H 14:22:43  6/  7  42.23 1299.368   0
+ 26 Szady         1325   IF 20 SCH   BC   H 14:17:45  6/  7  45.10 1287.121   0
+ 27 HARDLUCK LOFT 1818   IF 20 SCH   SIL  H 14:15:12  6/  8  50.40 1265.535   0
+ 28 IRON MOUNTA/5   10   AU 20 IMT   BB   C 14:38:54 295.620 56.09 1257.044   0
+ 29 RANCH LOFT     794   IF 20 NCC   BC   H 14:45:34  6/ 10  01:03 1234.684   0
+ 30 KAZIK         1504   IF 20 SCH   BBWF   14:29:19  3/  5  01:01 1233.423   0
+ 31 IRON MOUNTAIN  361   IF 20 NCC   BB   C 14:55:12  2/  5  01:12 1209.415   0
+ 32 KAZIK         1536   IF 20 SCH   SIL    14:44:12  4/  5  01:16 1189.631   0
+ 33 CRABAPPLE  /2  401   IF 20 NCC   BB   C 14:39:56 278.374 01:18 1180.762   0
+ 34 RANCH LOFT     780   IF 20 NCC   BB   H 15:05:01  7/ 10  01:22 1180.108   0
+ 35 EWA LOFT      10130  AU 20 JEDS  BB   C 15:16:27  2/ 11  01:33 1153.266   0
+ 36 IRON MOUNTAIN  359   IF 20 NCC   BB   C 15:18:07  3/  5  01:35 1148.248   0
+ 37 RANCH LOFT     788   IF 20 NCC   BB   H 15:24:50  8/ 10  01:42 1129.251   0
+ 38 EWA LOFT       708   IF 20 NCC   BB   H 15:33:38  3/ 11  01:50 1110.980   0
+ 39 EWA LOFT       104   AU 20 EWA   BC   H 15:56:01  4/ 11  02:13 1060.335   0
+ 40 TOM SIT/3      377   IF 20 NCC   BC   H 15:45:15 287.738 02:12 1054.483   0
+ 41 EWA LOFT       707   IF 20 NCC   BB   H 16:01:38  5/ 11  02:18 1048.343   0
+ 42 EWA LOFT       273   AU 20 NCC   BB   C 16:02:13  6/ 11  02:19 1047.113   0
+ 43 IRON MOUNTAIN  360   F  20 NCC   BC   C 16:06:08  4/  5  02:23 1038.228   0
+ 44 SHO-TIME      1957   IF 20 SCH   CHOC H 16:13:16  7/  7  02:32 1016.751   0
+ 45 CRABAPPLE  LO  410   IF 20 NCC   BB   C 15:53:57  2/  2  02:32 1002.020   0
+ 46 RANCH LOFT     791   IF 20 NCC   BC   H 16:38:50  9/ 10  02:56  972.714   0
+ 47 EWA LOFT       710   IF 20 NCC   GRIZ C 17:04:10  7/ 11  03:21  931.103   0
+ 48 MICKEYS  LO/3  219   AU 20 NCC   BCSP C 16:38:26 272.041 03:24  897.568   0
+ 49 HARDLUCK LOFT  772   IF 20 NCC   BBWF H 17:47:28  7/  8  04:22  819.657   0
+ 50 MICKEYS  LOFT  374   IF 20 NCC   SLSP H-07:29:52  2/  3  06:54  643.654   0
+ 51 S&J Mulinio/2  384   IF 20 NCC         -09:41:17 304.957 08:26  613.201   0
+ 52 TOM SIT        378   IF 20 NCC   RC   C-10:59:37  2/  3  10:05  531.051   0
+ 53 MICKEYS  LOFT  376   IF 20 NCC   BB   C-10:09:37  3/  3  09:34  529.863   0
+ 54 TOM SIT        379   IF 20 NCC   BC   H-12:05:56  3/  3  11:11  496.514   0
+-------------------------------------------------------------------------------
+No clockings were reported from JOE TOLPA out of 1 entries.

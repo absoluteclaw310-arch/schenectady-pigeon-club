@@ -1,0 +1,109 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/10/24-17:30
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DUNDEE                        Old Bird Race             Flown: 05/06/2024
+Release(A): 07:30  Birds: 123   Lofts: 6                        Station: DUNDEE
+Weather (Rel)                            (Arr) 
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/17 1491   IF 23 SCH   BBWF H 11:04:50 147.108 00.00 1205.181 100
+  2 Hardluck Loft 1824   IF 20 SCH   RC   C 11:04:50  2/ 17  00.00 1205.143  99
+  3 Hardluck Loft  258   AU 22 NCC   BCH  H 11:04:53  3/ 17  00.03 1204.863  98
+  4 Hardluck Loft 1287   IF 23 SCH   SIL  H 11:05:13  4/ 17  00.22 1203.034  97
+  5 NORTHCREST/11  331   IF 22 SCH   BB   H 11:25:05 152.992 11.40 1145.351  96
+  6 Hardluck Loft  760   IF 23 NCC   BC   H 11:16:23  5/ 17  11.33 1143.633  95
+  7 Button Hil/11 1094   IF 21 SCH   BB   H 10:39:59 123.222 10.02 1141.466  94
+  8 LaDuke & S/25   67   AU 23 LADU  DC   H 11:52:54 169.538 15.19 1134.943  93
+  9 LaDuke & Son  15203  AL 21 FOYS  BB   H 12:02:08  2/ 25  24.33 1096.443  92
+ 10 Bajor Fami/46  347   IF 21 NCC   BBWF C 11:02:01 132.008 19.14 1095.792  91
+ 11 LaDuke & Son   280   IF 22 SCH   BB   C 12:02:17  3/ 25  24.43 1095.785  90
+ 12 Hardluck Loft 2137   IF 21 SCH   RC   C 11:27:09  6/ 17  22.19 1091.745  89
+ 13 Hardluck Loft 21875  AU 21 ARPU  BBWF C 11:27:24  7/ 17  22.34 1090.595  88
+--------------------------------- Above are 10 percent ------------------------
+ 14 Hardluck Loft 3562   IF 23 SCH   GRIZ C 11:27:31  8/ 17  22.41 1090.075  87
+ 15 Button Hill L  765   AU 23 NCC   GRIZ H 10:50:08  2/ 11  20.11 1083.551  86
+ 16 Hardluck Loft   47   AU 23 NCC   BC   H 11:31:59  9/ 17  27.08 1069.961  85
+ 17 Hardluck Loft  219   AU 22 NCC   BB   H 11:32:04 10/ 17  27.14 1069.548  84
+ 18 Hardluck Loft 1280   IF 23 SCH   GRIZ H 11:34:07 11/ 17  29.17 1060.545  83
+ 19 NORTHCREST LO 5377   IF 22 SCH   BB   H 11:48:02  2/ 11  34.37 1043.479  82
+ 20 NORTHCREST LO 3605   IF 23 SCH   BBWF H 11:48:22  3/ 11  34.56 1042.180  81
+ 21 Hardluck Loft 3635   IF 23 SCH   BBWF H 11:42:44 12/ 17  37.54 1024.430  80
+ 22 Button Hill L 1090   IF 20 SCH   SIL  H 11:02:09  3/ 11  32.12 1022.204  79
+ 23 LaDuke & Son   152   AU 21 NCC   BC   H 12:25:32  4/ 25  47.57 1009.612  78
+ 24 Hardluck Loft 2141   IF 21 SCH   RC   C 11:47:02 13/ 17  42.12 1007.259  77
+ 25 LaDuke & Son    66   AU 23 LADU  GRZ  H 12:37:43  5/ 25  01:00  969.656  76
+--------------------------------- Above are 20 percent ------------------------
+ 26 LaDuke & Son    83   AU 23 LADU  GRZ  H 12:37:43  6/ 25  01:00  969.656  75
+ 27 LaDuke & Son    97   AU 23 LADU  GRIZ H 12:37:43  7/ 25  01:00  969.656  74
+ 28 LaDuke & Son  1837   IF 23 SCH   BCWF H 12:37:45  8/ 25  01:00  969.546  73
+ 29 LaDuke & Son    63   AU 23 LADU  BB   H 12:37:47  9/ 25  01:00  969.420  72
+ 30 LaDuke & Son  1831   IF 23 SCH   DC   H 12:37:49 10/ 25  01:00  969.294  71
+ 31 Hardluck Loft 5103   IF 22 SCH   GRZZ H 11:57:26 14/ 17  52.36  968.096  70
+ 32 Hardluck Loft 5102   IF 22 SCH   BB   H 11:58:18 15/ 17  53.28  964.981  69
+ 33 Button Hill L  202   IF 22 SCH   BB   H 11:15:05  4/ 11  45.08  963.449  68
+ 34 Button Hill L 3684   IF 23 SCH   SLV  H 11:15:16  5/ 11  45.19  962.701  67
+ 35 LaDuke & Son  1772   IF 23 SCH   BC   H 12:45:15 11/ 25  01:07  946.455  66
+ 36 LaDuke & Son    70   AU 23 LADU  BB   H 12:45:25 12/ 25  01:07  945.945  65
+ 37 LaDuke & Son    56   AU 23 LADU  BB   H 12:50:12 13/ 25  01:12  931.829  64
+ 38 LaDuke & Son  3240   IF 22 BONA  BC   H 12:50:12 14/ 25  01:12  931.829  63
+ 39 LaDuke & Son    91   AU 23 LADU  GRIZ H 12:50:13 15/ 25  01:12  931.805  62
+ 40 LaDuke & Son    95   AU 23 LADU  BB   H 12:50:14 16/ 25  01:12  931.727  61
+ 41 LaDuke & Son  24891  AU 21 FOYS  BB   H 12:50:17 17/ 25  01:12  931.611  60
+ 42 Bajor Family   302   IF 21 NCC   BCWF C 11:44:03  2/ 46  01:01  914.507  59
+ 43 Bajor Family  1327   IF 23 SCH   BB   H 11:54:53  3/ 46  01:12  877.072  58
+ 44 Bajor Family  1332   IF 23 SCH   BBWF H 11:57:56  4/ 46  01:15  867.083  57
+ 45 NORTHCREST LO 5720   IF 22 SCH   BRBR H 12:41:33  4/ 11  01:28  864.252  56
+ 46 LaDuke & Son    62   AU 23 LADU  BBWF H 13:15:48 18/ 25  01:38  862.831  55
+ 47 NORTHCREST LO 3686   IF 23 SCH   REDB H 12:45:39  5/ 11  01:32  853.053  54
+ 48 Button Hill L 3578   IF 23 SCH   SLV  H 11:44:59  6/ 11  01:15  850.480  53
+ 49 LaDuke & Son    15   AU 23 LADU  GRZ  H 13:23:48 19/ 25  01:46  843.358  52
+ 50 LaDuke & Son    85   AU 23 LADU  BC   H 13:23:48 20/ 25  01:46  843.326  51
+ 51 LaDuke & Son    80   AU 23 LADU  BB   H 13:23:54 21/ 25  01:46  843.092  50
+ 52 Hardluck Loft  484   IF 22 SCH   BLCH H 12:41:00 16/ 17  01:36  832.475  49
+ 53 Button Hill L   12   IF 23 YANG  BC   H 12:05:07  7/ 11  01:35  788.263  48
+ 54 Bajor Family  1252   IF 20 SCH   BC     12:42:22  5/ 46  01:59  743.757  47
+ 55 Bajor Family   936   IF 21 GEF   BC   H 12:48:36  6/ 46  02:05  729.232  46
+ 56 Bajor Family  1297   IF 20 SCH   BB   H 12:48:47  7/ 46  02:06  728.798  45
+ 57 Bajor Family  1375   IF 23 SCH   DC   H 12:51:56  8/ 46  02:09  721.667  44
+ 58 Bajor Family   312   IF 21 NCC   BBWF H 12:52:41  9/ 46  02:09  719.975  43
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         05/10/24-17:30
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: DUNDEE                        Old Bird Race             Flown: 05/06/2024
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Bajor Family   540   IF 20 NCC   BC   H 12:53:41 10/ 46  02:10  717.776  42
+ 60 Bajor Family   345   IF 21 NCC   BCWF C 12:55:04 11/ 46  02:12  714.696  41
+ 61 NORTHCREST LO 3789   IF 23 SCH   BBWF H 13:46:55  6/ 11  02:33  714.364  40
+ 62 Bajor Family   358   IF 21 NCC   BBWF H 12:56:54 12/ 46  02:14  710.717  39
+ 63 Bajor Family   363   IF 21 NCC   RED  C 13:09:03 13/ 46  02:26  685.245  38
+ 64 Bajor Family  1259   IF 20 SCH   BBWF H 13:17:03 14/ 46  02:34  669.427  37
+ 65 Bajor Family   281   AU 21 EWA   BB   H 13:20:53 15/ 46  02:38  662.114  36
+ 66 Bajor Family   521   IF 20 NCC   BC   H 13:24:36 16/ 46  02:41  655.186  35
+ 67 LaDuke & Son  1841   IF 23 SCH   GRZ  H 15:09:09 22/ 25  03:31  649.841  34
+ 68 Bajor Family  1317   IF 23 SCH   BB   H 13:37:44 17/ 46  02:54  631.793  33
+ 69 Bajor Family   546   IF 20 NCC   DC   H 13:41:08 18/ 46  02:58  626.011  32
+ 70 Bajor Family   263   AU 22 NCC   BBWF H 13:50:10 19/ 46  03:07  611.125  31
+ 71 Bajor Family   333   IF 21 NCC   RDWF C 13:53:02 20/ 46  03:10  606.549  30
+ 72 Bajor Family   517   IF 20 NCC   RED  H 14:03:22 21/ 46  03:20  590.606  29
+ 73 Button Hill L 1029   IF 23 SCH   BB   H 13:39:53  8/ 11  03:09  586.304  28
+ 74 Bajor Family  1296   IF 23 E     BBSP H 14:10:32 22/ 46  03:27  580.053  27
+ 75 Bajor Family   338   IF 21 NCC   DC   C 14:11:25 23/ 46  03:28  578.762  26
+ 76 Bajor Family   150   AU 23 NCC   RED  H 14:11:42 24/ 46  03:28  578.361  25
+ 77 Bajor Family  1558   IF 23 SCH   SIL  H 14:38:33 25/ 46  03:55  542.132  24
+ 78 Bajor Family  1318   IF 23 SCH   BB   H 14:49:35 26/ 46  04:06  528.529  23
+ 79 Bajor Family  1362   IF 23 SCH   BB   H 14:51:08 27/ 46  04:08  526.668  22
+ 80 LaDuke & Son    65   AU 23 LADU  GRZ  H 17:08:27 23/ 25  05:30  515.830  21
+ 81 Bajor Family  1333   IF 23 SCH   BBWF H 15:03:07 28/ 46  04:20  512.743  20
+ 82 Bajor Family   504   IF 20 NCC   BC   H 15:29:39 29/ 46  04:46  484.366  19
+ 83 Bajor Family  1397   IF 23 SCH   BBSP H 15:32:09 30/ 46  04:49  481.866  18
+ 84 Bajor Family  1366   IF 23 SCH   BBWF H 15:48:03 31/ 46  05:05  466.472  17
+ 85 Bajor Family   376   IF 21 NCC   CHOC H 16:07:27 32/ 46  05:24  448.991  16
+ 86 Dessingue/13    45   AU 23 NCC   BC   H 18:49:34 172.693 07:07  447.249  15
+ 87 Bajor Family   529   IF 20 NCC   BC     16:10:30 33/ 46  05:27  446.356  14
+ 88 Bajor Family   372   IF 21 NCC   DC   C 16:26:40 34/ 46  05:43  432.918  13
+ 89 Bajor Family  1360   IF 23 SCH   BB   H 16:48:40 35/ 46  06:05  415.866  12
+ 90 Bajor Family  1284   IF 23 E     DC   H 17:04:32 36/ 46  06:21  404.381  11
+ 91 Dessingue     1994   IF 23 SCH   BC   H-09:35:23  2/ 13  13:23  287.987  10
+ 92 Dessingue     5215   IF 22 SCH   BB   H-09:53:53  3/ 13  13:41  283.025   9
+ 93 NORTHCREST LO 5721   IF 22 SCH   BB   H-09:31:39  7/ 11  13:48  256.042   8

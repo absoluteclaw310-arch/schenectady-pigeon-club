@@ -1,0 +1,35 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/19/24-18:40
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ARCADE                       Young Bird Race            Flown: 10/19/2024
+Release(A): 08:00  Birds: 29    Lofts: 4                        Station: ARCADE
+Weather (Rel) CLEAR, SE 2 MPH, 57 degrees  (Arr) SUNNY, S 2 MPH, 67 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck Lo/6   46   IF 24 SCH   BC   H 12:29:11 219.748 00.00 1436.767  20
+  2 Hardluck Loft   59   IF 24 SCH   BB   C 12:29:11  2/  6  00.00 1436.696  19
+  3 Hardluck Loft  415   IF 24 SCH   BC   H 12:29:12  3/  6  00.01 1436.660  18
+--------------------------------- Above are 10 percent ------------------------
+  4 Hardluck Loft  556   IF 24 SCH   BC   C 12:29:15  4/  6  00.03 1436.420  17
+  5 Hardluck Loft  153   IF 24 SCH   PNWF H 12:29:24  5/  6  00.12 1435.620  16
+  6 Button Hil/10   52   AU 24 NCC   SISP H 12:06:29 196.309 06.00 1401.720  15
+--------------------------------- Above are 20 percent ------------------------
+  7 Button Hill L  309   IF 24 SCH   GRIZ H 12:06:31  2/ 10  06.02 1401.531  14
+  8 Button Hill L   28   AU 24 NCC   BCWF H 12:06:33  3/ 10  06.04 1401.322  13
+  9 Button Hill L  310   IF 24 SCH   SIL  H 12:06:35  4/ 10  06.06 1401.161  12
+ 10 Button Hill L  251   IF 24 SCH   BB   H 12:06:35  5/ 10  06.06 1401.152  11
+ 11 Button Hill L  174   IF 24 SCH   BB   H 12:06:37  6/ 10  06.08 1400.943  10
+ 12 NORTHCREST /9   79   AU 24 NCC   BB   H 12:45:44 226.139 08.43 1392.923   9
+ 13 NORTHCREST LO  549   IF 24 SCH   BB   H 12:46:30  2/  9  09.29 1389.196   8
+ 14 NORTHCREST LO  548   IF 24 SCH   BB   H 13:14:45  3/  9  37.44 1264.477   7
+ 15 NORTHCREST LO   19   IF 24 SCH   BB   H 13:16:52  4/  9  39.51 1256.044   6
+ 16 NORTHCREST LO  520   IF 24 SCH   BB   H 13:24:04  5/  9  47.03 1228.125   5
+ 17 Hardluck Loft  285   IF 24 SCH   SIL  C 13:20:04  6/  6  50.53 1208.305   4
+ 18 NORTHCREST LO  170   IF 24 SCH   WHTE H 13:30:16  6/  9  53.15 1205.058   3
+ 19 NORTHCREST LO  145   IF 24 SCH   GRIZ H 13:30:19  7/  9  53.18 1204.888   2
+ 20 Chesterlove/4   80   IF 24 SCH   DC   H 13:25:04 217.988 58.03 1180.165   1
+ 21 Chesterlove    734   IF 24 SCH   BC   H 13:48:43  2/  4  01:21 1100.147   0
+ 22 Button Hill L   75   IF 24 SCH   BBWF H 13:23:40  7/ 10  01:23 1067.466   0
+ 23 Chesterlove    701   IF 24 SCH   SIL  H 15:01:53  3/  4  02:34  909.360   0
+ 24 NORTHCREST LO  534   IF 24 SCH   BC   H 17:17:42  8/  9  04:40  713.649   0
+ 25 Button Hill L  793   IF 24 SCH   BC   H 16:08:09  8/ 10  04:07  707.763   0

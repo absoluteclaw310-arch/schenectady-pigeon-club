@@ -1,0 +1,81 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/17/22-18:31
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ASHTUBULA BOND/AUCTO           Young Bird Race(Special)   Flown: 10/16/2022
+Release(A): 08:05  Birds: 96    Lofts: 17         Station: ASHTUBULA BOND/AUCTO
+Weather (Rel) PTLY SNNY, SW 4MPH, 45 degrees  (Arr) PTLY SNNY, WSW 4MPH, 58 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Rons Family/9 5729   IF 22 SCH   BB   H 14:38:54 340.111 00.00 1519.655  20
+  2 Rons Family L  241   AU 22 NCC   BC   H 14:38:57  2/  9  00.03 1519.436  19
+  3 Northcrest/10 5046   IF 22 SCH   BBWF H 14:56:51 353.332 02.38 1509.885  18
+  4 Northcrest Lo 5377   IF 22 SCH   BB   H 14:57:06  2/ 10  02.53 1508.994  17
+  5 Northcrest Lo 5721   IF 22 SCH   BB   H 14:57:28  3/ 10  03.15 1507.658  16
+  6 Northcrest Lo 15476  AU 22 JEDD  BC   H 14:59:10  4/ 10  04.57 1501.452  15
+  7 Northcrest Lo  316   IF 22 SCH        H 14:59:37  5/ 10  05.24 1499.853  14
+  8 Northcrest Lo 5720   IF 22 SCH   BRBR H 14:59:43  6/ 10  05.30 1499.485  13
+  9 Dessingue/7    273   IF 22 EMP   BBWF H 15:30:30 373.379 13.04 1475.028  12
+ 10 Hardluck L/12  482   IF 22 SCH   RED  H 15:02:06 348.156 13.53 1469.030  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 SIT LOFT/6     178   AU 22 NCC          15:05:41 348.592 16.57 1458.393  10
+ 12 Hardluck Loft  219   IF 22 HALL  BB   H 15:05:16  2/ 12  17.03 1457.990   9
+ 13 Northcrest Lo 5378   IF 22 SCH   BB   H 15:15:07  7/ 10  20.54 1445.758   8
+ 14 Button Hill/7 22012  AU 22 ARPU  BC   H 14:41:17 324.172 20.51 1439.686   7
+ 15 Button Hill L  236   AU 22 NCC   GRIZ H 14:41:19  2/  7  20.52 1439.601   6
+ 16 Button Hill L 5370   IF 22 SCH   RC   H 14:41:21  3/  7  20.54 1439.474   5
+ 17 Button Hill L  234   AU 22 NCC   BB   H 14:41:34  4/  7  21.08 1438.663   4
+ 18 S&J Mulinio/3  142   IF 22 EMP   BLCH H 15:39:44 371.529 24.28 1437.885   3
+ 19 LaDuke & So/4  409   IF 22 WBR   BB   C 15:40:00 369.405 27.11 1428.847   2
+ 20 Hardluck Loft 5195   IF 22 SCH   BB   H 15:15:17  3/ 12  27.04 1424.061   1
+--------------------------------- Above are 20 percent ------------------------
+ 21 Rons Family L 5029   IF 22 SCH   BLCK H 15:07:02  3/  9  28.08 1418.308   0
+ 22 Northcrest Lo  338   IF 22 SCH   BB   H 15:23:31  8/ 10  29.18 1418.075   0
+ 23 Dessingue      748   IF 22 SCH   BBWF H 15:52:18  2/  7  34.52 1406.254   0
+ 24 Chesterlove/4  715   IF 22 SCH   BLCH   15:22:16 346.365 36.07 1394.122   0
+ 25 Hardluck Loft  380   IF 22 SCH   RED  H 15:25:26  4/ 12  37.13 1391.217   0
+ 26 Rons Family L 5345   IF 22 SCH   BB   H 15:19:54  4/  9  41.00 1376.370   0
+ 27 Rons Family L 5141   IF 22 SCH        H 15:19:56  5/  9  41.02 1376.285   0
+ 28 PERELLO LOF/5  611   AU 22 SVR          15:02:02 324.490 41.13 1369.442   0
+ 29 Hardluck Loft  421   IF 22 PGC   BBWF H 15:33:38  5/ 12  45.25 1365.799   0
+ 30 Hardluck Loft  362   IF 22 SCH   SIL  H 15:33:46  6/ 12  45.33 1365.373   0
+ 31 Hardluck Loft  371   IF 22 SCH   WGRZ H 15:33:49  7/ 12  45.35 1365.267   0
+ 32 SIT LOFT       915   AU 22 NCC          15:34:25  2/  6  45.41 1365.151   0
+ 33 LaDuke & Son   483   IF 22 SCH   BC   H 16:10:42  2/  4  57.53 1338.521   0
+ 34 MOUSHOO/3      124   AU 22 SVR          15:23:25 329.253 57.05 1321.770   0
+ 35 PERELLO LOFT   617   AU 22 SVR          15:17:21  2/  5  56.32 1320.928   0
+ 36 PERELLO LOFT   630   AU 22 SVR          15:17:22  3/  5  56.33 1320.877   0
+ 37 Button Hill L 5787   IF 22 SCH   BB   H 15:19:34  5/  7  59.07 1312.900   0
+ 38 NORBERT LOF/5   37   AU 22 SVR          15:30:46 327.919 01:05 1294.707   0
+ 39 NORBERT LOFT  2603   AU 22 SVR          15:30:52  2/  5  01:06 1294.416   0
+ 40 NORBERT LOFT  5913   AU 22 SVR          15:35:15  3/  5  01:10 1281.815   0
+ 41 MOUSHOO        134   AU 22 SVR          15:42:48  2/  3  01:16 1265.806   0
+ 42 SIT LOFT       901   AU 22 NCC          16:10:41  3/  6  01:21 1263.213   0
+ 43 PERELLO LOFT  2404   AU 22 SVR          15:39:28  4/  5  01:18 1256.644   0
+ 44 NORBERT LOFT  2709   AU 22 SVR          15:57:30  4/  5  01:32 1221.454   0
+ 45 3 COUSINS L/9  382   AU 22 NCC   DC   H 16:07:14 330.951 01:38 1207.790   0
+ 46 3 COUSINS LOF   79   IF 22 VLP   BC   H 16:07:35  2/  9  01:39 1206.914   0
+ 47 MOUSHOO        111   AU 22 SVR          16:05:56  3/  3  01:39 1204.920   0
+ 48 3 COUSINS LOF 5016   IF 22 SCH   BB   H 16:24:29  3/  9  01:56 1166.103   0
+ 49 3 COUSINS LOF  597   IF 22 NCC   BBSP H 16:48:30  4/  9  02:20 1112.600   0
+ 50 Hardluck Loft  252   IF 22 HALL  BB   H 17:16:08  8/ 12  02:27 1111.791   0
+ 51 Northcrest Lo  227   AU 22 NCC   BWBR H 17:29:20  9/ 10  02:35 1101.921   0
+ 52 SIT LOFT       904   AU 22 NCC          17:46:07  4/  6  02:57 1055.763   0
+ 53 LaDuke & Son   280   IF 22 SCH   BB   C 18:32:34  3/  4  03:19 1035.966   0
+ 54 Hardluck Loft  484   IF 22 SCH   BLCH H 17:56:29  9/ 12  03:08 1035.962   0
+ 55 Rons Family L 5724   IF 22 SCH   SILV H 18:27:49  6/  9  03:48  961.093   0
+ 56 Dessingue     1466   IF 22 FOYS  RCH  H-07:49:26  3/  7  04:50  909.630   0
+ 57 Dessingue      214   IF 22 EMP   DCSP H-08:33:40  4/  7  05:34  857.137   0
+ 58 3 COUSINS LOF   86   IF 22 VLP   BB   H-11:05:55  5/  9  08:55  633.861   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/17/22-18:31
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ASHTUBULA BOND/AUCTO           Young Bird Race(Special)   Flown: 10/16/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Dessingue      270   AU 22 HALL  BB   H-13:51:10  5/  7  10:51  606.130   0
+ 60 Chesterlove    709   IF 22 SCH   B    C-13:05:47  2/  4  10:37  586.843   0
+-------------------------------------------------------------------------------
+No clockings were reported from Ewa Loft out of 7 entries.
+No clockings were reported from Iron Mountain out of 1 entries.
+No clockings were reported from Ranch Loft out of 1 entries.
+No clockings were reported from JANSEN LOFT out of 3 entries.

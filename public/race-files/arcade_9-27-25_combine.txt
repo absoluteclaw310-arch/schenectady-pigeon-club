@@ -1,0 +1,96 @@
+WinSpeed-1                        NCC SCH COMBINE                09/29/25-18:24
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ARCADE 9-27-25               Young Bird Race            Flown: 09/27/2025
+Release(C): 07:45  Birds: 102   Lofts: 14               Station: ARCADE 9-27-25
+Weather (Rel) PRTLY CLOU, S 6 MPH, 58 degrees  (Arr) PARTLYCLD, S 4MPH, 72 degrees
+
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 NYP LOFT/3    38676  AU 25 JEDD  BB   H 12:28:38 216.753 00.00 1344.995  20
+  2 3 COUSINS L/6  517   AU 25 NCC   BB   H 12:28:04 206.698 12.35 1285.167  19
+  3 EWA LOFT/7     205   IF 25 H     GRIZ H 13:12:31 236.251 18.22 1269.557  18
+  4 BUTTON HILL/9  372   IF 25 SCH   GRIZ H 12:18:43 196.439 16.39 1263.104  17
+  5 S&J Mulinio/4  138   IF 25 VLP   SIL  H 13:29:26 244.291 24.45 1248.289  16
+  6 DESSINGUE /12  146   IF 25 SCHB  BB   H 13:32:53 246.134 25.48 1245.234  15
+  7 DESSINGUE JR   141   IF 25 SCHB  SIL  H 13:32:55  2/ 12  25.50 1245.115  14
+  8 DESSINGUE JR   155   IF 25 SCHB  BC   H 13:32:56  3/ 12  25.51 1245.055  13
+  9 DESSINGUE JR   161   IF 25 SCHB  GRIZ H 13:33:11  4/ 12  26.06 1244.161  12
+ 10 BUTTON HILL L  407   IF 25 SCHB  BB   H 12:22:56  2/  9  20.52 1243.941  11
+ 11 BUTTON HILL L  406   IF 25 SCHB  BC   H 12:24:36  3/  9  22.32 1236.526  10
+--------------------------------- Above are 10 percent ------------------------
+ 12 EWA LOFT       969   IF 25 LIN   BB   C 13:31:12  2/  7  37.03 1201.043   9
+ 13 TOM SIT/20      44   AU 25 NCC   SLT  C 13:27:59 230.355 41.33 1182.056   8
+ 14 TOM SIT        649   AU 25 NCC   MLY  H 13:29:32  2/ 20  43.06 1176.738   7
+ 15 TOM SIT        611   AU 25 NCC   SIL  H 13:31:28  3/ 20  45.02 1170.172   6
+ 16 TOM SIT        666   AU 25 NCC   BB   H 13:31:33  4/ 20  45.07 1169.891   5
+ 17 TOM SIT        645   AU 25 NCC   BC   H 13:36:33  5/ 20  50.07 1153.252   4
+ 18 S&J Mulinio    127   IF 25 VLP   BCK  H 14:05:19  2/  4  01:00 1130.511   3
+ 19 LaDuke & So/9  207   IF 25 H     GRIZ H 14:04:41 243.448 01:01 1128.488   2
+ 20 SHO-TIME/16     33   AU 25 NCC   DC   H 13:56:39 236.791 01:01 1121.357   1
+ 21 HARDLUCK LO/8 25682  AU 25 FOB   BBSP C 13:32:59 219.872 01:00 1112.050   0
+--------------------------------- Above are 20 percent ------------------------
+ 22 SHO-TIME         8   IF 25 SCHO  BBWF H 14:11:46  2/ 16  01:16 1077.529   0
+ 23 HARDLUCK LOFT  920   IF 25 LIN   GRIZ C 13:44:59  2/  8  01:12 1074.980   0
+ 24 3 COUSINS LOF   51   IF 25 VLP   BBSP H 13:31:21  2/  6  01:15 1050.347   0
+ 25 HARDLUCK LOFT   44   IF 25 SCHB  SIL  H 13:55:34  3/  8  01:22 1044.278   0
+ 26 HARDLUCK LOFT  567   IF 25 SCHB  BB   H 13:57:05  4/  8  01:24 1040.022   0
+ 27 HARDLUCK LOFT   51   IF 25 SCHB  BC   C 13:58:52  5/  8  01:26 1035.061   0
+ 28 BUTTON HILL L  371   IF 25 SCH   ALMD H 13:25:26  4/  9  01:23 1015.567   0
+ 29 TOM SIT        617   AU 25 NCC   SLT  H 14:29:51  6/ 20  01:43 1001.422   0
+ 30 TOM SIT        633   AU 25 NCC   BB   H 14:30:36  7/ 20  01:44  999.570   0
+ 31 BUTTON HILL L  939   IF 25 LIN   SIL  H 13:31:37  5/  9  01:29  997.450   0
+ 32 Dessingue L/1 25860  AU 25 FOYS  BBWF H 15:00:22 246.202 01:53  995.287   0
+ 33 DESSINGUE JR   148   IF 25 SCHB  BC   H 15:13:33  5/ 12  02:06  965.770   0
+ 34 GEIGER BROS/5   27   AU 25 GEIR  BB   H 14:54:41 219.068 02:23  897.312   0
+ 35 SHO-TIME        73   IF 25 NCC   CHOC H 15:43:58  3/ 16  02:49  870.107   0
+ 36 SHO-TIME       237   IF 25 H     BC   H 15:43:58  4/ 16  02:49  870.107   0
+ 37 BUTTON HILL L  252   IF 25 H     SPLS H 14:22:24  6/  9  02:20  869.987   0
+ 38 S&J Mulinio    134   IF 25 VLP   BB   H 16:03:24  3/  4  02:58  862.665   0
+ 39 SHO-TIME       988   IF 25 LIN   DC   H 16:00:25  5/ 16  03:05  841.216   0
+ 40 GEIGER BROS L   23   AU 25 GEIR  SILV C 15:33:59  2/  5  03:02  822.119   0
+ 41 S&J Mulinio   4440   IF 25 TTRI  BC   H 16:30:56  4/  4  03:26  817.503   0
+ 42 SHO-TIME       452   AU 25 NCC   BBSP H 16:19:19  6/ 16  03:24  810.303   0
+ 43 TOM SIT         39   AU 25 NCC   DB   H 16:08:18  8/ 20  03:21  805.535   0
+ 44 GEIGER BROS L   17   AU 25 GEIR  BB   H 16:11:45  3/  5  03:40  760.849   0
+ 45 TOM SIT        606   AU 25 NCC   BB   H 16:44:55  9/ 20  03:58  750.904   0
+ 46 SHO-TIME        18   IF 25 SCHO  BBSP H 17:31:23  7/ 16  04:36  710.716   0
+ 47 TOM SIT        664   AU 25 NCC   BB   C 17:44:19 10/ 20  04:57  676.480   0
+ 48 BUTTON HILL L  226   IF 25 H     GRIZ H 16:19:26  7/  9  04:17  672.065   0
+ 49 TOM SIT        603   AU 25 NCC   SIL  H 18:00:19 11/ 20  05:13  658.889   0
+ 50 TOM SIT        616   AU 25 NCC   BC   H 18:18:11 12/ 20  05:31  640.297   0
+ 51 3 COUSINS LOF   58   IF 25 VLP   DC   H 17:15:10  3/  6  04:59  638.038   0
+ 52 SHO-TIME       454   AU 25 NCC   SIL  H 18:39:22  8/ 16  05:44  636.879   0
+ 53 TOM SIT        648   AU 25 NCC   BBWF H 18:28:26 13/ 20  05:42  630.097   0
+ 54 HARDLUCK LOFT   56   IF 25 SCHB  BB   H 18:04:15  6/  8  05:31  624.909   0
+ 55 3 COUSINS LOF   45   IF 25 VLP   BB   H 17:30:44  4/  6  05:15  621.081   0
+ 56 DESSINGUE JR  25870  AU 25 FOYS  CHOC H-08:02:59  6/ 12  07:49  546.976   0
+ 57 DESSINGUE JR   181   IF 25 SCHB  BB   H-08:03:01  7/ 12  07:49  546.953   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             09/29/25-18:24
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: ARCADE 9-27-25               Young Bird Race            Flown: 09/28/2025
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 TOM SIT        609   AU 25 NCC   CHOC H-07:57:34 14/ 20  08:05  515.437   0
+ 59 LaDuke & Son   217   IF 25 H     GRIZ H-09:01:41  2/  9  08:52  503.675   0
+ 60 SHO-TIME       235   IF 25 H     BC   H-08:43:36  9/ 16  08:42  500.543   0
+ 61 SHO-TIME       996   IF 25 LIN   BC   H-08:54:25 10/ 16  08:53  494.124   0
+ 62 SHO-TIME       990   IF 25 LIN   BC   H-09:32:27 11/ 16  09:31  472.803   0
+ 63 SHO-TIME        16   IF 25 SCHO  BC   H-09:33:16 12/ 16  09:32  472.365   0
+ 64 TOM SIT         41   AU 25 NCC   SIL  C-09:10:43 15/ 20  09:18  471.580   0
+ 65 TOM SIT        607   AU 25 NCC         -09:23:32 16/ 20  09:31  464.653   0
+ 66 NYP LOFT      5062   AU 25 SWWR  BBSP H-08:36:21  2/  3  09:01  462.210   0
+ 67 TOM SIT         45   AU 25 NCC   RC   C-09:30:27 17/ 20  09:38  460.999   0
+ 68 LaDuke & Son    58   AU 25 NCC   BB   C-10:23:16  3/  9  10:13  459.598   0
+ 69 DESSINGUE JR  25867  AU 25 FOYS  SPLS H-10:34:16  8/ 12  10:21  459.251   0
+ 70 SHO-TIME       994   IF 25 LIN   BB   H-10:12:40 13/ 16  10:11  452.172   0
+ 71 GEIGER BROS L  481   AU 25 NCC   BB   H-09:12:54  4/  5  09:35  447.338   0
+ 72 GEIGER BROS L   31   AU 25 GEIR  BC   C-09:13:16  5/  5  09:35  447.147   0
+ 73 SHO-TIME        13   IF 25 SCHO  BB   H-11:24:22 14/ 16  11:23  419.535   0
+ 74 LaDuke & Son    59   AU 25 NCC   BB   H-12:31:56  4/  9  12:22  403.860   0
+ 75 3 COUSINS LOF   22   IF 25 VLP   BC   H-10:06:58  5/  6  10:45  397.163   0
+ 76 LaDuke & Son   314   IF 25 LAD   BB   H-16:13:13  5/  9  16:03  334.162   0
+-------------------------------------------------------------------------------
+No clockings were reported from NORTHCREST Loft out of 1 entries.
+No clockings were reported from LOUNSBURY LOFT out of 1 entries.

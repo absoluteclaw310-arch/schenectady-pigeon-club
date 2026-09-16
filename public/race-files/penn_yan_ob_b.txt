@@ -1,0 +1,85 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         04/25/21-15:35
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: PENN YANN B                   Old Bird Race (Special)   Flown: 04/24/2021
+Release(B): 07:30  Birds: 113   Lofts: 6                      Station: PEN YANN
+Weather (Rel) CLEAR, W 8 MPH, 55 degrees  (Arr) CLEAR, W 8 MPH, 67 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time Lo/9   18   IF 20 SCH   BC   H 10:11:01 163.007 00.00 1781.574  20
+  2 Sho-Time Loft  520   IF 19 SCH   BB   H 10:11:05  2/  9  00.03 1781.003  19
+  3 Sho-Time Loft  180   IF 19 SCH   SBB  H 10:11:10  3/  9  00.08 1780.082  18
+  4 Broken Oak /9  177   IF 20 PJ           10:19:02 164.597 06.25 1713.811  17
+  5 ERGLIS/25       70   IF 20 SCH   BBWF H 10:24:08 169.267 06.55 1710.806  16
+  6 Kazik/25      1635   IF 19 SCH   SIL    10:08:58 152.131 08.40 1684.316  15
+  7 Kazik         1566   IF 20 SCH   BB     10:09:11  2/ 25  08.53 1682.024  14
+  8 Broken Oak Lo 1381   IF 20 SCH          10:22:28  2/  9  09.51 1679.694  13
+  9 ERGLIS         219   IF 20 SCH   BCH  H 10:29:08  2/ 25  11.54 1663.101  12
+ 10 Broken Oak Lo  120   AU 20 NWC          10:29:15  3/  9  16.38 1616.130  11
+ 11 ERGLIS           6   IF 19 EMPR  BBWF H 10:36:44  3/ 25  19.31 1595.370  10
+ 12 ERGLIS          37   IF 19 EMPR  BLK  H 10:36:47  4/ 25  19.34 1594.943   9
+--------------------------------- Above are 10 percent ------------------------
+ 13 ERGLIS         462   IF 20 EMPR  BBWF H 10:37:14  5/ 25  20.00 1591.181   8
+ 14 Chesterlov/20  214   IF 15 EMP          10:13:39 147.600 17.50 1587.388   7
+ 15 Kazik         1504   IF 20 SCH   BB     10:21:01  3/ 25  20.43 1565.638   6
+ 16 Kazik         1534   IF 20 SCH   BC     10:21:03  4/ 25  20.45 1565.333   5
+ 17 Kazik         1587   IF 18 SCH   BB     10:26:37  5/ 25  26.19 1515.996   4
+ 18 ERGLIS         312   IF 20 SCH   BCH  H 10:46:42  6/ 25  29.28 1514.548   3
+ 19 Sho-Time Loft 14156  AU 19 ARPU  BC   H 10:41:15  4/  9  30.13 1500.044   2
+ 20 Sho-Time Loft  164   IF 20 SCH   SIL  H 10:46:46  5/  9  35.44 1457.975   1
+ 21 Sho-Time Loft  869   IF 18 SCH   BCSP C 10:54:10  6/  9  43.08 1405.085   0
+ 22 ERGLIS         544   IF 20 SCH   BCH  H 11:07:30  7/ 25  50.16 1369.742   0
+ 23 Kazik          867   IF 18 SCH   BC     10:48:28  6/ 25  48.10 1349.094   0
+--------------------------------- Above are 20 percent ------------------------
+ 24 Kazik           54   IF 20 SCH   BC     10:48:35  7/ 25  48.17 1348.301   0
+ 25 Kazik          459   IF 19 SCH   BB     10:48:37  8/ 25  48.19 1348.075   0
+ 26 Kazik         1508   IF 20 SCH   BB     10:48:37  9/ 25  48.19 1348.075   0
+ 27 Sho-Time Loft 1326   IF 17 SCH   BC     11:04:42  7/  9  53.41 1336.142   0
+ 28 Chesterlove    387   IF 19 SCH          10:45:49  2/ 20  50.00 1326.629   0
+ 29 ERGLIS         204   IF 20 EMPR  DCWF H 11:27:26  8/ 25  01:10 1254.763   0
+ 30 Broken Oak Lo  158   IF 20 PJ           11:28:25  4/  9  01:15 1215.063   0
+ 31 Kazik          613   IF 18 SCHSC BC     11:11:52 10/ 25  01:11 1206.807   0
+ 32 Kazik         1613   IF 19 SCH   BB     11:15:51 11/ 25  01:15 1185.522   0
+ 33 ERGLIS         114   IF 19 EMPR  INDC H 11:41:22  9/ 25  01:24 1185.170   0
+ 34 ERGLIS          32   IF 18 NHF   BCWF H 11:41:49 10/ 25  01:24 1183.052   0
+ 35 Kazik         1626   IF 19 SCH   BB     11:16:45 12/ 25  01:16 1180.817   0
+ 36 ERGLIS         462   IF 17 EMPR  BB   H 11:49:17 11/ 25  01:32 1148.999   0
+ 37 Kazik         1537   IF 20 SCH   SIL    11:24:31 13/ 25  01:24 1141.711   0
+ 38 Kazik         1664   IF 19 SCH   CHSP   11:24:35 14/ 25  01:24 1141.386   0
+ 39 Kazik         1638   IF 19 SCH   SIL    11:31:37 15/ 25  01:31 1108.161   0
+ 40 Kazik         2362   IF 17 CMC          11:39:48 16/ 25  01:39 1071.858   0
+ 41 Broken Oak Lo  181   IF 20 PJ           12:05:33  5/  9  01:52 1051.320   0
+ 42 ERGLIS         479   IF 20 EMP   BLK  H 12:16:03 12/ 25  01:58 1041.482   0
+ 43 Chesterlove   1466   IF 20 SCH   RC     11:42:59  3/ 20  01:47 1026.851   0
+ 44 Kazik          622   IF 18 SCH   BC     12:00:14 17/ 25  01:59  990.811   0
+ 45 Chesterlove    152   IF 17 EMP          12:02:03  4/ 20  02:06  954.884   0
+ 46 Kazik         1523   IF 20 SCH   BC     12:18:15 18/ 25  02:17  928.882   0
+ 47 ERGLIS         410   IF 19 SCH   BB   H 12:51:08 13/ 25  02:33  927.687   0
+ 48 Kazik          789   IF 20 SCH   BC     12:25:44 19/ 25  02:25  905.377   0
+ 49 Kazik           25   IF 20 SCH   BBWF   12:26:44 20/ 25  02:26  902.326   0
+ 50 Chesterlove   1470   IF 20 SCH   GRIZ   12:18:54  5/ 20  02:23  899.190   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         04/25/21-15:35
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: PENN YANN B                   Old Bird Race (Special)   Flown: 04/24/2021
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 Chesterlove    286   IF 16 EMP          12:21:34  6/ 20  02:25  890.966   0
+ 52 ERGLIS         247   IF 20 EMPR  INDC H 13:20:17 14/ 25  03:03  850.487   0
+ 53 Chesterlove   1480   IF 20 SCH   GRIZ   13:19:11  7/ 20  03:23  743.953   0
+ 54 ERGLIS         143   IF 19 EMPR  BC   H 14:55:16 15/ 25  04:38  669.065   0
+ 55 Kazik         1551   IF 20 SCH          14:46:51 21/ 25  04:46  612.911   0
+ 56 Chesterlove   1468   IF 20 SCH   SIL    14:39:50  8/ 20  04:44  604.365   0
+ 57 Sho-Time Loft  370   IF 19 SCH   BB   H 15:24:56  8/  9  05:13  604.046   0
+ 58 ERGLIS          14   IF 19 EMPR  BC     15:56:37 16/ 25  05:39  588.049   0
+ 59 Sho-Time Loft  224   IF 19 SCH   BC   H 15:57:52  9/  9  05:46  564.865   0
+ 60 Chesterlove   1465   IF 20 SCH   BBWF   15:19:37  9/ 20  05:23  553.166   0
+ 61 Broken Oak Lo  116   AU 20 NWC          16:40:45  6/  9  06:28  525.994   0
+ 62 Kazik         1623   IF 17 SCH   BC     16:17:52 22/ 25  06:17  507.231   0
+ 63 ERGLIS         466   IF 20 EMPR  BKWF H 17:38:40 17/ 25  07:21  489.441   0
+ 64 Kazik         1556   IF 20 SCH   BB     16:47:26 23/ 25  06:47  480.327   0
+ 65 ERGLIS         402   IF 17 EMPR  BC   H 18:07:21 18/ 25  07:50  467.413   0
+ 66 ERGLIS         489   IF 20 EMPR  BLKB H 18:19:09 19/ 25  08:01  458.918   0
+ 67 Kazik          428   IF 19 SCH   BB     18:15:17 24/ 25  08:14  414.934   0
+-------------------------------------------------------------------------------
+No clockings were reported from Dessingue out of 25 entries.

@@ -1,0 +1,65 @@
+WinSpeed-1                      NCC - SCH - COMBINE              10/19/25-22:28
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: ASHTABULA OH YOUNG           Young Bird Race            Flown: 10/18/2025
+Release(C): 09:00  Birds: 71    Lofts: 7          Station: ASHTABULA OH 25 YOUN
+Weather (Rel) PRTLY CLOU, SOUTH 14, 48 degrees  (Arr) SUNNY, SOUTHEAST3, 61 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 BUTTON HIL/10   10   IF 25 SCH   BBWF H 15:41:23 321.798 00.00 1411.032  20
+  2 3 COUSINS L/9  342   IF 25 SCH   BB   H 16:03:13 329.111 12.42 1368.650  19
+  3 3 COUSINS LOF  341   IF 25 SCH   BBSP H 16:03:15  2/  9  12.44 1368.542  18
+  4 3 COUSINS LOF  347   IF 25 SCH   BB   H 16:03:15  3/  9  12.44 1368.542  17
+  5 EWA LOFT/24    309   AU 25 BML   BC   H 16:42:05 357.911 15.39 1363.225  16
+  6 EWA LOFT      1315   AU 25 UTK   BB   C 16:42:06  2/ 24  15.40 1363.176  15
+  7 BUTTON HILL L  248   IF 25 SCH   SIL  H 15:55:50  2/ 10  14.27 1362.000  14
+  8 BUTTON HILL L   36   IF 25 SCH   BB   H 15:55:51  3/ 10  14.28 1361.945  13
+--------------------------------- Above are 10 percent ------------------------
+  9 BUTTON HILL L  370   IF 25 SCH   BB   H 15:55:51  4/ 10  14.28 1361.945  12
+ 10 EWA LOFT       491   IF 25 LIN   BB   C 16:42:39  3/ 24  16.13 1361.556  11
+ 11 BUTTON HILL L  250   IF 25 SCH   BC   H 15:58:44  5/ 10  17.20 1352.567  10
+ 12 EWA LOFT         3   IF 25 NCC   BC   H 16:49:34  4/ 24  23.08 1341.500   9
+ 13 3 COUSINS LOF   51   IF 25 VLP   BBSP H 16:12:51  4/  9  22.20 1338.190   8
+ 14 EWA LOFT       251   IF 25 H     BB   C 16:50:52  5/ 24  24.26 1337.796   7
+ 15 EWA LOFT       185   IF 25 SCH   SIL  H 16:54:14  6/ 24  27.48 1328.299   6
+--------------------------------- Above are 20 percent ------------------------
+ 16 EWA LOFT      29012  AU 25 AA    BC   H 16:54:23  7/ 24  27.57 1327.879   5
+ 17 EWA LOFT       250   IF 25 H     BB   C 16:54:26  8/ 24  28.00 1327.739   4
+ 18 EWA LOFT        16   IF 25 SCH   BC   C 16:55:24  9/ 24  28.58 1325.039   3
+ 19 EWA LOFT        76   IF 25 SCH   DC   H 16:55:55 10/ 24  29.29 1323.601   2
+ 20 BUTTON HILL L  271   IF 25 SCH   DC   H 16:08:16  6/ 10  26.52 1322.458   1
+ 21 EWA LOFT       630   IF 25 PGC   BC   H 16:56:54 11/ 24  30.28 1320.872   0
+ 22 SHO-TIME/11     31   IF 25 SCHO  BC   H 17:00:48 360.678 30.55 1320.286   0
+ 23 SHO-TIME       262   IF 25 SCH   BC   H 17:00:51  2/ 11  30.58 1320.149   0
+ 24 3 COUSINS LOF  344   IF 25 SCH   BBWF H 16:27:12  5/  9  36.41 1295.249   0
+ 25 GEIGER BROS/4   31   AU 25 GEIR  BC   C 16:46:12 340.791 41.07 1286.554   0
+ 26 EWA LOFT       277   IF 25 SCH   DC   H 17:12:35 12/ 24  46.09 1278.817   0
+ 27 SHO-TIME       996   IF 25 LIN   BC   H 17:24:51  3/ 11  54.58 1257.391   0
+ 28 SHO-TIME        17   IF 25 SCH   BB   H 17:25:11  4/ 11  55.18 1256.561   0
+ 29 SHO-TIME       380   IF 25 SCH   BC   H 17:25:26  5/ 11  55.33 1255.939   0
+ 30 TOM SIT/10     617   AU 25 NCC   SLT  H 17:11:32 347.465 58.08 1244.144   0
+ 31 TOM SIT        649   AU 25 NCC   MLY  H 17:11:32  2/ 10  58.08 1244.144   0
+ 32 TOM SIT        664   AU 25 NCC   BB   C 17:11:37  3/ 10  58.13 1243.933   0
+ 33 EWA LOFT       418   IF 25 PGC   BB   C 17:27:40 13/ 24  01:01 1240.822   0
+ 34 GEIGER BROS L   17   AU 25 GEIR  BB   H 17:04:05  2/  4  59.00 1239.025   0
+ 35 TOM SIT        666   AU 25 NCC   BB   H 17:16:07  4/ 10  01:02 1232.650   0
+ 36 3 COUSINS LOF   58   IF 25 VLP   DC   H 16:55:26  6/  9  01:04 1218.332   0
+ 37 3 COUSINS LOF   45   IF 25 VLP   BB   H 17:11:55  7/  9  01:21 1177.507   0
+ 38 EWA LOFT       208   IF 25 SCH   DC   H 17:59:01 14/ 24  01:32 1168.654   0
+ 39 EWA LOFT       351   IF 25 SCH   DC   H 17:59:18 15/ 24  01:32 1168.040   0
+ 40 BUTTON HILL L   21   IF 25 SCH   SIL  H 17:16:34  7/ 10  01:35 1140.562   0
+ 41 BUTTON HILL L  272   IF 25 SCH   DC   H 17:16:36  8/ 10  01:35 1140.485   0
+ 42 SHO-TIME       994   IF 25 LIN   BB   H 18:40:50  6/ 11  02:10 1092.901   0
+ 43 SHO-TIME       275   IF 25 SCH   BC   H-08:08:45  7/ 11  05:18  825.748   0
+ 44 EWA LOFT       424   IF 25 LIN   BB   H-08:11:41 16/ 24  05:25  816.298   0
+ 45 EWA LOFT       122   AU 25 SHO   BC   H-08:23:06 17/ 24  05:36  804.398   0
+ 46 EWA LOFT       144   AU 25 MCKN  BB   C-08:46:56 18/ 24  06:00  780.639   0
+ 47 TOM SIT        633   AU 25 NCC   BB   H-08:29:33  5/ 10  05:56  774.540   0
+ 48 EWA LOFT      4529   IF 25 CC    DUNB H-09:33:07 19/ 24  06:46  738.379   0
+ 49 EWA LOFT        75   IF 25 SCH   BC   H-09:47:13 20/ 24  07:00  726.374   0
+ 50 EWA LOFT       354   IF 25 SCH   BB   H-10:17:09 21/ 24  07:30  702.139   0
+ 51 TOM SIT        607   AU 25 NCC         -10:36:01  6/ 10  08:02  667.606   0
+ 52 SHO-TIME       280   IF 25 SCH   DC   H-12:13:51  8/ 11  09:23  626.122   0
+-------------------------------------------------------------------------------
+No clockings were reported from RONS LOFT out of 3 entries.

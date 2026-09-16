@@ -1,0 +1,68 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/26/22-17:30
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: COLLINS                      Young Bird Race            Flown: 09/24/2022
+Release(A): 07:35  Birds: 98    Lofts: 10                      Station: COLLINS
+Weather (Rel) PTLY SNNY, SE 6MPH, 60 degrees  (Arr) PTLY SNNY, SE7, 68 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/15  219   IF 22 HALL  BB   H 12:23:03 245.492 00.00 1499.914  20
+  2 Hardluck Loft  421   IF 22 PGC   BBWF H 12:23:21  2/ 15  00.17 1498.388  19
+  3 Hardluck Loft  372   IF 22 SCH   BB   H 12:24:02  3/ 15  00.58 1494.828  18
+  4 Chesterlove/3  730   IF 22 SCH   BCWF   12:22:49 243.734 01.49 1490.372  17
+  5 Chesterlove    723   IF 22 SCH   BLBR   12:22:51  2/  3  01.51 1490.199  16
+  6 Hardluck Loft  484   IF 22 SCH   BLCH H 12:26:40  4/ 15  03.36 1481.358  15
+  7 Kazik/10       608   IF 22 SCH          12:31:31 248.240 05.14 1473.408  14
+  8 Hardluck Loft  258   AU 22 NCC   BCH  H 12:29:00  5/ 15  05.57 1469.543  13
+  9 Northcrest/16  302   IF 22 SCH   BC   H 12:37:45 252.770 06.09 1469.368  12
+ 10 S&J Mulinio/3  142   IF 22 EMP   BLCH H 13:01:56 270.177 09.55 1454.355  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 Button Hil/11 22012  AU 22 ARPU  BC   H 12:05:32 222.080 09.57 1444.706  10
+ 12 Button Hill L  209   IF 22 SCH   BB   H 12:05:35  2/ 11  10.00 1444.475   9
+ 13 Button Hill L  252   IF 22 SCH   BB   H 12:05:37  3/ 11  10.01 1444.315   8
+ 14 Hardluck Loft  366   IF 22 SCH   BLPD H 12:34:24  6/ 15  11.20 1443.079   7
+ 15 Hardluck Loft  489   IF 22 SCH   DCCK H 12:34:29  7/ 15  11.25 1442.678   6
+ 16 Rons Famil/26 5140   IF 22 SCH   BBPD H 12:27:46 239.290 12.00 1438.432   5
+ 17 Rons Family L 5350   IF 22 SCH   BBWF H 12:27:47  2/ 26  12.00 1438.383   4
+ 18 Rons Family L 5345   IF 22 SCH   BB   H 12:27:49  3/ 26  12.02 1438.219   3
+ 19 Rons Family L 5088   IF 22 SCH   TGRZ H 12:27:49  4/ 26  12.02 1438.194   2
+ 20 Rons Family L 5325   IF 22 SCH   BCWF H 12:28:12  5/ 26  12.25 1436.322   1
+--------------------------------- Above are 20 percent ------------------------
+ 21 Kazik          665   IF 22 SCH    BLK C 12:39:29  2/ 10  13.12 1434.858   0
+ 22 Rons Family L 5029   IF 22 SCH   BLCK H 12:29:28  6/ 26  13.41 1430.152   0
+ 23 Rons Family L 5360   IF 22 SCH   GRIZ H 12:29:30  7/ 26  13.43 1429.991   0
+ 24 Rons Family L  241   AU 22 NCC   BC   H 12:29:32  8/ 26  13.45 1429.869   0
+ 25 Northcrest Lo  326   IF 22 SCH   BB   H 12:47:26  2/ 16  15.50 1423.860   0
+ 26 Dessingue/5    273   IF 22 EMP   BBWF H 13:12:52 271.780 18.58 1415.696   0
+ 27 Northcrest Lo  316   IF 22 SCH        H 12:50:00  3/ 16  18.24 1412.244   0
+ 28 Northcrest Lo  325   IF 22 SCH   BB   H 12:50:47  4/ 16  19.11 1408.748   0
+ 29 Kazik          605   IF 22 SCH   SIL    12:48:28  3/ 10  22.11 1393.739   0
+ 30 Kazik          162   IF 22 NCC     BC C 12:48:34  4/ 10  22.17 1393.294   0
+ 31 Hardluck Loft  259   AU 22 NCC   BC   H 12:48:21  8/ 15  25.17 1378.836   0
+ 32 Hardluck Loft  161   IF 22 NCC   RED  H 12:48:24  9/ 15  25.20 1378.631   0
+ 33 Kazik          601   IF 22 SCH   BB   C 13:01:20  5/ 10  35.03 1338.787   0
+ 34 Chesterlove     45   F  22 SCH   BLBR C 12:56:34  3/  3  35.34 1333.954   0
+ 35 Rons Family L 5206   IF 22 SCH   GRIZ H 13:08:54  9/ 26  53.07 1261.265   0
+ 36 Dessingue      748   IF 22 SCH   BBWF H 13:57:28  2/  5  01:03 1250.653   0
+ 37 Button Hill L  234   AU 22 NCC   BB   H 12:48:39  4/ 11  53.03 1246.148   0
+ 38 Dessingue      202   IF 22 EMP   BBSP H 14:17:54  3/  5  01:24 1187.196   0
+ 39 3 COUSINS L/6  597   IF 22 NCC   BBSP H 13:21:02 232.239 01:13 1181.216   0
+ 40 Rons Family L   46   IF 22 SCH   BB   H 13:36:16 10/ 26  01:20 1165.697   0
+ 41 3 COUSINS LOF   79   IF 22 VLP   BC   H 13:33:46  2/  6  01:26 1139.293   0
+ 42 Northcrest Lo  322   IF 22 SCH   BB   H 14:12:33  5/ 16  01:40 1119.004   0
+ 43 Rons Family L    5   IF 22 SCH   WGRZ H 13:55:47 11/ 26  01:40 1105.977   0
+ 44 S&J Mulinio     19   IF 22 EMP   BLSP H 14:54:23  2/  3  02:02 1082.185   0
+ 45 Rons Family L  242   AU 22 NCC   SILV H 14:15:07 12/ 26  01:59 1052.543   0
+ 46 Kazik          603   IF 22 SCH          14:34:09  6/ 10  02:07 1042.330   0
+ 47 Rons Family L 5141   IF 22 SCH        H 14:30:52 13/ 26  02:15 1012.673   0
+ 48 Northcrest Lo  225   AU 22 NCC   BB   H 15:25:02  6/ 16  02:53  946.458   0
+ 49 Northcrest Lo 15481  AU 22 JEDD  BB   H 16:24:24  7/ 16  03:52  840.306   0
+ 50 Northcrest Lo 5722   IF 22 SCH   BB   H 17:19:11  8/ 16  04:47  761.524   0
+ 51 Northcrest Lo 5033   IF 22 SCH   BBWF H 17:39:50  9/ 16  05:08  735.526   0
+ 52 Northcrest Lo  335   IF 22 SCH   BB   H 17:45:53 10/ 16  05:14  728.234   0
+ 53 Kazik          183   IF 22 NCC   GRIZ C-09:51:55  7/ 10  10:55  461.394   0
+ 54 Dessingue      214   IF 22 EMP   DCSP H-11:21:58  4/  5  11:58  461.280   0
+ 55 Northcrest Lo  315   IF 22 SCH   BB   H-10:44:06 11/ 16  11:42  445.269   0
+ 56 Northcrest Lo  331   IF 22 SCH   BB   H-14:16:14 12/ 16  15:14  367.288   0
+-------------------------------------------------------------------------------
+No clockings were reported from MANGE MOOSE out of 3 entries.

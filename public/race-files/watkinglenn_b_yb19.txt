@@ -1,0 +1,124 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/01/19-17:51
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WATKINS GLENN B              Young Bird Race            Flown: 08/31/2019
+Release(B): 08:00  Birds: 198   Lofts: 12                Station: WATKINS GLENN
+Weather (Rel) SUNNY, NNW 5 MPH, 57 degrees  (Arr) SUNNY, NNW 5 MPH, 67 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 S&J Mulini/18   26   AU 19 SYR   BB   H 11:24:41 170.651 00.00 1467.287  20
+  2 S&J Mulinio     72   IF 19 SCH   BC   H 11:24:45  2/ 18  00.04 1466.761  19
+  3 S&J Mulinio   1280   IF 19 SCH   BPD  H 11:24:48  3/ 18  00.07 1466.403  18
+  4 MANGE MOOSE/6  510   IF 19 SCH   BB   H 11:08:28 155.362 02.06 1450.808  17
+  5 Hardluck L/10  567   IF 19 SCH   BC   C 11:00:13 147.925 02.47 1444.525  16
+  6 Chesterlov/12 1909   IF 19 SCH   BB   H 10:58:27 146.120 03.10 1441.134  15
+  7 KAZIK/21      1664   IF 19 SCH   CHSP H 11:04:18 150.781 03.26 1439.905  14
+  8 Sho-Time L/19  258   IF 19 SCH   BB   H 11:14:16 158.704 03.54 1437.754  13
+  9 Sho-Time Loft  598   IF 19 SCH   BC   H 11:14:16  2/ 19  03.54 1437.729  12
+ 10 Sho-Time Loft   28   IF 19 SCH   PEN  H 11:14:17  3/ 19  03.56 1437.581  11
+ 11 Sho-Time Loft  287   IF 19 SCH   RC   H 11:14:20  4/ 19  03.58 1437.322  10
+ 12 Sho-Time Loft  106   IF 19 SCH   DCWF H 11:14:20  5/ 19  03.58 1437.285   9
+ 13 Sho-Time Loft  114   IF 19 SCH   BC   H 11:14:20  6/ 19  03.58 1437.224   8
+ 14 Sho-Time Loft   31   IF 19 SCH   BC   H 11:14:22  7/ 19  04.00 1437.026   7
+ 15 Sho-Time Loft   32   IF 19 SCH   RC   H 11:14:36  8/ 19  04.14 1435.266   6
+ 16 Sho-Time Loft  108   IF 19 SCH   CHOC H 11:14:38  9/ 19  04.17 1434.996   5
+ 17 Sho-Time Loft   53   IF 19 SCH   SIL  H 11:14:43 10/ 19  04.21 1434.468   4
+ 18 ERGLIS/24      138   IF 19 EMPR  BB   H 11:24:47 166.526 05.03 1431.104   3
+ 19 ERGLIS         410   IF 19 SCH   BB   H 11:24:52  2/ 24  05.08 1430.522   2
+ 20 ERGLIS         409   IF 19 SCH   BB   H 11:24:55  3/ 24  05.11 1430.173   1
+--------------------------------- Above are 10 percent ------------------------
+ 21 S&J Mulinio     10   IF 19 VLP   BB   H 11:30:10  4/ 18  05.29 1428.938   0
+ 22 S&J Mulinio     71   IF 19 SCH   BC   H 11:30:14  5/ 18  05.33 1428.542   0
+ 23 S&J Mulinio     98   IF 19 SCH   BC   H 11:30:15  6/ 18  05.34 1428.440   0
+ 24 S&J Mulinio     57   IF 19 VPL   BBSP H 11:30:16  7/ 18  05.35 1428.259   0
+ 25 S&J Mulinio     81   IF 19 SCH   BC   H 11:30:20  8/ 18  05.39 1427.863   0
+ 26 Hardluck Loft  268   IF 19 SCH   BC   C 11:03:47  2/ 10  06.22 1416.454   0
+ 27 Hardluck Loft  541   IF 19 SCH   BC   H 11:03:48  3/ 10  06.22 1416.377   0
+ 28 KAZIK         1634   IF 19 SCH   BB   H 11:08:07  2/ 21  07.15 1410.691   0
+ 29 Szady/25        34   IF 19 SCH   BBWF H 11:10:32 152.721 07.21 1410.587   0
+ 30 Sho-Time Loft  519   IF 19 SCH   SISP H 11:18:26 11/ 19  08.05 1407.518   0
+ 31 S&J Mulinio     89   IF 19 SCH   BCSP H 11:33:31  9/ 18  08.50 1406.532   0
+ 32 Sho-Time Loft  113   IF 19 SCH   BC   H 11:18:40 12/ 19  08.18 1405.948   0
+ 33 Sho-Time Loft  520   IF 19 SCH   BB   H 11:18:41 13/ 19  08.19 1405.841   0
+ 34 S&J Mulinio    295   IF 19 SCH   BC   H 11:33:41 10/ 18  09.00 1405.391   0
+ 35 MANGE MOOSE    188   IF 19 SCH   BB   H 11:14:48  2/  6  08.27 1403.593   0
+ 36 KAZIK          459   IF 19 SCH   BB   H 11:10:57  3/ 21  10.05 1389.759   0
+ 37 KAZIK         1657   IF 19 SCH   BLK    11:11:03  4/ 21  10.11 1389.032   0
+ 38 Sho-Time Loft  597   IF 19 SCH   BB   H 11:21:14 14/ 19  10.52 1388.027   0
+ 39 KAZIK         1641   IF 19 SCH   BB     11:11:19  5/ 21  10.27 1387.095   0
+ 40 KAZIK         1661   IF 19 SCH   BLK  H 11:11:21  6/ 21  10.29 1386.854   0
+--------------------------------- Above are 20 percent ------------------------
+ 41 Sho-Time Loft  513   IF 19 SCH   BCWF H 11:21:25 15/ 19  11.03 1386.706   0
+ 42 KAZIK         1638   IF 19 SCH   SIL  H 11:11:25  7/ 21  10.33 1386.371   0
+ 43 Szady         1050   IF 19 SCH   BC   H 11:13:59  2/ 25  10.48 1385.573   0
+ 44 Szady         1311   IF 19 SCH   BC   H 11:14:02  3/ 25  10.51 1385.157   0
+ 45 Szady          404   IF 19 NCC   BB   H 11:14:05  4/ 25  10.54 1384.800   0
+ 46 Szady          491   IF 19 SCH   BC   H 11:14:13  5/ 25  11.02 1383.909   0
+ 47 ERGLIS        63522  IF 19 E     RC   H 11:31:55  4/ 24  12.11 1382.902   0
+ 48 KAZIK         1613   IF 19 SCH   BB     11:12:13  8/ 21  11.21 1380.601   0
+ 49 KAZIK          237   IF 19 SCH   BB   H 11:12:41  9/ 21  11.49 1377.257   0
+ 50 S&J Mulinio    532   IF 19 SCH   BCSP H 11:38:09 11/ 18  13.28 1376.682   0
+ 51 ERGLIS         136   IF 19 EMPR  BC   H 11:33:02  5/ 24  13.17 1375.708   0
+ 52 Hardluck Loft  267   IF 19 SCH   BC   H 11:10:30  4/ 10  13.04 1366.601   0
+ 53 Chesterlove   1905   IF 19 SCH   BB   H 11:08:18  2/ 12  13.01 1365.748   0
+ 54 Chesterlove   1758   IF 19 SCH   BB   H 11:08:20  3/ 12  13.03 1365.507   0
+ 55 Szady          499   IF 19 SCH   BB   H 11:16:52  6/ 25  13.41 1365.246   0
+ 56 Szady         1389   IF 19 SCH   SBB  H 11:16:56  7/ 25  13.45 1364.772   0
+ 57 Szady         1348   IF 19 SCH   BB   H 11:16:57  8/ 25  13.47 1364.611   0
+ 58 S&J Mulinio     46   IF 19 SCH   BB   H 11:40:57 12/ 18  16.16 1359.196   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/01/19-17:51
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WATKINS GLENN B              Young Bird Race            Flown: 08/31/2019
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Hardluck Loft   72   AU 19 NCC   BC   C 11:11:48  5/ 10  14.22 1357.339   0
+ 60 Hardluck Loft  226   IF 19 SCH   BC   C 11:11:52  6/ 10  14.26 1356.867   0
+ 61 Hardluck Loft  620   IF 19 SCH   BC   H 11:11:52  7/ 10  14.26 1356.797   0
+ 62 Hardluck Loft  621   IF 19 SCH   BC   C 11:12:00  8/ 10  14.34 1355.866   0
+ 63 Sho-Time Loft  515   IF 19 SCH   BBSP H 11:26:37 16/ 19  16.15 1351.786   0
+ 64 Chesterlove   1761   IF 19 SCH   BC   H 11:11:23  4/ 12  16.06 1343.745   0
+ 65 Chesterlove   1754   IF 19 SCH   BB   H 11:11:47  5/ 12  16.30 1340.942   0
+ 66 Chesterlove   1739   IF 19 SCH   DCWF H 11:12:12  6/ 12  16.55 1338.035   0
+ 67 MANGE MOOSE    210   IF 19 SCH   BB   H 11:24:28  3/  6  18.06 1337.304   0
+ 68 ERGLIS         414   IF 19 SCH   BCWF   11:39:45  6/ 24  20.00 1333.681   0
+ 69 Szady         1317   IF 19 SCH   BB   H 11:21:34  9/ 25  18.23 1333.403   0
+ 70 ERGLIS         107   IF 19 EMPR  BCWF   11:39:49  7/ 24  20.04 1333.277   0
+ 71 ERGLIS          29   IF 19 EMPR  INDB H 11:39:49  8/ 24  20.05 1333.226   0
+ 72 ERGLIS         123   IF 19 EMPR  BKWF H 11:39:49  9/ 24  20.05 1333.226   0
+ 73 ERGLIS         168   IF 19 SCH   BC   H 11:39:51 10/ 24  20.06 1333.074   0
+ 74 ERGLIS         118   IF 19 EMPR  BB   H 11:39:55 11/ 24  20.10 1332.670   0
+ 75 KAZIK          434   IF 19 SCH   GRIZ H 11:19:38 10/ 21  18.46 1329.310   0
+ 76 RONS LOFT/10   891   IF 19 SCH   BB     11:05:54 139.199 18.55 1317.859   0
+ 77 ERGLIS          59   IF 19 EMPR  BLK  H 11:44:41 12/ 24  24.57 1304.331   0
+ 78 ERGLIS         114   IF 19 EMPR  INDC H 11:44:43 13/ 24  24.58 1304.186   0
+ 79 ERGLIS          16   IF 19 EMPR  BB   H 11:44:48 14/ 24  25.03 1303.702   0
+ 80 Szady         1386   IF 19 SCH   BC   H 11:27:32 10/ 25  24.21 1295.069   0
+ 81 Szady           33   IF 19 SCH   BC   H 11:27:35 11/ 25  24.24 1294.747   0
+ 82 Szady         1354   IF 19 SCH   BBWF H 11:27:35 12/ 25  24.24 1294.747   0
+ 83 Szady           22   IF 19 NCC   BB   H 11:27:53 13/ 25  24.42 1292.879   0
+ 84 Szady         1373   IF 19 SCH   BB   H 11:28:20 14/ 25  25.09 1290.066   0
+ 85 S&J Mulinio    135   IF 19 SCH   GRIZ H 11:53:12 13/ 18  28.31 1287.840   0
+ 86 Chesterlove   1738   IF 19 SCH   BC   H 11:21:13  7/ 12  25.56 1278.077   0
+ 87 Szady         1349   IF 19 SCH   BC   H 11:30:42 15/ 25  27.31 1275.607   0
+ 88 ERGLIS          38   IF 19 EMPR  INWF H 11:53:44 15/ 24  34.00 1253.850   0
+ 89 ERGLIS         139   IF 19 EMPR  BB   H 11:53:47 16/ 24  34.02 1253.626   0
+ 90 ERGLIS          37   IF 19 EMPR  BLK  H 12:02:18 17/ 24  42.34 1209.530   0
+ 91 RONS LOFT     1035   IF 19 SCH   BLK    11:27:15  2/ 10  40.16 1182.099   0
+ 92 Szady           32   AU 19 SYR   BC   H 11:54:10 16/ 25  50.59 1147.821   0
+ 93 Szady          154   IF 19 HGB   BC   H 12:00:47 17/ 25  57.36 1116.280   0
+ 94 MANGE MOOSE    504   IF 19 SCH   BB   H 12:11:06  4/  6  01:04 1088.932   0
+ 95 Sho-Time Loft   79   IF 19 SCH   BC   H 12:21:32 17/ 19  01:11 1067.994   0
+ 96 Szady         1326   IF 19 SCH   BB   H 12:16:06 18/ 25  01:12 1049.485   0
+ 97 Szady           44   IF 19 SCH   BC   H 12:16:27 19/ 25  01:13 1048.046   0
+ 98 S&J Mulinio   1281   IF 19 SCH   BB   H 13:16:53 14/ 18  01:52  947.760   0
+ 99 Szady         1384   IF 19 SCH   BB   H 12:47:58 20/ 25  01:44  933.375   0
+100 Szady          716   IF 19 SCH   BB   H 13:44:34 21/ 25  02:41  780.050   0
+101 Szady         1383   IF 19 SCH   BC   H 13:48:30 22/ 25  02:45  771.235   0
+102 ERGLIS         148   IF 19 EMPR  RC   H 15:07:44 18/ 24  03:48  685.181   0
+103 ERGLIS         147   IF 19 EMPR  INDC H-09:37:17 19/ 24  12:16  313.024   0
+104 Szady         1342   IF 19 SCH   BB   H-09:02:02 23/ 25  11:57  298.304   0
+-------------------------------------------------------------------------------
+No clockings were reported from Thank God 4 Jimmy G out of 17 entries.
+No clockings were reported from DESSINGUE JR. out of 11 entries.
+No clockings were reported from Dessingue out of 25 entries.

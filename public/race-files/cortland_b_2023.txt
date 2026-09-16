@@ -1,0 +1,106 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/28/23-18:00
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CORTLAND B                   Young Bird Race            Flown: 08/21/2023
+Release(B): 09:30  Birds: 120   Lofts: 9                    Station: CORTLAND A
+Weather (Rel) PT CLOUDY, NW 5MPH, 55 degrees  (Arr) PTLY CLOUD, WNW, 68 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 HardLuck L/24 1552   IF 23 SCH   RED  H 11:54:34 106.709 00.00 1299.062  20
+  2 HardLuck Loft 3642   IF 23 SCH   SIL  H 11:54:48  2/ 24  00.14 1296.879  19
+  3 HardLuck Loft 1278   IF 23 SCH   RC   H 11:55:15  3/ 24  00.41 1292.906  18
+  4 HardLuck Loft 3632   IF 23 SCH   GRIZ H 11:55:17  4/ 24  00.43 1292.625  17
+  5 HardLuck Loft 3557   IF 23 SCH   SIL  H 11:55:22  5/ 24  00.48 1291.869  16
+  6 HardLuck Loft 3739   IF 23 SCH   RC   C 11:55:22  6/ 24  00.48 1291.824  15
+  7 HardLuck Loft 3633   IF 23 SCH   RED  C 11:55:23  7/ 24  00.49 1291.765  14
+  8 HardLuck Loft 1216   IF 23 PGC   SLTE H 11:55:25  8/ 24  00.51 1291.410  13
+  9 HardLuck Loft 3004   IF 23 SCH   GRIZ H 11:55:26  9/ 24  00.52 1291.247  12
+ 10 HardLuck Loft 3641   IF 23 SCH   SIL  H 11:55:29 10/ 24  00.54 1290.907  11
+ 11 HardLuck Loft 1282   IF 23 SCH   RC   H 11:55:30 11/ 24  00.56 1290.729  10
+ 12 HardLuck Loft 1280   IF 23 SCH   GRIZ H 11:55:30 12/ 24  00.56 1290.670   9
+--------------------------------- Above are 10 percent ------------------------
+ 13 HardLuck Loft 3001   IF 23 SCH   CHOC H 11:55:32 13/ 24  00.57 1290.463   8
+ 14 HardLuck Loft 3631   IF 23 SCH   RC   H 11:55:33 14/ 24  00.59 1290.197   7
+ 15 DESSINGUE /13 1918    IFSC 23    BB   H 12:30:22 132.185 01.17 1289.779   6
+ 16 TNT LOFT/13   3352   IF 23 SCH   BB   H 11:52:46 104.564 01.06 1288.986   5
+ 17 TNT LOFT      3351   IF 23 SCH   BB   H 11:52:51  2/ 13  01.11 1288.174   4
+ 18 S&J Mulinio/8  119   IF 23 EMP   BBSP H 12:29:04 130.152 02.44 1279.178   3
+ 19 HardLuck Loft 1288   IF 23 SCH   SIL  H 11:56:54 15/ 24  02.20 1278.429   2
+ 20 S&J Mulinio    740   IF 23 EMC   BC   H 12:29:18  2/  8  02.58 1277.454   1
+ 21 HardLuck Loft 1279   IF 23 SCH   BB   H 11:59:03 16/ 24  04.28 1260.003   0
+ 22 HardLuck Loft 3761   IF 23 SCH   BBSP H 11:59:07 17/ 24  04.33 1259.341   0
+ 23 Chesterlov/14 1236   IF 23 SCH   BCWF H 11:56:38 104.914 04.30 1259.095   0
+ 24 Chesterlove   1242   IF 23 SCH   BC   H 11:56:44  2/ 14  04.36 1258.237   0
+--------------------------------- Above are 20 percent ------------------------
+ 25 Button Hil/14 1033   IF 23 SCH   BC   H 11:25:46  82.691 03.45 1256.985   0
+ 26 Button Hill L 3656   IF 23 SCH   BC   H 11:25:47  2/ 14  03.45 1256.894   0
+ 27 Button Hill L 22761  AU 23 OOO   BC   H 11:25:47  3/ 14  03.45 1256.858   0
+ 28 Button Hill L    1   AU 23 NCC   ALM  H 11:25:49  4/ 14  03.47 1256.551   0
+ 29 Button Hill L  765   AU 23 NCC   GRIZ H 11:25:50  5/ 14  03.48 1256.334   0
+ 30 Button Hill L 3522   IF 23 SCH   BC   H 11:25:52  6/ 14  03.50 1255.918   0
+ 31 Button Hill L   28   AU 23 NCC   BB   H 11:25:53  7/ 14  03.51 1255.882   0
+ 32 Button Hill L 3628   IF 23 SCH   SILV H 11:25:53  8/ 14  03.51 1255.828   0
+ 33 Button Hill L  764   AU 23 NCC   BB   H 11:25:54  9/ 14  03.52 1255.665   0
+ 34 Button Hill L 3563   IF 23 SCH   BB   H 11:25:54 10/ 14  03.52 1255.575   0
+ 35 Button Hill L 3788   IF 23 SCH   BB   H 11:25:55 11/ 14  03.53 1255.467   0
+ 36 Button Hill L 3652   IF 23 SCH   ALM  H 11:26:16 12/ 14  04.14 1251.705   0
+ 37 TNT LOFT      3622   IF 23 SCH   RED  H 11:57:15  3/ 13  05.36 1249.643   0
+ 38 DESSINGUE JR. 1990    IFSC 23    BC   H 12:37:41  2/ 13  08.36 1239.512   0
+ 39 Chesterlove   1245   IF 23 SCH        H 11:58:58  3/ 14  06.50 1239.431   0
+ 40 HardLuck Loft 1287   IF 23 SCH   SIL  H 12:03:56 18/ 24  09.21 1220.045   0
+ 41 TNT LOFT      3720   IF 23 SCH   DC   H 12:02:06  4/ 13  10.27 1209.813   0
+ 42 TNT LOFT      3760   IF 23 SCH   BB   H 12:04:54  5/ 13  13.14 1188.023   0
+ 43 DESSINGUE JR. 1905    IFSC 23    SILV H 12:46:53  3/ 13  17.48 1181.614   0
+ 44 DESSINGUE JR. 1993    IFSC 23    BBWF   12:46:55  4/ 13  17.50 1181.394   0
+ 45 DESSINGUE JR. 1924    IFSC 23    BB   H 12:46:57  5/ 13  17.51 1181.224   0
+ 46 Dessingue/12  3751   IF 23 SCH   GRIZ H 12:46:58 132.185 17.53 1181.094   0
+ 47 Dessingue      132   AU 23 BML   BB   H 12:47:00  2/ 12  17.54 1180.924   0
+ 48 Dessingue     3736   IF 23 SCH   BB   H 12:47:00  3/ 12  17.55 1180.854   0
+ 49 Dessingue      120   AU 23 BML   BB   H 12:47:01  4/ 12  17.55 1180.824   0
+ 50 Dessingue     3770   IF 23 SCH   BC   H 12:47:02  5/ 12  17.57 1180.665   0
+ 51 Rons Loft/11  1439   IF 23 SCH   WHIT H 11:59:42 100.164 13.59 1177.596   0
+ 52 DESSINGUE JR. 1968    IFSC 23    BB   H 12:50:56  6/ 13  21.51 1157.760   0
+ 53 Dessingue      851   IF 23 SCH   BB   H 12:51:03  6/ 12  21.58 1157.088   0
+ 54 S&J Mulinio    104   IF 23 EMP   BC   H 12:48:24  3/  8  22.04 1154.531   0
+ 55 TNT LOFT      1452   IF 23 SCH   BC   H 12:09:24  6/ 13  17.45 1154.377   0
+ 56 Chesterlove   1265   IF 23 SCH   SPL  H 12:10:02  4/ 14  17.54 1153.715   0
+ 57 Northcrest/11   38   AU 23 NCC   BB   H 12:22:39 112.131 20.44 1142.994   0
+ 58 DESSINGUE JR. 1925    IFSC 23    BC   H 12:54:53  7/ 13  25.48 1135.422   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/28/23-18:00
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: CORTLAND B                   Young Bird Race            Flown: 08/21/2023
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 S&J Mulinio     58   AU 23 NCC   BC   H 12:55:34  4/  8  29.14 1114.273   0
+ 60 S&J Mulinio   3591   IF 23 SCH   RED  H 12:55:36  5/  8  29.16 1114.093   0
+ 61 Dessingue       45   AU 23 NCC   BC   H 13:13:44  7/ 12  44.38 1039.836   0
+ 62 DESSINGUE JR. 1912    IFSC 23    GRIZ H 13:13:54  8/ 13  44.49 1038.993   0
+ 63 DESSINGUE JR. 1955    IFSC 23    BB   H 13:16:23  9/ 13  47.17 1027.657   0
+ 64 DESSINGUE JR. 1959    IFSC 23    BB   H 13:16:29 10/ 13  47.24 1027.165   0
+ 65 Chesterlove   1235   IF 23 SCH   WHIT H 12:33:32  5/ 14  41.24 1005.964   0
+ 66 Chesterlove   1267   IF 23 SCH   BCWF H 12:33:33  6/ 14  41.25 1005.873   0
+ 67 Chesterlove   1252   IF 23 SCH   BB   H 12:33:39  7/ 14  41.31 1005.325   0
+ 68 Chesterlove   1269   IF 23 SCH   GRIZ H 12:42:27  8/ 14  50.19  959.360   0
+ 69 Dessingue     3574   IF 23 SCH   BLCK H 13:32:49  8/ 12  01:03  958.094   0
+ 70 S&J Mulinio   1103   AU 23 UTK   BB   H 13:41:30  6/  8  01:15  910.796   0
+ 71 DESSINGUE JR. 1997    IFSC 23    SILV H 13:47:58 11/ 13  01:18  901.810   0
+ 72 Dessingue      131   AU 23 BML   BC   H 13:48:22  9/ 12  01:19  900.414   0
+ 73 Northcrest Lo 1054   IF 23 SCH   BB   H 13:15:05  2/ 11  01:13  876.773   0
+ 74 Northcrest Lo 3606   IF 23 SCH   BC   H 13:15:45  3/ 11  01:13  874.164   0
+ 75 Northcrest Lo 3778   IF 23 SCH   BB   H 13:20:14  4/ 11  01:18  857.167   0
+ 76 Northcrest Lo   39   AU 23 NCC   BBWF H 13:20:28  5/ 11  01:18  856.275   0
+ 77 HardLuck Loft 1289   IF 23 SCH   GRIZ H 13:35:38 19/ 24  01:41  764.580   0
+ 78 HardLuck Loft 1291   IF 23 SCH   GRIZ H 13:35:42 20/ 24  01:41  764.362   0
+ 79 HardLuck Loft 1491   IF 23 SCH   BBWF H 13:35:43 21/ 24  01:41  764.315   0
+ 80 HardLuck Loft 3561   IF 23 SCH   GRIZ H 13:35:56 22/ 24  01:41  763.606   0
+ 81 Northcrest Lo 3599   IF 23 SCH   BCWF H 14:33:34  6/ 11  02:31  650.084   0
+ 82 S&J Mulinio    723   IF 23 EMC   BB   H 15:22:24  7/  8  02:56  649.998   0
+ 83 Rons Loft     1135   IF 23 SCH   SILV H 14:43:23  2/ 11  02:57  562.508   0
+ 84 HardLuck Loft 3593   IF 23 SCH   GRIZ H 15:49:48 23/ 24  03:55  494.471   0
+ 85 Northcrest Lo 3777   IF 23 SCH   BBWF H 17:19:18  7/ 11  05:17  420.512   0
+ 86 Dessingue     3775   IF 23 SCH   BWF  H 18:58:19 10/ 12  06:29  409.351   0
+ 87 Rons Loft     1430   IF 23 SCH   WHIT H 16:41:08  3/ 11  04:55  408.884   0
+ 88 Northcrest Lo 3687   IF 23 SCH   BCWF H 17:37:30  8/ 11  05:35  404.814   0
+ 89 Dessingue      111   AU 23 BML   BB   H-07:51:19 11/ 12  09:57  299.677   0
+ 90 DESSINGUE JR. 1913    IFSC 23    BC   H=08:34:29 12/ 13  25:15  137.295   0

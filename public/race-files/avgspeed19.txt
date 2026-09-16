@@ -1,0 +1,155 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          10/14/19-21:03
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 14 Lofts Competing.  There are 12 races that meet the criteria
+ 
+ 1. Hardluck Loft        Average speed:  1270.335 YPM         ToWin:  00:00:00
+    12 races.            Total distance: 2129.478 Miles  Total time:  49:10:19
+    -  582   IF 19 SCH   08/17/2019 CORTLAND A         105.354 MI  1090.812 YPM
+    -   70   AU 19 NCC   08/17/2019 CORTLAND B         105.354 MI  1157.689 YPM
+    - 54367  AU 19 ARPU  08/24/2019 ITHACA             126.396 MI  1244.670 YPM
+    -  567   IF 19 SCH   08/24/2019 ITHACA B           126.396 MI  1236.778 YPM
+    -  243   IF 19 SCH   08/31/2019 WATKINS GLENN A    147.925 MI  1256.673 YPM
+    -  567   IF 19 SCH   08/31/2019 WATKINS GLENN B    147.925 MI  1444.525 YPM
+    -   43   AU 19 NCC   09/07/2019 PENN YANN          149.644 MI  1286.995 YPM
+    -  243   IF 19 SCH   09/15/2019 DANSVILLE          183.446 MI  1425.241 YPM
+    -  309   IF 19 SCH   09/22/2019 OLEAN              226.655 MI  1414.333 YPM
+    -   45   AU 19 NCC   09/29/2019 SPRINGVILLE        233.434 MI  1045.183 YPM
+    -   45   AU 19 NCC   10/05/2019 WESTFIELD          280.548 MI  1300.545 YPM
+    -  267   IF 19 SCH   10/13/2019 NE PENN            296.401 MI  1343.845 YPM
+ 
+ 2. KAZIK                Average speed:  1266.960 YPM         ToWin:  00:07:59
+    12 races.            Total distance: 2163.262 Miles  Total time:  50:05:06
+    -  421   IF 19 SCH   08/17/2019 CORTLAND A         108.187 MI   881.456 YPM
+    -  403   IF 19 SCH   08/17/2019 CORTLAND B         108.187 MI  1161.504 YPM
+    - 1664   IF 19 SCH   08/24/2019 ITHACA             129.256 MI  1236.245 YPM
+    -  459   IF 19 SCH   08/24/2019 ITHACA B           129.256 MI  1224.929 YPM
+    -  428   IF 19 SCH   08/31/2019 WATKINS GLENN A    150.781 MI  1262.486 YPM
+    - 1664   IF 19 SCH   08/31/2019 WATKINS GLENN B    150.781 MI  1439.905 YPM
+    - 1635   IF 19 SCH   09/07/2019 PENN YANN          152.415 MI  1293.191 YPM
+    -  240   IF 19 SCH   09/15/2019 DANSVILLE          186.215 MI  1400.096 YPM
+    - 1626   IF 19 SCH   09/22/2019 OLEAN              229.500 MI  1362.904 YPM
+    - 1628   IF 19 SCH   09/29/2019 SPRINGVILLE        236.188 MI  1223.099 YPM
+    - 1657   IF 19 SCH   10/05/2019 WESTFIELD          283.313 MI  1279.637 YPM
+    - 1613   IF 19 SCH   10/13/2019 NE PENN            299.183 MI  1338.152 YPM
+ 
+ 3. Chesterlove          Average speed:  1244.710 YPM         ToWin:  01:00:07
+    12 races.            Total distance: 2108.027 Miles  Total time:  49:40:43
+    -  173   IF 19 SCH   08/17/2019 CORTLAND A         103.558 MI  1087.593 YPM
+    - 1742   IF 19 SCH   08/17/2019 CORTLAND B         103.558 MI  1157.958 YPM
+    - 1731   IF 19 SCH   08/24/2019 ITHACA             124.589 MI  1223.300 YPM
+    - 1751   IF 19 SCH   08/24/2019 ITHACA B           124.589 MI  1240.369 YPM
+    - 1773   IF 19 SCH   08/31/2019 WATKINS GLENN A    146.120 MI  1253.165 YPM
+    - 1909   IF 19 SCH   08/31/2019 WATKINS GLENN B    146.120 MI  1441.134 YPM
+    - 1747   IF 19 SCH   09/07/2019 PENN YANN          147.877 MI  1283.452 YPM
+    -  174   IF 19 SCH   09/15/2019 DANSVILLE          181.679 MI  1429.389 YPM
+    -  388   IF 19 SCH   09/22/2019 OLEAN              224.854 MI  1365.728 YPM
+    - 1738   IF 19 SCH   09/29/2019 SPRINGVILLE        231.675 MI  1048.196 YPM
+    - 1907   IF 19 SCH   10/05/2019 WESTFIELD          278.782 MI  1214.996 YPM
+    - 1746   IF 19 SCH   10/13/2019 NE PENN            294.627 MI  1274.221 YPM
+ 
+ -- Sho-Time Loft        Average speed:  1268.839 YPM
+    11 races.            Total distance: 2027.159 Miles  Total time:  46:51:52
+    - 14156  AU 19 ARPU  08/17/2019 CORTLAND A         117.650 MI   913.113 YPM
+    - 1337   IF 19 SCH   08/17/2019 CORTLAND B         117.650 MI   996.264 YPM
+    -  223   IF 19 SCH   08/24/2019 ITHACA             137.208 MI  1253.866 YPM
+    -   38   IF 19 SCH   08/24/2019 ITHACA B           137.208 MI  1275.555 YPM
+    - 1360   IF 19 SCH   08/31/2019 WATKINS GLENN A    158.704 MI  1272.797 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    -  258   IF 19 SCH   08/31/2019 WATKINS GLENN B    158.704 MI  1437.754 YPM
+    - 1360   IF 19 SCH   09/07/2019 PENN YANN          163.160 MI  1288.728 YPM
+    -   27   IF 19 SCH   09/15/2019 DANSVILLE          196.774 MI  1446.122 YPM
+    -   27   IF 19 SCH   09/22/2019 OLEAN              237.468 MI  1343.940 YPM
+    - 14150  AU 19 ARPU  10/05/2019 WESTFIELD          293.610 MI  1260.688 YPM
+    -   79   IF 19 SCH   10/13/2019 NE PENN            309.023 MI  1365.083 YPM
+ 
+ -- Szady                Average speed:  1281.846 YPM
+    10 races.            Total distance: 1976.509 Miles  Total time:  45:13:47
+    - 1366   IF 19 SCH   08/24/2019 ITHACA             131.174 MI  1261.704 YPM
+    -  584   IF 19 SCH   08/24/2019 ITHACA B           131.174 MI  1309.469 YPM
+    -  112   IF 19 SCH   08/31/2019 WATKINS GLENN A    152.721 MI  1273.232 YPM
+    -   34   IF 19 SCH   08/31/2019 WATKINS GLENN B    152.721 MI  1410.587 YPM
+    - 1347   IF 19 SCH   09/07/2019 PENN YANN          156.563 MI  1307.029 YPM
+    -   44   IF 19 SCH   09/15/2019 DANSVILLE          190.254 MI  1438.760 YPM
+    - 1349   IF 19 SCH   09/22/2019 OLEAN              231.565 MI  1294.988 YPM
+    - 1317   IF 19 SCH   09/29/2019 SPRINGVILLE        240.399 MI  1037.687 YPM
+    - 1348   IF 19 SCH   10/05/2019 WESTFIELD          287.209 MI  1272.301 YPM
+    - 1334   IF 19 SCH   10/13/2019 NE PENN            302.729 MI  1367.800 YPM
+ 
+ -- RONS LOFT            Average speed:  1221.865 YPM
+     9 races.            Total distance: 1615.431 Miles  Total time:  38:46:54
+    -  740   IF 19 SCH   08/24/2019 ITHACA             117.667 MI  1197.767 YPM
+    - 1035   IF 19 SCH   08/24/2019 ITHACA B           117.667 MI  1212.612 YPM
+    - 2250   AU 19 FOYS  08/31/2019 WATKINS GLENN A    139.199 MI  1112.158 YPM
+    -  891   IF 19 SCH   08/31/2019 WATKINS GLENN B    139.199 MI  1317.859 YPM
+    -  740   IF 19 SCH   09/07/2019 PENN YANN          143.396 MI  1266.001 YPM
+    - 2243   AU 19 FOYS  09/15/2019 DANSVILLE          177.025 MI  1391.018 YPM
+    - 2238   AU 19 FOYS  09/22/2019 OLEAN              218.024 MI  1043.811 YPM
+    - 2238   AU 19 FOYS  10/05/2019 WESTFIELD          273.899 MI  1248.540 YPM
+    -  891   IF 19 SCH   10/13/2019 NE PENN            289.354 MI  1273.213 YPM
+ 
+ -- ERGLIS               Average speed:  1196.035 YPM
+     7 races.            Total distance: 1325.002 Miles  Total time:  32:29:47
+    -   14   IF 19 EMPR  08/24/2019 ITHACA             144.955 MI  1216.596 YPM
+    -  107   IF 19 EMPR  08/24/2019 ITHACA B           144.955 MI  1199.530 YPM
+    -  146   IF 19 EMPR  08/31/2019 WATKINS GLENN A    166.526 MI  1222.948 YPM
+    -  138   IF 19 EMPR  08/31/2019 WATKINS GLENN B    166.526 MI  1431.104 YPM
+    -   60   IF 19 EMPR  09/15/2019 DANSVILLE          203.272 MI  1390.098 YPM
+    -    6   IF 19 EMPR  09/22/2019 OLEAN              245.395 MI  1310.028 YPM
+    -  410   IF 19 SCH   09/29/2019 SPRINGVILLE        253.373 MI   899.256 YPM
+ 
+ -- Thank God 4 Jimmy G  Average speed:  1071.117 YPM
+     7 races.            Total distance: 1262.566 Miles  Total time:  34:34:35
+    -  799   IF 19 SCH   08/17/2019 CORTLAND A         118.953 MI   826.957 YPM
+    -   93   AU 19 EWA   08/17/2019 CORTLAND B         118.953 MI   991.435 YPM
+    - 1350   IF 19 SCH   08/24/2019 ITHACA             136.142 MI  1063.747 YPM
+    -  798   IF 19 SCH   08/24/2019 ITHACA B           136.142 MI  1080.375 YPM
+    - 1063   IF 19 SCH   09/15/2019 DANSVILLE          197.410 MI  1282.330 YPM
+    -  625   IF 19 SCH   09/29/2019 SPRINGVILLE        247.179 MI  1054.971 YPM
+    -  796   IF 19 SCH   10/13/2019 NE PENN            307.787 MI  1128.789 YPM
+ 
+ -- MANGE MOOSE          Average speed:  1263.768 YPM
+     5 races.            Total distance:  769.681 Miles  Total time:  17:51:54
+    -  187   IF 19 SCH   08/24/2019 ITHACA             133.802 MI  1177.303 YPM
+    -  350   IF 19 SCH   08/24/2019 ITHACA B           133.802 MI  1256.649 YPM
+    -  109   IF 19 SCH   08/31/2019 WATKINS GLENN A    155.362 MI  1260.094 YPM
+    -  510   IF 19 SCH   08/31/2019 WATKINS GLENN B    155.362 MI  1450.808 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 3
+
+    -  209   IF 19 SCH   09/15/2019 DANSVILLE          191.353 MI  1207.050 YPM
+ 
+ -- LaDuke & Son         Average speed:  1203.016 YPM
+     5 races.            Total distance: 1052.770 Miles  Total time:  25:40:11
+    -   29   AU 19 NCC   08/31/2019 WATKINS GLENN A    168.521 MI  1244.378 YPM
+    -  145   IF 19 SCH   09/07/2019 PENN YANN          173.244 MI  1282.986 YPM
+    -  356   IF 19 SCH   09/15/2019 DANSVILLE          206.826 MI  1430.120 YPM
+    -  352   IF 19 SCH   09/22/2019 OLEAN              247.216 MI  1135.786 YPM
+    -  352   IF 19 SCH   09/29/2019 SPRINGVILLE        256.963 MI  1060.214 YPM
+ 
+ -- S&J Mulinio          Average speed:  1198.989 YPM
+     5 races.            Total distance: 1060.371 Miles  Total time:  25:56:31
+    -   26   AU 19 SYR   08/31/2019 WATKINS GLENN B    170.651 MI  1467.287 YPM
+    -   71   IF 19 SCH   09/07/2019 PENN YANN          174.203 MI  1302.921 YPM
+    -   98   IF 19 SCH   09/15/2019 DANSVILLE          207.939 MI  1376.582 YPM
+    -   81   IF 19 SCH   09/22/2019 OLEAN              249.505 MI  1100.343 YPM
+    -   57   IF 19 VPL   09/29/2019 SPRINGVILLE        258.072 MI  1005.836 YPM
+ 
+ -- Dessingue            Average speed:  1205.762 YPM
+     3 races.            Total distance:  686.900 Miles  Total time:  16:42:38
+    - 1438   IF 19 SCH   09/07/2019 PENN YANN          175.804 MI  1284.541 YPM
+    -  757   IF 19 SVN   09/22/2019 OLEAN              251.414 MI  1324.684 YPM
+    - 1241   IF 19 SCH   09/29/2019 SPRINGVILLE        259.682 MI  1068.525 YPM
+ 
+ -- DESSINGUE JR.        Average speed:  1137.418 YPM
+     2 races.            Total distance:  511.219 Miles  Total time:  13:11:03
+    -  742   IF 19 SCH   09/22/2019 OLEAN              251.477 MI  1304.640 YPM
+    - 1421   IF 19 SCH   09/29/2019 SPRINGVILLE        259.742 MI  1011.851 YPM
+ 
+ -- Schillinger loft     Average speed:   539.245 YPM
+     1 races.            Total distance:  144.694 Miles  Total time:   7:52:15
+    -  220   IF 19 EMP   08/24/2019 ITHACA B           144.694 MI   539.245 YPM

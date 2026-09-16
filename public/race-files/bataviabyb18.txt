@@ -1,0 +1,68 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/04/18-19:53
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: BATAVIA B                    Young Bird Race            Flown: 09/01/2018
+Release(B): 07:45  Birds: 100   Lofts: 9                       Station: BATAVIA
+Weather (Rel) SUNNY, SSE 7 MPH, 65 degrees  (Arr) SUNNY, SSE 8 MPG, 75 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 MANGE MOOSE/6 1777   IF 18 SCH   BBWF H 13:39:38 212.993 00.00 1057.005  20
+  2 KAZIK/25       301   AU 18 UTK   BC     13:34:07 207.317 03.55 1045.146  19
+  3 KAZIK         1703   IF 18 SCH   BC     13:34:13  2/ 25  04.01 1044.847  18
+  4 KAZIK          854   IF 18 SCH   BB     13:36:22  3/ 25  06.10 1038.454  17
+  5 KAZIK           15   AU 18 UTK   BB     13:36:26  4/ 25  06.14 1038.257  16
+  6 Hardluck Lo/9 1087   IF 18 SCH   BB   H 13:32:28 204.721 06.36 1036.927  15
+  7 Creekside l/7   16   IF 18 CMC   BB     13:46:26 212.305 07.55 1033.822  14
+  8 KAZIK         1502   IF 18 CMC   BB     13:38:42  5/ 25  08.30 1031.603  13
+  9 ERGLIS/17      123   IF 18 EMPR  ANDA H 14:10:24 225.586 09.48 1030.127  12
+ 10 Chesterlove/6  258   IF 18 SCH          13:40:18 203.046 17.12 1005.801  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 Creekside lof 1758   IF 18 SCH   WHGR   13:59:14  2/  7  20.43  998.462  10
+ 12 Creekside lof 1883   IF 18 SCH   BB     13:59:17  3/  7  20.46  998.328   9
+ 13 TAll Tree l/5 1909   IF 18 SCH   SIL    14:04:25 214.110 22.55  993.139   8
+ 14 KAZIK         1761   IF 18 SCH   BB     13:52:55  6/ 25  22.43  991.741   7
+ 15 KAZIK         1354   IF 18 SCH   BC     13:52:58  7/ 25  22.46  991.606   6
+ 16 KAZIK          616   IF 18 SCH   BB     13:53:55  8/ 25  23.43  989.053   5
+ 17 Hardluck Loft 1765   IF 18 SCH   BB   H 13:51:20  2/  9  25.27  983.535   4
+ 18 Chesterlove    250   IF 18 SCH          13:50:52  2/  6  27.46  976.752   3
+ 19 Szady/21      1526   IF 18 SCH   BB   H 14:10:58 213.845 29.54  975.084   2
+ 20 TAll Tree lof 1020   IF 18 SCH   BC     14:12:46  2/  5  31.15  971.779   1
+--------------------------------- Above are 20 percent ------------------------
+ 21 TAll Tree lof 1015   IF 18 SCH   BB     14:14:33  3/  5  33.02  967.330   0
+ 22 Chesterlove    545   IF 18 SCH          14:00:44  3/  6  37.38  951.103   0
+ 23 Szady         1547   IF 18 SCH   BB   H 14:22:55  2/ 21  41.51  945.837   0
+ 24 ERGLIS         244   IF 18 EMPR  BC   H 14:51:20  2/ 17  50.43  931.248   0
+ 25 ERGLIS         218   IF 18 EMPR  INDB H 15:15:21  3/ 17  01:14  881.571   0
+ 26 ERGLIS         219   IF 18 EMPR  INDB H 15:17:02  4/ 17  01:16  878.304   0
+ 27 Sho-Time Lo/4 1664   IF 18 SCH   BB   H 16:14:21 220.943 02:21  763.441   0
+ 28 KAZIK          784   IF 18 NCC   SIL    15:59:40  9/ 25  02:29  737.624   0
+ 29 KAZIK         1716   IF 18 SCH   DC     15:59:44 10/ 25  02:29  737.525   0
+ 30 KAZIK          604   IF 18 SCH   SIL    16:11:15 11/ 25  02:41  720.747   0
+ 31 KAZIK          602   IF 18 SCH   BB     16:28:43 12/ 25  02:58  696.709   0
+ 32 MANGE MOOSE   1840   IF 18 SCH   BB   H 17:33:00  2/  6  03:53  637.523   0
+ 33 KAZIK          867   IF 18 SCH   BC     17:26:28 13/ 25  03:56  627.513   0
+ 34 Creekside lof  336   IF 18 EMP   SSP    17:43:22  4/  7  04:04  624.463   0
+ 35 Sho-Time Loft 1616   IF 18 SCH   BB   H 18:59:59  2/  4  05:07  576.096   0
+ 36 ERGLIS          26   IF 18 NHF   OPLC H 19:20:13  5/ 17  05:19  571.072   0
+ 37 ERGLIS          30   IF 18 NHF   INDC H 19:20:14  6/ 17  05:19  571.065   0
+ 38 KAZIK          145   AU 18 NCC   BB    -06:13:56 14/ 25  06:44  486.547   0
+ 39 ERGLIS         220   IF 18 EMPR  BC   H-07:40:31  7/ 17  07:40  474.617   0
+ 40 ERGLIS          20   IF 18 NHF   INDC H-07:47:13  8/ 17  07:47  470.844   0
+ 41 ERGLIS          21   IF 18 NHF   REDC H-09:56:43  9/ 17  09:57  408.159   0
+ 42 ERGLIS         106   IF 18 EMPR  ANDA H-09:56:49 10/ 17  09:57  408.117   0
+ 43 Szady         1541   IF 18 SCH   BCWF H-10:45:46  3/ 21  11:05  368.342   0
+ 44 KAZIK         1303   IF 18 SCH   GRIZ  -10:15:09 15/ 25  10:45  368.136   0
+ 45 KAZIK         1961   IF 18 SCH   SIL   -10:30:27 16/ 25  11:01  362.540   0
+ 46 Szady         1675   IF 18 SCH   CHOC H-11:34:48  4/ 21  11:54  351.478   0
+ 47 Szady         1552   IF 18 SCH   BB   H-12:15:00  5/ 21  12:34  338.760   0
+ 48 ERGLIS          19   IF 18 NHF   INDC H-13:19:38 11/ 17  13:20  337.712   0
+ 49 ERGLIS         217   IF 18 EMPR  BLK  H-14:29:52 12/ 17  14:30  318.675   0
+ 50 MANGE MOOSE   1846   IF 18 SCH   BC   H-14:30:49  3/  6  14:52  300.656   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/04/18-19:53
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: BATAVIA B                    Young Bird Race            Flown: 09/01/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 MANGE MOOSE    368   IF 18 SCH   BC   H-15:11:08  4/  6  15:32  291.239   0
+ 52 KAZIK         1715   IF 18 SCH   DC    -16:20:29 17/ 25  16:51  268.988   0

@@ -1,0 +1,105 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/15/24-13:15
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DUNDEE NY                    Young Bird Race            Flown: 09/14/2024
+Release(A): 09:00  Birds: 123   Lofts: 8                        Station: DUNDEE
+Weather (Rel) CLEAR, S 7 MPH, 62 degrees  (Arr) CLEAR, ESE, 82 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Hardluck L/16  562   IF 24 SCH   GRIZ C 12:37:46 147.113 00.00 1188.959  20
+  2 Hardluck Loft  415   IF 24 SCH   BC   H 12:37:46  2/ 16  00.00 1188.904  19
+  3 Chesterlov/14  736   IF 24 SCH   BB   H 12:36:25 145.325 01.18 1181.757  18
+  4 Hardluck Loft  444   IF 24 SCH   BB   H 12:40:24  3/ 16  02.38 1174.718  17
+  5 Button Hil/24  775   IF 24 SCH   DC   H 12:32:50 123.215 30.27 1018.844  16
+  6 Button Hill L  784   IF 24 SCH   GRIZ H 12:37:00  2/ 24  34.36  999.328  15
+  7 Button Hill L   28   AU 24 NCC   BCWF H 12:38:23  3/ 24  35.59  992.983  14
+  8 NORTHCREST/23  526   IF 24 SCH   BCWF H 13:39:27 152.685 53.26  961.603  13
+  9 NORTHCREST LO  548   IF 24 SCH   BB   H 13:39:34  2/ 23  53.33  961.201  12
+ 10 NORTHCREST LO   19   IF 24 SCH   BB   H 13:40:16  3/ 23  54.15  958.789  11
+ 11 Dessingue/18    56   IF 24 SCH   BCK  h 14:18:04 172.674 01:02  955.434  10
+ 12 Dessingue      318   IF 24 SCH   BCK  h 14:18:05  2/ 18  01:02  955.409   9
+ 13 Dessingue      317   IF 24 SCH   CKWF h 14:18:10  3/ 18  01:02  955.174   8
+--------------------------------- Above are 10 percent ------------------------
+ 14 DESSINGUE /17  692   IF 24 SCH          14:19:15 172.735 01:03  952.241   7
+ 15 Dessingue       66   AU 24 NCC   BBWF h 14:19:17  4/ 18  01:03  951.833   6
+ 16 Button Hill L   75   IF 24 SCH   BBWF H 12:48:47  4/ 24  46.24  947.825   5
+ 17 Button Hill L   52   AU 24 NCC   SISP H 12:48:50  5/ 24  46.26  947.652   4
+ 18 DESSINGUE JR.  674   IF 24 SCH          14:22:48  2/ 17  01:07  941.759   3
+ 19 DESSINGUE JR.  608   IF 24 SCH          14:23:10  3/ 17  01:07  940.729   2
+ 20 Dessingue      423   IF 24 SCH   BCK  h 14:23:05  5/ 18  01:07  940.604   1
+ 21 Dessingue        3   IF 24 SCH   BCK  h 14:23:08  6/ 18  01:07  940.464   0
+ 22 Chesterlove    728   IF 24 SCH   DC   H 13:32:11  2/ 14  57.04  939.662   0
+ 23 Sho-Time L/10   41   IF 24 SCHO  BBSP H 14:05:49 162.817 01:04  936.988   0
+ 24 Chesterlove    733   IF 24 SCH   BB   H 13:35:44  3/ 14  01:00  927.531   0
+ 25 Chesterlove    720   IF 24 SCH   BC   H 13:36:16  4/ 14  01:01  925.769   0
+--------------------------------- Above are 20 percent ------------------------
+ 26 Chesterlove    721   IF 24 SCH   BC   H 13:36:26  5/ 14  01:01  925.183   0
+ 27 Hardluck Loft  291   IF 24 SCH   GRIZ C 13:40:48  4/ 16  01:03  922.056   0
+ 28 Hardluck Loft   87   IF 24 SCH   BB   C 13:40:53  5/ 16  01:03  921.777   0
+ 29 Chesterlove    217   IF 24 SCH   BC   H 13:38:12  6/ 14  01:03  919.358   0
+ 30 Button Hill L   29   AU 24 NCC   BB   H 12:57:10  6/ 24  54.46  914.374   0
+ 31 Button Hill L   54   AU 24 NCC   ALMD H 13:00:29  7/ 24  58.06  901.720   0
+ 32 Hardluck Loft   59   IF 24 SCH   BB   C 13:47:44  6/ 16  01:09  899.834   0
+ 33 Button Hill L  417   IF 24 SCH   BB   H 13:01:05  8/ 24  58.41  899.495   0
+ 34 Button Hill L  307   IF 24 SCH   SIL  H 13:01:27  9/ 24  59.03  898.153   0
+ 35 Button Hill L   45   AU 24 NCC   BB   H 13:01:27 10/ 24  59.03  898.122   0
+ 36 Hardluck Loft  449   IF 24 SCH   SIL  H 13:50:18  7/ 16  01:12  891.898   0
+ 37 NORTHCREST LO  520   IF 24 SCH   BB   H 14:04:33  4/ 23  01:18  882.352   0
+ 38 NORTHCREST LO  142   IF 24 SCH   BB   H 14:04:33  5/ 23  01:18  882.343   0
+ 39 NORTHCREST LO  506   IF 24 SCH   RC   H 14:10:53  6/ 23  01:24  864.377   0
+ 40 Hardluck Loft   65   AU 24 PJ    BB   H 14:05:02  8/ 16  01:27  848.791   0
+ 41 Hardluck Loft  563   IF 24 SCH   BB   C 14:05:07  9/ 16  01:27  848.555   0
+ 42 Dessingue      167   IF 24 SCH   GRIZ h 15:00:47  7/ 18  01:45  842.339   0
+ 43 NORTHCREST LO  152   IF 24 SCH   SIL  H 14:26:25  7/ 23  01:40  823.241   0
+ 44 Button Hill L  776   IF 24 SCH   DC   H 13:27:00 11/ 24  01:24  812.181   0
+ 45 Sho-Time Loft   11   AU 24 SHO   DC   H 14:57:08  2/ 10  01:56  802.379   0
+ 46 Button Hill L 2156   IF 24 CC    BB   H 13:38:59 12/ 24  01:36  777.315   0
+ 47 NORTHCREST LO  549   IF 24 SCH   BB   H 14:50:34  8/ 23  02:04  766.519   0
+ 48 Button Hill L  433   IF 24 SCH   BB   H 13:58:32 13/ 24  01:56  726.387   0
+ 49 Button Hill L   30   AU 24 NCC   GRIZ H 13:58:33 14/ 24  01:56  726.338   0
+ 50 Chesterlove    740   IF 24 SCH   DC   H 14:54:22  7/ 14  02:19  721.743   0
+ 51 Chesterlove    713   IF 24 SCH   BB   H 14:54:25  8/ 14  02:19  721.641   0
+ 52 S&J Mulinio/1  225   IF 24 SCH   BB   H 15:58:35 170.946 02:45  718.769   0
+ 53 Sho-Time Loft   13   AU 24 SHO   BBSP H 15:47:03  3/ 10  02:46  703.966   0
+ 54 Hardluck Loft   77   AU 24 PJ    BB   C 15:17:01 10/ 16  02:39  686.756   0
+ 55 Button Hill L  104   IF 24 SCH   BB   H 14:16:41 15/ 24  02:14  684.779   0
+ 56 DESSINGUE JR.  657   IF 24 SCH          16:40:23  4/ 17  03:24  660.342   0
+ 57 Dessingue      315   IF 24 SCH   BB   h 16:40:31  8/ 18  03:24  659.903   0
+ 58 Button Hill L  437   IF 24 SCH   GRIZ H 14:30:09 16/ 24  02:27  656.837   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         09/15/24-13:15
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: DUNDEE NY                    Young Bird Race            Flown: 09/14/2024
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Dessingue       59   AU 24 NCC   BB   h 16:50:45  9/ 18  03:35  645.563   0
+ 60 NORTHCREST LO  203   IF 24 SCH   BC   H 16:02:07  9/ 23  03:16  636.606   0
+ 61 Sho-Time Loft    9   AU 24 SHO   BB   H 16:34:48  4/ 10  03:33  630.067   0
+ 62 Dessingue      240   AU 24 YANG  BB   h 17:07:55 10/ 18  03:52  622.848   0
+ 63 NORTHCREST LO  170   IF 24 SCH   WHTE H 16:24:27 10/ 23  03:38  604.606   0
+ 64 Button Hill L  310   IF 24 SCH   SIL  H 14:59:55 17/ 24  02:57  602.512   0
+ 65 Dessingue      138   IF 24 SCH   BCK  h 17:28:45 11/ 18  04:13  597.347   0
+ 66 DESSINGUE JR.  654   IF 24 SCH   RDCK h 17:46:30  5/ 17  04:30  577.424   0
+ 67 NORTHCREST LO  146   IF 24 SCH   GRIZ H 16:45:37 11/ 23  03:59  577.122   0
+ 68 NORTHCREST LO  141   IF 24 SCH   RC   H 16:45:44 12/ 23  03:59  576.990   0
+ 69 NORTHCREST LO   80   AU 24 NCC   BB   H 16:51:42 13/ 23  04:05  569.689   0
+ 70 DESSINGUE JR.  691   IF 24 SCH          18:09:16  6/ 17  04:53  553.482   0
+ 71 NORTHCREST LO   79   AU 24 NCC   BB   H 17:12:51 14/ 23  04:26  545.240   0
+ 72 NORTHCREST LO  255   IF 24 SCH   BB   H 17:27:29 15/ 23  04:41  529.513   0
+ 73 Button Hill L  124   IF 24 SCH   GRIZ H 15:50:21 18/ 24  03:47  528.463   0
+ 74 DESSINGUE JR.  700   IF 24 SCH   BB   h 18:47:02  7/ 17  05:31  517.876   0
+ 75 Sho-Time Loft   44   IF 24 SCHO  BC   H 18:42:31  5/ 10  05:41  491.925   0
+ 76 Hardluck Loft   46   IF 24 SCH   BC   H 18:31:57 11/ 16  05:54  452.690   0
+ 77 Button Hill L  793   IF 24 SCH   BC   H 17:06:01 19/ 24  05:03  446.186   0
+ 78 Hardluck Loft 2277   AU 24 EGM   DCWF C 19:20:54 12/ 16  06:43  417.002   0
+ 79 DESSINGUE JR.  603   IF 24 SCH         -07:48:43  8/ 17  08:00  413.218   0
+ 80 Dessingue       65   AU 24 NCC   BBWF h-07:59:13 12/ 18  08:10  407.257   0
+ 81 DESSINGUE JR.  667   IF 24 SCH         -08:25:07  9/ 17  08:36  393.740   0
+ 82 DESSINGUE JR.  672   IF 24 SCH   BB   h-09:25:36 10/ 17  09:36  365.136   0
+ 83 Sho-Time Loft   45   IF 24 SCHO  BB   H-08:53:22  6/ 10  09:19  358.026   0
+ 84 DESSINGUE JR.  696   IF 24 SCH   SLAT h-09:51:30 11/ 17  10:02  354.119   0
+ 85 NORTHCREST LO  301   IF 24 SCH   BBWF H-09:00:16 16/ 23  09:41  332.882   0
+ 86 Sho-Time Loft    4   AU 24 SHO   BB   H-10:40:23  7/ 10  11:06  315.804   0
+ 87 NORTHCREST LO  145   IF 24 SCH   GRIZ H-09:44:40 17/ 23  10:25  315.530   0
+ 88 Sho-Time Loft 5074   AU 24 GL    BC   H-11:08:58  8/ 10  11:34  306.157   0
+ 89 NORTHCREST LO  532   IF 24 SCH   SIL  H-12:01:25 18/ 23  12:42  271.873   0

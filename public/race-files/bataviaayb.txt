@@ -1,0 +1,61 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/04/18-19:52
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: BATAVIA                      Young Bird Race            Flown: 09/01/2018
+Release(A): 07:15  Birds: 138   Lofts: 11                      Station: BATAVIA
+Weather (Rel) SUNNY, SSE 7 MPH, 65 degrees  (Arr) SUNNY, SSE 8 MPG, 75 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 D&L KNIGHT/10 1819   IF 18 SCH   SIL  H 12:34:57 215.983 00.00 1188.045  20
+  2 TAll Tree l/5 1008   IF 18 SCH   BC   H 13:03:50 214.110 31.39 1080.212  19
+  3 Hardluck Lo/9  889   IF 18 SCH   BC   H 12:56:43 204.721 38.26 1054.391  18
+  4 KAZIK/23       641   IF 18 SCH   BC     13:01:24 207.317 39.16 1053.343  17
+  5 RONS LOFT/21  1235   IF 18 SCH   SIL    12:51:29 201.288 38.17 1052.851  16
+  6 RONS LOFT     1221   IF 18 SCH   RC     12:52:39  2/ 21  39.27 1049.213  15
+  7 D&L KNIGHTES   873   IF 18 CMC   BLK  H 13:22:40  2/ 10  47.43 1033.853  14
+  8 Szady/20      1554   IF 18 SCH   CHOC H 13:20:12 213.845 48.24 1030.566  13
+  9 KAZIK          626   IF 18 SCH   BC     13:11:33  2/ 23  49.25 1023.357  12
+ 10 TAll Tree lof  975   IF 18 NCC   BB   H 13:28:34  2/  5  56.23 1008.700  11
+ 11 KAZIK          622   IF 18 SCH   BC     13:18:43  3/ 23  56.35 1003.193  10
+ 12 KAZIK          625   IF 18 SCH   CHOC   13:19:04  4/ 23  56.56 1002.228   9
+ 13 Chesterlove/9  894   IF 18 SCH          13:12:23 203.046 56.35  999.938   8
+ 14 Sho-Time Lo/5 1618   IF 18 SCH   BC   C 13:48:13 220.943 01:05  988.883   7
+--------------------------------- Above are 10 percent ------------------------
+ 15 D&L KNIGHTES  1860   IF 18 SCH   BB   H 13:45:34  3/ 10  01:10  973.234   6
+ 16 MANGE MOOSE/9  795   IF 18 NCC   RED  H 13:43:14 212.993 01:12  965.542   5
+ 17 TAll Tree lof 1977   IF 18 SCH   BCSP H 13:46:54  3/  5  01:14  961.498   4
+ 18 ERGLIS/20      245   IF 18 EMPR  INDC H 14:10:40 225.586 01:21  955.142   3
+ 19 Szady         1577   IF 18 SCH   SIL  H 13:52:11  2/ 20  01:20  947.568   2
+ 20 RONS LOFT     1242   IF 18 SCH   VLVT   13:30:03  3/ 21  01:16  944.586   1
+ 21 RONS LOFT     1267   IF 18 SCH   BB     13:30:27  4/ 21  01:17  943.579   0
+ 22 MANGE MOOSE   1826   IF 18 SCH   BB   H 13:53:44  2/  9  01:23  940.140   0
+ 23 ERGLIS         105   IF 18 EMPR  BB   H 14:32:45  2/ 20  01:43  906.965   0
+ 24 Creekside l/7 1841   IF 18 SCH   RC     14:10:51 212.305 01:41  898.539   0
+ 25 D&L KNIGHTES   336   AU 18 SRI   BB   H 14:25:22  4/ 10  01:50  883.250   0
+ 26 MANGE MOOSE   1778   IF 18 SCH   BBWF H 14:22:31  3/  9  01:51  876.830   0
+ 27 ERGLIS          29   IF 18 NHF   BC   C 15:02:18  3/ 20  02:13  849.611   0
+ 28 KAZIK          624   IF 18 SCH   BC     14:24:35  5/ 23  02:02  849.376   0
+--------------------------------- Above are 20 percent ------------------------
+ 29 ERGLIS         820   IF 18 NHCF  BB   H 15:05:34  4/ 20  02:16  843.695   0
+ 30 RONS LOFT     1274   IF 18 SCH          14:15:36  5/ 21  02:02  842.289   0
+ 31 ERGLIS         114   IF 18 EMPR  INDC H 15:16:31  5/ 20  02:27  824.526   0
+ 32 Hardluck Loft  132   IF 18 NCC   BB   H 14:35:49  2/  9  02:17  817.337   0
+ 33 KAZIK          638   IF 18 SCH   BB     14:45:19  6/ 23  02:23  810.270   0
+ 34 Creekside lof 1342   IF 18 SCH   BB     15:08:24  2/  7  02:38  789.306   0
+ 35 KAZIK          635   IF 18 SCH   BB     15:38:29  7/ 23  03:16  724.707   0
+ 36 Hardluck Loft  863   IF 18 SCH   BC   H 15:55:37  3/  9  03:37  692.058   0
+ 37 ERGLIS         250   IF 18 EMPR  BC   H 17:16:14  6/ 20  04:27  660.354   0
+ 38 ERGLIS         113   IF 18 EMPR  INDC H 17:16:18  7/ 20  04:27  660.271   0
+ 39 ERGLIS         131   IF 18 EMPR  INDC H 17:16:25  8/ 20  04:27  660.143   0
+ 40 KAZIK          613   IF 18 SCH   BC     16:28:33  8/ 23  04:06  659.160   0
+ 41 KAZIK         1710   IF 18 SCH   BB     16:42:22  9/ 23  04:20  643.108   0
+ 42 ERGLIS         209   IF 18 EMPR  BKWF H 18:53:45  9/ 20  06:04  568.196   0
+ 43 KAZIK          649   IF 18 SCH   RC     18:18:05 10/ 23  05:55  550.275   0
+ 44 KAZIK         1597   IF 18 SCH   BB     18:22:05 11/ 23  05:59  546.975   0
+ 45 ERGLIS          38   IF 18 NHF   BB   H 19:40:49 10/ 20  06:51  532.331   0
+ 46 TAll Tree lof  773   IF 18 NCC   BB   H-07:26:49  4/  5  08:55  441.864   0
+ 47 KAZIK          612   IF 18 SCH   BC    -08:21:03 12/ 23  09:59  402.269   0
+ 48 D&L KNIGHTES  25268  AU 18 FOYS  BBWF H-08:59:28  5/ 10  10:25  402.049   0
+ 49 ERGLIS         235   IF 18 EMPR  REDB H-09:58:43 11/ 20  11:10  395.159   0
+ 50 ERGLIS         240   IF 18 EMPR  BC   H-09:59:33 12/ 20  11:11  394.835   0
+

@@ -1,0 +1,74 @@
+WinSpeed-2                Schenectady Homing Pigeon Club          06/18/19-14:08
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 7 Lofts Competing.  There are 8 races that meet the criteria
+ 
+ 1. Hardluck Loft        Average speed:  1511.461 YPM         ToWin:  00:00:00
+     8 races.            Total distance: 2444.720 Miles  Total time:  47:26:43
+    -  320   IF 16 SCH   04/29/2019 CORTLAND           106.060 MI  1287.283 YPM
+    -  601   IF 16 SCH   05/04/2019 GENEVA NY          143.686 MI   943.711 YPM
+    -  182   IF 17 PJL   05/11/2019 BUFFALO            232.771 MI  1615.479 YPM
+    -  968   IF 17 SCH   05/18/2019 WESTFIELD NY       280.548 MI  1417.113 YPM
+    -  965   IF 17 SCH   05/24/2019 CLEVELAND          400.150 MI  1504.775 YPM
+    - 1765   IF 18 SCH   06/01/2019 TOLEDO             496.292 MI  1645.028 YPM
+    -  965   IF 17 SCH   06/08/2019 BATAVIA            205.286 MI  1244.119 YPM
+    -  607   IF 16 SCH   06/14/2019 FORT WAYNE         579.928 MI  1882.076 YPM
+ 
+ 2. Kazik                Average speed:  1506.116 YPM         ToWin:  00:10:11
+     8 races.            Total distance: 2467.329 Miles  Total time:  48:03:15
+    -  616   IF 18 SCH   04/29/2019 CORTLAND           108.953 MI  1253.863 YPM
+    -  626   IF 18 SCH   05/04/2019 GENEVA NY          146.442 MI   941.132 YPM
+    -  778   IF 18 NCC   05/11/2019 BUFFALO            235.513 MI  1619.117 YPM
+    - 1634   IF 17 SCH   05/18/2019 WESTFIELD NY       283.403 MI  1408.737 YPM
+    - 1634   IF 17 SCH   05/24/2019 CLEVELAND          403.045 MI  1507.155 YPM
+    - 1607   IF 17 SCH   06/01/2019 TOLEDO             499.159 MI  1642.755 YPM
+    - 1607   IF 17 SCH   06/08/2019 BATAVIA            208.014 MI  1248.481 YPM
+    -  435   IF 15 SCH   06/14/2019 FORT WAYNE         582.800 MI  1872.826 YPM
+ 
+ 3. Chester Love         Average speed:  1446.334 YPM         ToWin:  02:07:27
+     8 races.            Total distance: 2430.755 Miles  Total time:  49:17:55
+    -  555   F  17 SCH   04/29/2019 CORTLAND           104.263 MI  1201.985 YPM
+    -  204   IF 15 EMP   05/04/2019 GENEVA NY          141.993 MI   940.529 YPM
+    -  168   F  13 EMP   05/11/2019 BUFFALO            231.086 MI  1600.634 YPM
+    -  152   F  17 EMP   05/18/2019 WESTFIELD NY       278.782 MI  1328.847 YPM
+    -  155   F  13 EMP   05/24/2019 CLEVELAND          398.352 MI  1382.247 YPM
+    -  168   F  11 EMP   06/01/2019 TOLEDO             494.518 MI  1491.263 YPM
+    -   50   F  15 EMP   06/08/2019 BATAVIA            203.612 MI  1245.880 YPM
+    -  204   F  15 EMP   06/14/2019 FORT WAYNE         578.149 MI  1892.317 YPM
+ 
+ -- Erglis               Average speed:  1382.637 YPM
+     7 races.            Total distance: 2088.053 Miles  Total time:  44:17:57
+    -  200   IF 16 EMP   04/29/2019 CORTLAND           125.232 MI  1217.136 YPM
+    -  315   IF 16 NHF   05/04/2019 GENEVA NY          164.447 MI   885.147 YPM
+    -  180   IF 17 NHF   05/11/2019 BUFFALO            253.567 MI  1591.364 YPM
+    -   86   IF 15 EMPR  05/18/2019 WESTFIELD NY       300.347 MI  1346.909 YPM
+    -  444   IF 17 EMPR  05/24/2019 CLEVELAND          418.936 MI  1413.616 YPM
+    -  183   IF 17 NHF   06/08/2019 BATAVIA            226.160 MI  1134.975 YPM
+    -   82   IF 15 EMP   06/14/2019 FORT WAYNE         599.364 MI  1744.523 YPM
+ 
+ -- Larrys Loft          Average speed:  1433.220 YPM
+     5 races.            Total distance: 1603.985 Miles  Total time:  32:49:42
+    -  774   IF 18 NCC   04/29/2019 CORTLAND           156.607 MI  1383.905 YPM
+    -  774   IF 18 NCC   05/04/2019 GENEVA NY          198.788 MI   927.333 YPM
+    -  405   IF 18 CMC   05/11/2019 BUFFALO            287.660 MI  1586.511 YPM
+    -  988   IF 18 NCC   05/18/2019 WESTFIELD NY       331.683 MI  1219.390 YPM
+    - 1922   IF 18 SCH   06/14/2019 FORT WAYNE         629.247 MI  1860.052 YPM
+ 
+ -- S&J Mulino           Average speed:  1269.206 YPM
+     4 races.            Total distance: 1207.994 Miles  Total time:  27:55:07
+    - 1983   IF 18 SCH   04/29/2019 CORTLAND           129.657 MI  1188.041 YPM
+    - 1085   IF 16 SCH   05/04/2019 GENEVA NY          169.715 MI   819.248 YPM
+    -   13   IF 17 EMP   05/18/2019 WESTFIELD NY       304.934 MI  1030.746 YPM
+    -  911   IF 18 NHF   06/14/2019 FORT WAYNE         603.688 MI  1777.442 YPM
+ 
+ -- LaDuke & Sons        Average speed:   915.737 YPM
+     3 races.            Total distance:  557.156 Miles  Total time:  17:50:50
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+    - 97930  IF 18 SCHO  04/29/2019 CORTLAND           128.323 MI  1092.214 YPM
+    - 97934  IF 18 SCHO  05/04/2019 GENEVA NY          169.948 MI   598.518 YPM
+    - 97934  IF 18 SCHO  05/11/2019 BUFFALO            258.884 MI  1250.735 YPM

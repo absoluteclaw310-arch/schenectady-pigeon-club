@@ -1,0 +1,114 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          11/02/24-11:54
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 9 Lofts Competing.  There are 12 races that meet the criteria
+ 
+ 1. Hardluck Loft        Average speed:  1377.316 YPM         ToWin:  00:00:00
+    12 races.            Total distance: 2289.354 Miles  Total time:  48:45:27
+    -  563   IF 24 SCH   08/24/2024 CORTLAND A         108.267 MI  1418.536 YPM
+    -   95   IF 24 SCH   08/24/2024 CORTLAND B         108.267 MI  1328.983 YPM
+    -  565   IF 24 SCH   09/01/2024 ITHACA A           125.243 MI  1411.774 YPM
+    -  268   IF 24 SCH   09/01/2024 ITHACA B           125.243 MI  1505.685 YPM
+    -  557   IF 24 SCH   09/08/2024 WATKINS GLENN A    147.807 MI  1742.130 YPM
+    -  268   IF 24 SCH   09/08/2024 WATKINS GLENN B    147.807 MI  1928.206 YPM
+    -  562   IF 24 SCH   09/14/2024 DUNDEE NY          147.113 MI  1188.959 YPM
+    -   32   AU 24 NCC   09/21/2024 DANSVILLE          183.711 MI  1167.790 YPM
+    -  563   IF 24 SCH   10/05/2024 WESTFIELD          280.338 MI  1306.973 YPM
+    -   77   AU 24 PJ    10/12/2024 ASHTABULA REG      347.701 MI  1203.061 YPM
+    -   46   IF 24 SCH   10/19/2024 ARCADE             219.748 MI  1436.767 YPM
+    -  415   IF 24 SCH   10/26/2024 ASHTABULA 2        348.110 MI  1490.809 YPM
+ 
+ 2. Button Hill Loft     Average speed:  1345.975 YPM         ToWin:  00:59:34
+    12 races.            Total distance: 2001.974 Miles  Total time:  43:37:47
+    -  795   IF 24 SCH   08/24/2024 CORTLAND A          84.234 MI  1458.740 YPM
+    - 1043   IF 24 SCH   08/24/2024 CORTLAND B          84.234 MI  1415.426 YPM
+    - 1509   AU 24 UTK   09/01/2024 ITHACA A           100.989 MI  1360.691 YPM
+    -   43   AU 24 NCC   09/01/2024 ITHACA B           100.989 MI  1491.819 YPM
+    -  774   IF 24 SCH   09/08/2024 WATKINS GLENN A    123.577 MI  1590.865 YPM
+    -   29   AU 24 NCC   09/08/2024 WATKINS GLENN B    123.577 MI  1780.655 YPM
+    -  775   IF 24 SCH   09/14/2024 DUNDEE NY          123.215 MI  1018.843 YPM
+    -   76   IF 24 SCH   09/21/2024 DANSVILLE          160.177 MI  1182.016 YPM
+    -  793   IF 24 SCH   10/05/2024 WESTFIELD          256.754 MI  1259.200 YPM
+    -  784   IF 24 SCH   10/12/2024 ASHTABULA REG      323.795 MI  1280.807 YPM
+    -   52   AU 24 NCC   10/19/2024 ARCADE             196.309 MI  1401.720 YPM
+    -  793   IF 24 SCH   10/26/2024 ASHTABULA 2        324.126 MI  1422.064 YPM
+ 
+ 3. Chesterlove          Average speed:  1124.671 YPM         ToWin:  10:51:00
+    12 races.            Total distance: 2267.879 Miles  Total time:  59:09:01
+    -  705   IF 24 SCH   08/24/2024 CORTLAND A         106.470 MI  1327.401 YPM
+    -   37   IF 24 SCH   08/24/2024 CORTLAND B         106.470 MI  1311.863 YPM
+    -  217   IF 24 SCH   09/01/2024 ITHACA A           123.436 MI  1365.334 YPM
+    -  708   IF 24 SCH   09/01/2024 ITHACA B           123.436 MI  1490.457 YPM
+    -  725   IF 24 SCH   09/08/2024 WATKINS GLENN A    146.002 MI  1608.444 YPM
+    -  718   IF 24 SCH   09/08/2024 WATKINS GLENN B    146.002 MI  1912.745 YPM
+    -  736   IF 24 SCH   09/14/2024 DUNDEE NY          145.325 MI  1181.757 YPM
+    -  189   IF 24 SCH   09/21/2024 DANSVILLE          181.945 MI  1098.151 YPM
+    -  720   IF 24 SCH   10/05/2024 WESTFIELD          278.571 MI   636.558 YPM
+    -  733   IF 24 SCH   10/12/2024 ASHTABULA REG      345.915 MI  1199.190 YPM
+    -   80   IF 24 SCH   10/19/2024 ARCADE             217.988 MI  1180.165 YPM
+    -  720   IF 24 SCH   10/26/2024 ASHTABULA 2        346.319 MI  1098.236 YPM
+ 
+ -- NORTHCREST LOFT      Average speed:  1279.329 YPM
+    11 races.            Total distance: 1999.762 Miles  Total time:  45:51:07
+    -  145   IF 24 SCH   08/24/2024 CORTLAND A         113.613 MI  1276.688 YPM
+    -  170   IF 24 SCH   08/24/2024 CORTLAND B         113.613 MI  1337.922 YPM
+    -  300   IF 24 SCH   09/01/2024 ITHACA A           129.760 MI  1238.682 YPM
+    -  506   IF 24 SCH   09/01/2024 ITHACA B           129.760 MI  1426.827 YPM
+    -  142   IF 24 SCH   09/08/2024 WATKINS GLENN A    152.355 MI  1708.963 YPM
+    -  141   IF 24 SCH   09/08/2024 WATKINS GLENN B    152.355 MI  1986.209 YPM
+    -  526   IF 24 SCH   09/14/2024 DUNDEE NY          152.685 MI   961.603 YPM
+    -  520   IF 24 SCH   09/21/2024 DANSVILLE          189.965 MI  1131.476 YPM
+    -  549   IF 24 SCH   10/05/2024 WESTFIELD          286.440 MI  1342.119 YPM
+    -  145   IF 24 SCH   10/12/2024 ASHTABULA REG      353.077 MI  1085.642 YPM
+    -   79   AU 24 NCC   10/19/2024 ARCADE             226.139 MI  1392.923 YPM
+ 
+ -- Sho-Time Loft        Average speed:  1370.210 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+     8 races.            Total distance: 1308.932 Miles  Total time:  28:01:17
+    -  143   AU 24 LAD   08/24/2024 CORTLAND A         123.817 MI  1376.668 YPM
+    -   49   IF 24 SCHO  08/24/2024 CORTLAND B         123.817 MI  1335.360 YPM
+    -   29   AU 24 SHO   09/01/2024 ITHACA A           139.218 MI  1306.058 YPM
+    -   13   IF 24 SCH   09/01/2024 ITHACA B           139.218 MI  1531.537 YPM
+    -    4   AU 24 SHO   09/08/2024 WATKINS GLENN A    161.699 MI  1666.494 YPM
+    -  422   IF 24 SCH   09/08/2024 WATKINS GLENN B    161.699 MI  1851.192 YPM
+    -   41   IF 24 SCHO  09/14/2024 DUNDEE NY          162.817 MI   936.988 YPM
+    -   41   IF 24 SCHO  10/05/2024 WESTFIELD          296.649 MI  1367.177 YPM
+ 
+ -- DESSINGUE JR.        Average speed:  1361.938 YPM
+     8 races.            Total distance: 1870.506 Miles  Total time:  40:17:13
+    -  683   IF 24 SCH   09/01/2024 ITHACA A           149.891 MI  1281.311 YPM
+    -  698   IF 24 SCH   09/01/2024 ITHACA B           149.891 MI  1468.870 YPM
+    -  604   IF 24 SCH   09/08/2024 WATKINS GLENN A    172.488 MI  1614.927 YPM
+    -  668   IF 24 SCH   09/08/2024 WATKINS GLENN B    172.488 MI  1780.925 YPM
+    -  692   IF 24 SCH   09/14/2024 DUNDEE NY          172.735 MI   952.241 YPM
+    -  666   IF 24 SCH   10/05/2024 WESTFIELD          306.437 MI  1321.626 YPM
+    -  667   IF 24 SCH   10/12/2024 ASHTABULA REG      373.180 MI  1284.854 YPM
+    -  667   IF 24 SCH   10/26/2024 ASHTABULA 2        373.395 MI  1511.615 YPM
+ 
+ -- Dessingue            Average speed:  1386.804 YPM
+     7 races.            Total distance: 1496.892 Miles  Total time:  31:39:43
+    -   33   IF 24 SCH   09/01/2024 ITHACA A           149.829 MI  1267.589 YPM
+    -  621   IF 24 NCC   09/01/2024 ITHACA B           149.829 MI  1467.398 YPM
+    -   56   IF 24 SCH   09/08/2024 WATKINS GLENN A    172.426 MI  1615.672 YPM
+    -  138   IF 24 SCH   09/08/2024 WATKINS GLENN B    172.426 MI  1780.729 YPM
+    -   56   IF 24 SCH   09/14/2024 DUNDEE NY          172.674 MI   955.434 YPM
+    -   59   AU 24 NCC   10/05/2024 WESTFIELD          306.376 MI  1345.259 YPM
+    -  315   IF 24 SCH   10/26/2024 ASHTABULA 2        373.333 MI  1511.132 YPM
+ 
+ -- RONS LOFT            Average speed:   988.499 YPM
+     4 races.            Total distance:  652.458 Miles  Total time:  19:21:41
+    -  149   IF 24 SCH   08/24/2024 CORTLAND A         100.747 MI  1386.667 YPM
+    -  551   IF 24 NCC   08/24/2024 CORTLAND B         100.747 MI  1350.461 YPM
+    -  155   IF 24 SCH   09/21/2024 DANSVILLE          177.328 MI   569.155 YPM
+    -   23   AU 24 CRAB  10/05/2024 WESTFIELD          273.636 MI  1359.818 YPM
+ 
+ -- S&J Mulinio          Average speed:   954.729 YPM
+     3 races.            Total distance:  450.762 Miles  Total time:  13:50:58
+    -  209   AU 24 YANG  08/24/2024 CORTLAND A         131.872 MI  1229.319 YPM
+    -  402   AU 24 NCC   09/01/2024 ITHACA A           147.944 MI  1164.618 YPM
+    -  225   IF 24 SCH   09/14/2024 DUNDEE NY          170.946 MI   718.769 YPM

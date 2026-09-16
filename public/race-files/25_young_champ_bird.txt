@@ -1,0 +1,233 @@
+WinSpeed-3                       NCC - SCH -COMBINE               10/19/25-22:33
+                      Champion Bird Report (Customize Points)             Page 1
+                            Open and Junior Category
+                                    Young Birds
+
+Champion Bird includes: Hens & Cocks   C Releases
+Calculated on Short & Middle & Long Distance Races
+
+  1.  248   IF 25 SCH   SIL  H    34.0 Pts  2 race(s)  579 Miles BUTTON HILL LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025   1/  61 Brds/ 10 Lfts/257 Miles/  20.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025   7/  71 Brds/  7 Lfts/322 Miles/  14.0 Pts
+
+  2.  491   IF 25 LIN   BB   C    28.0 Pts  2 race(s)  653 Miles EWA LOFT            
+   -WESTFIELD 2 10-11-25  10/12/2025   4/  61 Brds/ 10 Lfts/296 Miles/  17.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025  10/  71 Brds/  7 Lfts/358 Miles/  11.0 Pts
+
+  3. 38676  AU 25 JEDD  BB   H    26.0 Pts  2 race(s)  494 Miles NYP LOFT            
+   -ARCADE 9-27-25        09/28/2025   1/ 102 Brds/ 14 Lfts/217 Miles/  20.0 Pts
+   -WESTFIELD 10-4 COMB   10/05/2025  15/  63 Brds/ 13 Lfts/277 Miles/   6.0 Pts
+
+  4.  309   AU 25 BML   BC   H    24.0 Pts  2 race(s)  653 Miles EWA LOFT            
+   -WESTFIELD 10-4 COMB   10/05/2025  13/  63 Brds/ 13 Lfts/295 Miles/   8.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025   5/  71 Brds/  7 Lfts/358 Miles/  16.0 Pts
+
+  5.   10   IF 25 SCH   BBWF H    20.0 Pts  1 race(s)  322 Miles BUTTON HILL LOFT    
+   -ASHTABULA OH YOUNG    10/17/2025   1/  71 Brds/  7 Lfts/322 Miles/  20.0 Pts
+
+  6.  123   IF 25 NCC   BB   H    20.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   1/  63 Brds/ 13 Lfts/265 Miles/  20.0 Pts
+
+  7.   16   IF 25 SCH   BC   C    19.0 Pts  2 race(s)  653 Miles EWA LOFT            
+   -WESTFIELD 2 10-11-25  10/12/2025   5/  61 Brds/ 10 Lfts/296 Miles/  16.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025  18/  71 Brds/  7 Lfts/358 Miles/   3.0 Pts
+
+  8.   17   AU 25 GEIR  BB   H    19.0 Pts  2 race(s)  557 Miles GEIGER BROS LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025  16/  63 Brds/ 13 Lfts/278 Miles/   5.0 Pts
+   -WESTFIELD 2 10-11-25  10/12/2025   7/  61 Brds/ 10 Lfts/278 Miles/  14.0 Pts
+
+  9.   32   IF 25 SCH   SIL  H    19.0 Pts  1 race(s)  297 Miles SHO-TIME            
+   -WESTFIELD 2 10-11-25  10/12/2025   2/  61 Brds/ 10 Lfts/297 Miles/  19.0 Pts
+
+ 10.  103   IF 25 NCC   BB   H    19.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   2/  63 Brds/ 13 Lfts/265 Miles/  19.0 Pts
+
+ 11.  342   IF 25 SCH   BB   H    19.0 Pts  1 race(s)  329 Miles 3 COUSINS LOFT      
+   -ASHTABULA OH YOUNG    10/17/2025   2/  71 Brds/  7 Lfts/329 Miles/  19.0 Pts
+
+ 12.  347   IF 25 SCH   BB   H    19.0 Pts  2 race(s)  595 Miles 3 COUSINS LOFT      
+   -WESTFIELD 2 10-11-25  10/12/2025  19/  61 Brds/ 10 Lfts/266 Miles/   2.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025   4/  71 Brds/  7 Lfts/329 Miles/  17.0 Pts
+
+ 13.  517   AU 25 NCC   BB   H    19.0 Pts  1 race(s)  207 Miles 3 COUSINS LOFT      
+   -ARCADE 9-27-25        09/28/2025   2/ 102 Brds/ 14 Lfts/207 Miles/  19.0 Pts
+
+ 14.  113   IF 25 NCC   BBWF H    18.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   3/  63 Brds/ 13 Lfts/265 Miles/  18.0 Pts
+
+ 15.  205   IF 25 H     GRIZ H    18.0 Pts  1 race(s)  236 Miles EWA LOFT            
+   -ARCADE 9-27-25        09/28/2025   3/ 102 Brds/ 14 Lfts/236 Miles/  18.0 Pts
+
+ 16.  341   IF 25 SCH   BBSP H    18.0 Pts  1 race(s)  329 Miles 3 COUSINS LOFT      
+   -ASHTABULA OH YOUNG    10/17/2025   3/  71 Brds/  7 Lfts/329 Miles/  18.0 Pts
+
+ 17. 4530   IF 25 CC    DUNB C    18.0 Pts  1 race(s)  296 Miles EWA LOFT            
+   -WESTFIELD 2 10-11-25  10/12/2025   3/  61 Brds/ 10 Lfts/296 Miles/  18.0 Pts
+
+ 18.  158   IF 25 NCC   BBSP H    17.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   4/  63 Brds/ 13 Lfts/265 Miles/  17.0 Pts
+
+                         CHAMPION BIRD REPORT(WinSpeed - 3)           page 2
+
+ 19.  372   IF 25 SCH   GRIZ H    17.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+   -ARCADE 9-27-25        09/28/2025   4/ 102 Brds/ 14 Lfts/196 Miles/  17.0 Pts
+
+ 20.  138   IF 25 VLP   SIL  H    16.0 Pts  1 race(s)  244 Miles S&J Mulinio         
+   -ARCADE 9-27-25        09/28/2025   5/ 102 Brds/ 14 Lfts/244 Miles/  16.0 Pts
+
+ 21.  260   IF 25 SCH   BB   H    16.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   5/  63 Brds/ 13 Lfts/265 Miles/  16.0 Pts
+
+ 22.   31   AU 25 GEIR  BC   C    15.0 Pts  1 race(s)  278 Miles GEIGER BROS LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025   6/  61 Brds/ 10 Lfts/278 Miles/  15.0 Pts
+
+ 23.  146   IF 25 SCHB  BB   H    15.0 Pts  1 race(s)  246 Miles DESSINGUE JR        
+   -ARCADE 9-27-25        09/28/2025   6/ 102 Brds/ 14 Lfts/246 Miles/  15.0 Pts
+
+ 24.  617   AU 25 NCC   SLT  H    15.0 Pts  1 race(s)  287 Miles TOM SIT             
+   -WESTFIELD 10-4 COMB   10/05/2025   6/  63 Brds/ 13 Lfts/287 Miles/  15.0 Pts
+
+ 25. 1315   AU 25 UTK   BB   C    15.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025   6/  71 Brds/  7 Lfts/358 Miles/  15.0 Pts
+
+ 26.  141   IF 25 SCHB  SIL  H    14.0 Pts  1 race(s)  246 Miles DESSINGUE JR        
+   -ARCADE 9-27-25        09/28/2025   7/ 102 Brds/ 14 Lfts/246 Miles/  14.0 Pts
+
+ 27.  167   IF 25 NCC   BB   H    14.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   7/  63 Brds/ 13 Lfts/265 Miles/  14.0 Pts
+
+ 28.   27   AU 25 GEIR  BB   H    13.0 Pts  1 race(s)  278 Miles GEIGER BROS LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025   8/  63 Brds/ 13 Lfts/278 Miles/  13.0 Pts
+
+ 29.   36   IF 25 SCH   BB   H    13.0 Pts  1 race(s)  322 Miles BUTTON HILL LOFT    
+   -ASHTABULA OH YOUNG    10/17/2025   8/  71 Brds/  7 Lfts/322 Miles/  13.0 Pts
+
+ 30.  155   IF 25 SCHB  BC   H    13.0 Pts  1 race(s)  246 Miles DESSINGUE JR        
+   -ARCADE 9-27-25        09/28/2025   8/ 102 Brds/ 14 Lfts/246 Miles/  13.0 Pts
+
+ 31.  502   AU 25 NCC   BB   H    13.0 Pts  1 race(s)  266 Miles 3 COUSINS LOFT      
+   -WESTFIELD 2 10-11-25  10/12/2025   8/  61 Brds/ 10 Lfts/266 Miles/  13.0 Pts
+
+ 32.  122   AU 25 SHO   BC   H    12.0 Pts  1 race(s)  296 Miles EWA LOFT            
+   -WESTFIELD 2 10-11-25  10/12/2025   9/  61 Brds/ 10 Lfts/296 Miles/  12.0 Pts
+
+ 33.  161   IF 25 SCHB  GRIZ H    12.0 Pts  1 race(s)  246 Miles DESSINGUE JR        
+   -ARCADE 9-27-25        09/28/2025   9/ 102 Brds/ 14 Lfts/246 Miles/  12.0 Pts
+
+ 34.  370   IF 25 SCH   BB   H    12.0 Pts  1 race(s)  322 Miles BUTTON HILL LOFT    
+   -ASHTABULA OH YOUNG    10/17/2025   9/  71 Brds/  7 Lfts/322 Miles/  12.0 Pts
+
+ 35.  675   AU 25 SCRU  BC   H    12.0 Pts  1 race(s)  277 Miles NYP LOFT            
+   -WESTFIELD 10-4 COMB   10/05/2025   9/  63 Brds/ 13 Lfts/277 Miles/  12.0 Pts
+
+ 36.    8   IF 25 SCHO  BBWF H    11.0 Pts  1 race(s)  297 Miles SHO-TIME            
+   -WESTFIELD 2 10-11-25  10/12/2025  10/  61 Brds/ 10 Lfts/297 Miles/  11.0 Pts
+
+ 37.  407   IF 25 SCHB  BB   H    11.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+   -ARCADE 9-27-25        09/28/2025  10/ 102 Brds/ 14 Lfts/196 Miles/  11.0 Pts
+
+ 38.  939   IF 25 LIN   SIL  H    11.0 Pts  1 race(s)  257 Miles BUTTON HILL LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025  10/  63 Brds/ 13 Lfts/257 Miles/  11.0 Pts
+
+ 39.  250   IF 25 SCH   BC   H    10.0 Pts  1 race(s)  322 Miles BUTTON HILL LOFT    
+   -ASHTABULA OH YOUNG    10/17/2025  11/  71 Brds/  7 Lfts/322 Miles/  10.0 Pts
+
+ 40.  371   IF 25 SCH   ALMD H    10.0 Pts  1 race(s)  257 Miles BUTTON HILL LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025  11/  61 Brds/ 10 Lfts/257 Miles/  10.0 Pts
+
+                         CHAMPION BIRD REPORT(WinSpeed - 3)           page 3
+
+ 41.  406   IF 25 SCHB  BC   H    10.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+   -ARCADE 9-27-25        09/28/2025  11/ 102 Brds/ 14 Lfts/196 Miles/  10.0 Pts
+
+ 42.  452   AU 25 NCC   BBSP H    10.0 Pts  1 race(s)  297 Miles SHO-TIME            
+   -WESTFIELD 10-4 COMB   10/05/2025  11/  63 Brds/ 13 Lfts/297 Miles/  10.0 Pts
+
+ 43.    3   IF 25 NCC   BC   H     9.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  12/  71 Brds/  7 Lfts/358 Miles/   9.0 Pts
+
+ 44.   51   IF 25 VLP   BBSP H     9.0 Pts  2 race(s)  595 Miles 3 COUSINS LOFT      
+   -WESTFIELD 2 10-11-25  10/12/2025  20/  61 Brds/ 10 Lfts/266 Miles/   1.0 Pts
+   -ASHTABULA OH YOUNG    10/17/2025  13/  71 Brds/  7 Lfts/329 Miles/   8.0 Pts
+
+ 45.  189   IF 25 SCHB  BC   H     9.0 Pts  1 race(s)  306 Miles DESSINGUE JR        
+   -WESTFIELD 10-4 COMB   10/05/2025  12/  63 Brds/ 13 Lfts/306 Miles/   9.0 Pts
+
+ 46.  281   IF 25 SCH   BC   H     9.0 Pts  1 race(s)  257 Miles BUTTON HILL LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025  12/  61 Brds/ 10 Lfts/257 Miles/   9.0 Pts
+
+ 47.  969   IF 25 LIN   BB   C     9.0 Pts  1 race(s)  236 Miles EWA LOFT            
+   -ARCADE 9-27-25        09/28/2025  12/ 102 Brds/ 14 Lfts/236 Miles/   9.0 Pts
+
+ 48.   44   AU 25 NCC   SLT  C     8.0 Pts  1 race(s)  230 Miles TOM SIT             
+   -ARCADE 9-27-25        09/28/2025  13/ 102 Brds/ 14 Lfts/230 Miles/   8.0 Pts
+
+ 49.  409   IF 25 SCHB  BC   H     8.0 Pts  1 race(s)  257 Miles BUTTON HILL LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025  13/  61 Brds/ 10 Lfts/257 Miles/   8.0 Pts
+
+ 50.   97   IF 25 SCH   BBSP C     7.0 Pts  1 race(s)  281 Miles HARDLUCK LOFT       
+   -WESTFIELD 2 10-11-25  10/12/2025  14/  61 Brds/ 10 Lfts/281 Miles/   7.0 Pts
+
+ 51.  251   IF 25 H     BB   C     7.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  14/  71 Brds/  7 Lfts/358 Miles/   7.0 Pts
+
+ 52.  648   AU 25 NCC   BBWF H     7.0 Pts  1 race(s)  287 Miles TOM SIT             
+   -WESTFIELD 10-4 COMB   10/05/2025  14/  63 Brds/ 13 Lfts/287 Miles/   7.0 Pts
+
+ 53.  649   AU 25 NCC   MLY  H     7.0 Pts  1 race(s)  230 Miles TOM SIT             
+   -ARCADE 9-27-25        09/28/2025  14/ 102 Brds/ 14 Lfts/230 Miles/   7.0 Pts
+
+ 54.  666   AU 25 NCC   BB   H     7.0 Pts  2 race(s)  518 Miles TOM SIT             
+   -ARCADE 9-27-25        09/28/2025  16/ 102 Brds/ 14 Lfts/230 Miles/   5.0 Pts
+   -WESTFIELD 10-4 COMB   10/05/2025  19/  63 Brds/ 13 Lfts/287 Miles/   2.0 Pts
+
+ 55.  185   IF 25 SCH   SIL  H     6.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  15/  71 Brds/  7 Lfts/358 Miles/   6.0 Pts
+
+ 56.  304   IF 25 SCH   BB   H     6.0 Pts  1 race(s)  281 Miles HARDLUCK LOFT       
+   -WESTFIELD 2 10-11-25  10/12/2025  15/  61 Brds/ 10 Lfts/281 Miles/   6.0 Pts
+
+ 57.  611   AU 25 NCC   SIL  H     6.0 Pts  1 race(s)  230 Miles TOM SIT             
+   -ARCADE 9-27-25        09/28/2025  15/ 102 Brds/ 14 Lfts/230 Miles/   6.0 Pts
+
+ 58.  630   IF 25 PGC   BC   H     5.0 Pts  1 race(s)  296 Miles EWA LOFT            
+   -WESTFIELD 2 10-11-25  10/12/2025  16/  61 Brds/ 10 Lfts/296 Miles/   5.0 Pts
+
+ 59.  645   AU 25 NCC   BC   H     5.0 Pts  2 race(s)  518 Miles TOM SIT             
+   -ARCADE 9-27-25        09/28/2025  17/ 102 Brds/ 14 Lfts/230 Miles/   4.0 Pts
+   -WESTFIELD 10-4 COMB   10/05/2025  20/  63 Brds/ 13 Lfts/287 Miles/   1.0 Pts
+
+ 60. 29012  AU 25 AA    BC   H     5.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  16/  71 Brds/  7 Lfts/358 Miles/   5.0 Pts
+
+ 61.   41   IF 25 SCH   BC   H     4.0 Pts  1 race(s)  304 Miles LaDuke & Son        
+   -WESTFIELD 2 10-11-25  10/12/2025  17/  61 Brds/ 10 Lfts/304 Miles/   4.0 Pts
+
+                         CHAMPION BIRD REPORT(WinSpeed - 3)           page 4
+
+ 62.  226   IF 25 H     GRIZ H     4.0 Pts  1 race(s)  257 Miles BUTTON HILL LOFT    
+   -WESTFIELD 10-4 COMB   10/05/2025  17/  63 Brds/ 13 Lfts/257 Miles/   4.0 Pts
+
+ 63.  250   IF 25 H     BB   C     4.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  17/  71 Brds/  7 Lfts/358 Miles/   4.0 Pts
+
+ 64.  127   IF 25 VLP   BCK  H     3.0 Pts  1 race(s)  244 Miles S&J Mulinio         
+   -ARCADE 9-27-25        09/28/2025  18/ 102 Brds/ 14 Lfts/244 Miles/   3.0 Pts
+
+ 65.  303   AU 25 CRAB  BBSP C     3.0 Pts  1 race(s)  278 Miles GEIGER BROS LOFT    
+   -WESTFIELD 2 10-11-25  10/12/2025  18/  61 Brds/ 10 Lfts/278 Miles/   3.0 Pts
+
+ 66.  607   AU 25 NCC              3.0 Pts  1 race(s)  287 Miles TOM SIT             
+   -WESTFIELD 10-4 COMB   10/05/2025  18/  63 Brds/ 13 Lfts/287 Miles/   3.0 Pts
+
+ 67.   76   IF 25 SCH   DC   H     2.0 Pts  1 race(s)  358 Miles EWA LOFT            
+   -ASHTABULA OH YOUNG    10/17/2025  19/  71 Brds/  7 Lfts/358 Miles/   2.0 Pts
+
+ 68.  207   IF 25 H     GRIZ H     2.0 Pts  1 race(s)  243 Miles LaDuke & Son        
+   -ARCADE 9-27-25        09/28/2025  19/ 102 Brds/ 14 Lfts/243 Miles/   2.0 Pts
+
+ 69.   33   AU 25 NCC   DC   H     1.0 Pts  1 race(s)  237 Miles SHO-TIME            
+   -ARCADE 9-27-25        09/28/2025  20/ 102 Brds/ 14 Lfts/237 Miles/   1.0 Pts
+
+ 70.  271   IF 25 SCH   DC   H     1.0 Pts  1 race(s)  322 Miles BUTTON HILL LOFT    
+   -ASHTABULA OH YOUNG    10/17/2025  20/  71 Brds/  7 Lfts/322 Miles/   1.0 Pts

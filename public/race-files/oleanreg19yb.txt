@@ -1,0 +1,106 @@
+WinSpeed-1                           SCH CLUB                    09/23/19-20:17
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: OLEAN NY 9-22-19 SCH           Young Bird Race            Flown: 09/23/2019
+Release(A): 10:00  Birds: 180   Lofts: 12             Station: OLEAN NY 9-22-19
+Weather (Rel) PARLY CLD, SSW 2, 52 degrees  (Arr) CLEAR, SSW 4, 70 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 HARDLUCK L/15  310   IF 19 SCH   RC   C 14:42:03 226.655 00.00 1414.333  20
+  2 CHESTER LO/20  388   IF 19 SCH   DCWF H 14:49:46 224.854 09.57 1365.728  19
+  3 CHESTER LOVE  1779   IF 19 SCH        H 14:49:48  2/ 20  09.59 1365.571  18
+  4 KAZIK/18      1626   IF 19 SCH   BB   C 14:56:22 229.500 10.46 1362.904  17
+  5 KAZIK         1669   IF 19 SCH   BB   C 14:58:13  2/ 18  12.37 1354.449  16
+  6 KAZIK         1668   IF 19 SCH   BC   H 14:58:39  3/ 18  13.03 1352.484  15
+  7 SHO-TIME/16     27   IF 19 SCH   BC     15:10:59 237.468 15.28 1343.940  14
+  8 KAZIK         1630   IF 19 SCH   WHT    15:03:22  4/ 18  17.46 1331.456  13
+  9 Dessingue /13  757   IF 19 SCH   BB   H 15:34:02 251.414 21.10 1324.684  12
+ 10 HARDLUCK LOFT  225   IF 19 SCH   BBWF C 15:02:13  2/ 15  20.10 1319.956  11
+ 11 ERGLIS/25     63522  IF 19 E     RC   H 15:29:41 245.395 24.18 1310.028  10
+ 12 Dessingue Lof 1222   IF 19 SCH   BB   H 15:39:14  2/ 13  26.22 1304.379   9
+ 13 DESSINGUE J/6  742   IF 19 SCH   BSP  H 15:39:15 251.414 26.23 1304.315   8
+ 14 Szady/25      1349   IF 19 SCH   BC   H 15:14:43 231.565 26.33 1294.988   7
+ 15 HARDLUCK LOFT  226   IF 19 SCH   BC   C 15:17:46  3/ 15  35.43 1255.363   6
+ 16 CHESTER LOVE  1739   IF 19 SCH   DCWF   15:21:06  3/ 20  41.17 1232.458   5
+ 17 Szady          112   IF 19 SCH   BC   H 15:32:41  2/ 25  44.31 1225.051   4
+ 18 KAZIK          435   IF 19 SCH   SIL    15:29:46  5/ 18  44.10 1224.864   3
+--------------------------------- Above are 10 percent ------------------------
+ 19 KAZIK         1613   IF 19 SCH   BB   H 15:29:50  6/ 18  44.14 1224.616   2
+ 20 Szady         1356   IF 19 SCH   BC   H 15:33:01  3/ 25  44.51 1223.825   1
+ 21 Szady         1347   IF 19 SCH   BB   H 15:33:08  4/ 25  44.58 1223.397   0
+ 22 ERGLIS          25   IF 19 EMPR  BC   H 15:53:59  2/ 25  48.36 1220.098   0
+ 23 KAZIK         1667   IF 19 SCH   SIL    15:31:24  7/ 18  45.48 1218.827   0
+ 24 SHO-TIME       224   IF 19 SCH   BC   H 15:43:28  2/ 16  47.57 1216.837   0
+ 25 SHO-TIME        28   IF 19 SCH   PEN    15:44:33  3/ 16  49.02 1213.011   0
+ 26 DESSINGUE JR  1431   IF 19 SCH   SPWF H 16:05:16  2/  6  52.24 1211.413   0
+ 27 ERGLIS          15   IF 19 EMPR  BLK  H 16:07:31  3/ 25  01:02 1175.170   0
+ 28 CHESTER LOVE   387   IF 19 SCH   BC   H 15:44:33  4/ 20  01:04 1148.577   0
+ 29 Szady         1373   IF 19 SCH   BB   H 15:57:23  5/ 25  01:09 1140.384   0
+ 30 LaDuke & So/9  352   IF 19 SCH   BC   H 16:23:05 247.216 01:15 1135.786   0
+ 31 HARDLUCK LOFT  309   IF 19 SCH   RC   H 15:52:32  4/ 15  01:10 1131.560   0
+ 32 Dessingue Lof 1241   IF 19 SCH   BCK  H 16:31:34  3/ 13  01:18 1130.047   0
+ 33 Szady         1308   IF 19 SCH   BB   H 16:03:58  6/ 25  01:15 1119.757   0
+ 34 Szady          719   IF 19 SCH   BB   H 16:04:03  7/ 25  01:15 1119.501   0
+ 35 HARDLUCK LOFT  243   IF 19 SCH   BB   C 15:56:50  5/ 15  01:14 1117.924   0
+ 36 S&J Mulinio/5   81   IF 19 SCH   BC   H 16:39:05 249.451 01:28 1100.107   0
+--------------------------------- Above are 20 percent ------------------------
+ 37 ERGLIS          28   IF 19 EMPR  INDC H 16:36:19  4/ 25  01:30 1089.771   0
+ 38 Dessingue Lof 1215   IF 19 SCH   BB   H 16:46:44  4/ 13  01:33 1087.909   0
+ 39 ERGLIS         126   IF 19 EMPR  BC   H 16:37:18  5/ 25  01:31 1087.074   0
+ 40 SHO-TIME      63528  AU 19 ARPU  CHOC   16:24:58  4/ 16  01:29 1085.660   0
+ 41 SHO-TIME      3389   IF 19 BONA  SISP H 16:26:08  5/ 16  01:30 1082.380   0
+ 42 SHO-TIME        32   IF 19 SCH   RC     16:27:23  6/ 16  01:31 1078.887   0
+ 43 DESSINGUE JR  1239   IF 19 SCH   BCK  H 16:53:14  3/  6  01:40 1070.796   0
+ 44 HARDLUCK LOFT   99   IF 19 SCH   SISP H 16:19:43  6/ 15  01:37 1050.553   0
+ 45 KAZIK         1632   IF 19 SCH   BB     16:24:46  8/ 18  01:39 1049.777   0
+ 46 RONS LOFT/10  2238   AU 19 FOY   BBAR   16:07:37 218.024 01:36 1043.811   0
+ 47 RONS LOFT      817   IF 19 SCH   BLCK   16:07:49  2/ 10  01:36 1043.244   0
+ 48 Dessingue Lof  755   IF 19 SCH   BCK  H 17:10:46  5/ 13  01:57 1027.212   0
+ 49 RONS LOFT      805   IF 19 SCH   GRIZ   16:13:51  3/ 10  01:42 1026.408   0
+ 50 Szady         1038   IF 19 SCH   BC   H 16:38:12  8/ 25  01:50 1023.491   0
+ 51 S&J Mulinio   1281   IF 19 SCH   BB   H 17:10:43  2/  5  02:00 1019.312   0
+ 52 Szady         1398   IF 19 SCH   BB   H 16:53:25  9/ 25  02:05  985.819   0
+ 53 LaDuke & Son   356   IF 19 SCH   BC   C 17:31:47  2/  9  02:24  963.074   0
+ 54 SHO-TIME       733   IF 19 SCH   BBSP H 17:16:43  7/ 16  02:21  957.011   0
+ 55 SHO-TIME      14150  AU 19 ARPU  CHOC H 17:16:48  8/ 16  02:21  956.829   0
+ 56 Dessingue Lof 2418   IF 19 NHF   BCK    17:44:00  6/ 13  02:31  953.639   0
+ 57 ERGLIS         110   IF 19 EMPR  DKCK H 17:34:24  6/ 25  02:29  950.472   0
+WinSpeed-1                    NORTHERN CATSKILL CLUB             09/23/19-20:17
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: OLEAN NY 9-22-19 SCH           Young Bird Race            Flown: 09/23/2019
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 58 Szady           32   AU 19 SYR   BC   H 17:11:09 10/ 25  02:22  945.272   0
+ 59 ERGLIS         114   IF 19 EMPR  INDC H 17:40:47  7/ 25  02:35  937.305   0
+ 60 ERGLIS         118   IF 19 EMPR  BB   H 17:40:59  8/ 25  02:35  936.898   0
+ 61 HARDLUCK LOFT  312   IF 19 SCH   BC   C 17:17:42  7/ 15  02:35  911.384   0
+ 62 HARDLUCK LOFT  181   IF 19 SCH   BB   C 17:17:44  8/ 15  02:35  911.314   0
+ 63 ERGLIS           6   IF 19 EMPR  BBWF H 18:02:08  9/ 25  02:56  895.799   0
+ 64 LaDuke & Son   297   IF 19 SCH   GRIZ H 18:15:14  3/  9  03:07  878.577   0
+ 65 LaDuke & Son   145   IF 19 SCH   GRIZ C 18:15:21  4/  9  03:07  878.371   0
+ 66 Dessingue Lof 2424   IF 19 NHF   BCK  H 18:32:07  7/ 13  03:19  864.039   0
+ 67 HARDLUCK LOFT  546   IF 19 SCH   SIL  H 17:45:43  9/ 15  03:03  856.556   0
+ 68 LaDuke & Son   555   IF 19 SCH   GRIZ H 18:34:17  5/  9  03:26  846.033   0
+ 69 CHESTER LOVE  1732   IF 19 SCH   CHOC   17:56:49  5/ 20  03:17  829.968   0
+ 70 SHO-TIME       598   IF 19 SCH   BC   H 18:35:06  9/ 16  03:39  811.382   0
+ 71 Szady         1311   IF 19 SCH   BC   H 18:28:48 11/ 25  03:40  801.011   0
+ 72 HARDLUCK LOFT  543   IF 19 SCH   BB   H 18:28:13 10/ 15  03:46  784.926   0
+ 73 KAZIK         1614   IF 19 SCH   BB     18:43:35  9/ 18  03:57  771.452   0
+ 74 S&J Mulinio   1284   IF 19 SCH   BC   H-07:36:24  3/  5  05:36  678.150   0
+ 75 Dessingue Lof 1048   IF 19 SCH   BBWF H-08:14:41  8/ 13  06:12  645.325   0
+ 76 Dessingue Lof 2425   IF 19 NHF   BCWF H-08:40:01  9/ 13  06:38  622.332   0
+ 77 S&J Mulinio   1280   IF 19 SCH   BPD  H-08:36:14  4/  5  06:36  620.778   0
+ 78 Dessingue Lof 2421   IF 19 NHF   RCK  H-09:34:50 10/ 13  07:32  577.787   0
+ 79 Szady         1319   IF 19 SCH   BBSP H-08:51:52 12/ 25  07:14  563.803   0
+ 80 Szady         1396   IF 19 SCH   RC   H-08:51:52 13/ 25  07:14  563.803   0
+ 81 LaDuke & Son   561   IF 19 SCH   CHSP C-09:47:29  6/  9  07:50  558.908   0
+ 82 SHO-TIME      14156  AU 19 ARPU  BC    -09:20:23 10/ 16  07:35  556.231   0
+ 83 SHO-TIME      23905  AU 19 JEDD  BB   H-09:20:59 11/ 16  07:36  555.787   0
+ 84 Szady           33   IF 19 SCH   BC   H-09:14:08 14/ 25  07:36  546.955   0
+ 85 SHO-TIME       114   IF 19 SCH   BC   C-10:51:31 12/ 16  09:07  496.065   0
+ 86 SHO-TIME       777   IF 19 SCH   BC   H-13:43:45 13/ 16  11:59  411.868   0
+ 87 Szady          728   IF 19 SCH   BB   H-13:18:44 15/ 25  11:41  411.782   0
+-------------------------------------------------------------------------------
+No clockings were reported from THANKS TO JIM out of 18 entries.

@@ -1,0 +1,26 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/21-18:47
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD NY                 Young Bird Race            Flown: 10/10/2021
+Release(A): 09:05  Birds: 27    Lofts: 6                  Station: WESTFIELD NY
+Weather (Rel) CLOUDY, SSE 11 MPH, 55 degrees  (Arr) WINDY, SSE 15 MPH, 67 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Northcrest /4 1485   IF 21 CMC   WHTE H 16:28:05 287.511 00.00 1142.002  20
+  2 Hardluck Lo/8 21868  AU 21 ARPU  BC   C 16:22:52 280.531 05.31 1127.589  19
+  3 Hardluck Loft 21874  AU 21 ARPU  BB   H 16:22:54  2/  8  05.34 1127.474  18
+--------------------------------- Above are 10 percent ------------------------
+  4 Sho-Time Lo/5 1310   IF 21 SCH   BC   H 16:45:22 293.575 07.55 1122.344  17
+  5 Sho-Time Loft 1302   IF 21 SCH   BB   H 16:54:59  2/  5  17.33 1099.356  16
+  6 LaDuke & So/3 15203  AL 21 FOYS  BB   H 17:13:01 303.566 20.10 1094.775  15
+--------------------------------- Above are 20 percent ------------------------
+  7 Hardluck Loft 2713   IF 21 SCH   BB   H 16:39:30  3/  8  22.09 1086.315  14
+  8 Sho-Time Loft 1338   IF 21 SCH   BB   H 17:01:52  3/  5  24.26 1083.488  13
+  9 Hardluck Loft 21875  AU 21 ARPU  BBWF C 16:43:58  4/  8  26.37 1075.735  12
+ 10 Northcrest Lo 1486   IF 21 CMC   BB   H 17:02:24  2/  4  34.19 1059.915  11
+ 11 Sho-Time Loft 1329   IF 21 SCH   BC   H 17:47:44  4/  5  01:10  988.427  10
+ 12 RONS LOFT/3   1233   IF 21 SCH   BC   H 17:31:42 273.865 01:24  951.232   9
+ 13 Hardluck Loft 2814   IF 21 SCH   RC   C-07:48:38  5/  8  03:44  751.904   8
+ 14 Chesterlove/4 1475   IF 21 SCH   BB    -09:44:04 278.764 05:42  635.470   7
+ 15 RONS LOFT     1258   IF 21 SCH   GRIZ H-11:07:36  2/  3  07:13  563.342   6
+ 16 Chesterlove   1478   IF 21 SCH   BB    -13:38:56  2/  4  09:37  487.247   5

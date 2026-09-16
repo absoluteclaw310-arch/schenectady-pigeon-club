@@ -1,0 +1,148 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            08/20/18-13:30
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: SYRACUSE                     Young Bird Race            Flown: 08/19/2018
+Release(A): 09:15  Birds: 230   Lofts: 12                     Station: SYRACUSE
+Weather (Rel) SUNNY, N 2 MPH, 65 degrees  (Arr) SUNNY, NNE 5 MPH, 75 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 KAZIK/24      1761   IF 18 SCH          12:22:58 113.677 00.00 1064.402  20
+  2 KAZIK          854   IF 18 SCH          12:23:01  2/ 24  00.03 1064.119  19
+  3 Chesterlov/20 1013   IF 18 SCH          12:16:23 109.592 00.10 1063.392  18
+  4 Chesterlove   1762   IF 18 SCH          12:16:24  2/ 20  00.11 1063.295  17
+  5 Chesterlove    858   IF 18 FSJ          12:16:25  3/ 20  00.12 1063.197  16
+  6 KAZIK         1325   IF 18 SCH          12:23:18  3/ 24  00.20 1062.518  15
+  7 Creekside /16  825   IF 18 SCH   VELV   12:32:04 118.843 00.33 1061.385  14
+  8 KAZIK          616   IF 18 SCH          12:23:35  4/ 24  00.37 1060.922  13
+  9 Creekside lof 1343   IF 18 SCH   BC     12:32:40  2/ 16  01.09 1058.164  12
+ 10 KAZIK         1962   IF 18 SCH          12:24:20  5/ 24  01.21 1056.719  11
+ 11 KAZIK           11   AU 18 UTK          12:24:40  6/ 24  01.42 1054.862  10
+ 12 Creekside lof   16   IF 18 CC    BB     12:35:36  3/ 16  04.05 1042.690   9
+ 13 Creekside lof 1841   IF 18 SCH   RC     12:37:01  4/ 16  05.30 1035.378   8
+ 14 MANGE MOOS/10 1840   IF 18 SCH   BB   H 12:39:46 119.573 07.04 1027.641   7
+ 15 Sho-Time L/16 1617   IF 18 SCH   BC   H 13:05:04 129.250 16.21  988.758   6
+ 16 Sho-Time Loft 1631   IF 18 SCH   BC   C 13:05:10  2/ 16  16.27  988.264   5
+ 17 Sho-Time Loft 1616   IF 18 SCH   BB   H 13:05:14  3/ 16  16.31  988.013   4
+ 18 TAll Tree /25 1901   IF 18 SCH   BB     12:53:13 121.754 16.54  981.961   3
+ 19 TAll Tree lof 1338   IF 18 SCH   BB     12:53:17  2/ 25  16.58  981.661   2
+ 20 TAll Tree lof  859   IF 18 SCH   RC     12:53:21  3/ 25  17.02  981.361   1
+ 21 TAll Tree lof 1006   IF 18 SCH   VLVT   12:53:28  4/ 25  17.09  980.837   0
+ 22 D&L KNIGHT/20 1805   IF 18 SCH   BC   H 12:57:26 123.562 18.08  977.613   0
+ 23 Chesterlove    258   AU 18 SYR          12:33:25  4/ 20  17.12  972.104   0
+--------------------------------- Above are 10 percent ------------------------
+ 24 MANGE MOOSE   1785   IF 18 SCH   BC   H 12:51:45  2/ 10  19.03  970.857   0
+ 25 MANGE MOOSE   1777   IF 18 SCH   BBWF H 12:51:46  3/ 10  19.04  970.767   0
+ 26 MANGE MOOSE   1835   IF 18 SCH   BB   H 12:51:50  4/ 10  19.08  970.484   0
+ 27 KAZIK          607   IF 18 SCH          12:41:13  7/ 24  18.15  970.204   0
+ 28 KAZIK         1703   IF 18 SCH          12:41:22  8/ 24  18.23  969.498   0
+ 29 KAZIK         1934   IF 18 SCH          12:41:32  9/ 24  18.34  968.716   0
+ 30 Hardluck L/25 1098   IF 18 SCH   BBWF H 12:37:24 111.198 18.33  966.853   0
+ 31 Hardluck Loft 1831   IF 18 SCH   BB   C 12:38:41  2/ 25  19.49  960.808   0
+ 32 TAll Tree lof 1015   IF 18 SCH   BB     12:58:06  5/ 25  21.47  960.465   0
+ 33 TAll Tree lof 1023   IF 18 SCH   BC     12:58:13  6/ 25  21.54  959.963   0
+ 34 Chesterlove    894   IF 18 SCH          12:36:14  5/ 20  20.01  958.498   0
+ 35 Chesterlove   1740   IF 18 SCH          12:36:44  6/ 20  20.31  956.122   0
+ 36 Creekside lof  824   IF 18 SCH   SIL    12:55:03  5/ 16  23.32  950.528   0
+ 37 Sho-Time Loft 1614   IF 18 SCH   BC   C 13:14:52  4/ 16  26.09  948.341   0
+ 38 RONS LOFT/25  1260   IF 18 SCH   GRIZ   12:41:56 111.335 22.50  946.922   0
+ 39 RONS LOFT     1238   IF 18 SCH   BB     12:42:19  2/ 25  23.13  945.171   0
+ 40 RONS LOFT     1249   IF 18 SCH   WHTE   12:42:41  3/ 25  23.35  943.502   0
+ 41 RONS LOFT     1235   IF 18 SCH   SIL    12:43:45  4/ 25  24.39  938.681   0
+ 42 RONS LOFT     1285   IF 18 SCH   BB     12:43:45  5/ 25  24.39  938.681   0
+ 43 RONS LOFT     1258   IF 18 SCH   WHIT   12:44:04  6/ 25  24.58  937.259   0
+ 44 D&L KNIGHTES  1892   IF 18 SCH   BC   H 13:07:14  2/ 20  27.56  936.371   0
+ 45 D&L KNIGHTES   764   IF 18 NCC   BB   H 13:07:54  3/ 20  28.36  933.664   0
+ 46 Hardluck Loft 24105  AU 18 ARPU  BB   H 12:44:38  3/ 25  25.46  933.514   0
+--------------------------------- Above are 20 percent ------------------------
+ 47 TAll Tree lof 1113   IF 18 SCH   BB     13:06:46  7/ 25  30.27  924.547   0
+ 48 TAll Tree lof 1904   IF 18 SCH   BC     13:11:39  8/ 25  35.20  905.468   0
+ 49 Hardluck Loft 1929   IF 18 SCH   BB   C 12:51:19  4/ 25  32.28  904.650   0
+ 50 Creekside lof  406   IF 18 S     BBSP   13:06:35  6/ 16  35.04  903.190   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            08/20/18-13:30
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: SYRACUSE                     Young Bird Race            Flown: 08/19/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 Schillinge/20   50   IF 18 SCH   BC     13:52:46 142.009 42.57  899.802   0
+ 52 RONS LOFT     1393   IF 18 SCH   WHIT   12:52:48  7/ 25  33.42  899.677   0
+ 53 Schillinger l   34   IF 18 SCH   DCWF   13:52:52  2/ 20  43.03  899.478   0
+ 54 Hardluck Loft 1379   IF 18 SCH   WHTE H 12:53:23  5/ 25  34.32  896.089   0
+ 55 Chesterlove    547   IF 18 SCH          12:51:58  7/ 20  35.45  888.992   0
+ 56 MANGE MOOSE   1826   IF 18 SCH   BB   H 13:12:43  5/ 10  40.01  885.213   0
+ 57 ERGLIS/22       37   IF 18 NHF   BLKC H 13:39:40 132.418 45.44  880.489   0
+ 58 ERGLIS          24   IF 18 NHF   BBWF H 13:41:05  2/ 22  47.08  875.828   0
+ 59 TAll Tree lof  849   IF 18 SCH   BBSP   13:27:39  9/ 25  51.20  848.122   0
+ 60 ERGLIS          30   IF 18 NHF   INDC H 13:54:07  3/ 22  01:00  834.929   0
+ 61 RONS LOFT     1231   IF 18 SCH   VLVT   13:11:22  8/ 25  52.16  829.007   0
+ 62 ERGLIS         820   IF 18 NHCF  BB   H 13:56:08  4/ 22  01:02  828.910   0
+ 63 RONS LOFT     1392   IF 18 SCH   GRIZ   13:11:35  9/ 25  52.29  828.248   0
+ 64 ERGLIS         217   IF 18 EMPR  BLK  H 13:57:04  5/ 22  01:03  826.192   0
+ 65 RONS LOFT     1254   IF 18 SCH   WHIT   13:16:32 10/ 25  57.26  811.274   0
+ 66 RONS LOFT     1226   IF 18 SCH   BC     13:20:19 11/ 25  01:01  798.762   0
+ 67 RONS LOFT     1247   IF 18 SCH   BC     13:24:17 12/ 25  01:05  786.052   0
+ 68 Hardluck Loft 1058   IF 18 SCH   BC   C 13:24:53  6/ 25  01:06  783.159   0
+ 69 ERGLIS         131   IF 18 EMPR  INDC H 14:14:45  6/ 22  01:20  777.489   0
+ 70 ERGLIS          38   IF 18 NHF   BB   H 14:18:15  7/ 22  01:24  768.506   0
+ 71 Schillinger l   36   IF 18 SCH   BC     14:41:12  3/ 20  01:31  766.202   0
+ 72 ERGLIS         125   IF 18 EMPR  BC   H 14:20:40  8/ 22  01:26  762.446   0
+ 73 RONS LOFT     1255   IF 18 SCH          13:38:23 13/ 25  01:19  743.972   0
+ 74 Sho-Time Loft 1664   IF 18 SCH   BB   H 14:25:31  5/ 16  01:36  732.559   0
+ 75 Hardluck Loft  339   IF 18 EMP   GRIZ C 13:44:15  7/ 25  01:25  726.793   0
+ 76 Sho-Time Loft 1663   IF 18 SCH   PEN  H 14:29:28  6/ 16  01:40  723.373   0
+ 77 Sho-Time Loft 1051   IF 18 SCH   BC   C 14:54:04  7/ 16  02:05  670.871   0
+ 78 MANGE MOOSE   1781   IF 18 SCH   RC   H 14:31:21  6/ 10  01:58  665.200   0
+ 79 TAll Tree lof 1910   IF 18 SCH   BB     14:37:09 10/ 25  02:00  665.176   0
+ 80 TAll Tree lof 1020   IF 18 SCH   BC     14:37:13 11/ 25  02:00  665.038   0
+ 81 TAll Tree lof 1909   IF 18 SCH   SIL    14:37:17 12/ 25  02:00  664.901   0
+ 82 TAll Tree lof 1016   IF 18 SCH   BB     14:37:24 13/ 25  02:01  664.660   0
+ 83 Sho-Time Loft 1623   IF 18 SCH   BB   C 15:00:46  8/ 16  02:12  657.888   0
+ 84 TAll Tree lof   13   IF 18 CMC   BB     14:40:59 14/ 25  02:04  657.353   0
+ 85 KAZIK          961   IF 18 NCC          14:19:28 10/ 24  01:56  657.123   0
+ 86 KAZIK         1502   IF 18 CMC          14:21:24 11/ 24  01:58  652.977   0
+ 87 TAll Tree lof 1019   IF 18 SCH   SIL    14:43:59 15/ 25  02:07  651.358   0
+ 88 ERGLIS         126   IF 18 EMPR  BC   H 15:15:10  9/ 22  02:21  647.064   0
+ 89 TAll Tree lof 1022   IF 18 SCH   BB     14:51:11 16/ 25  02:14  637.407   0
+ 90 Hardluck Loft  132   IF 18 NCC   BB   H 14:22:15  8/ 25  02:03  636.936   0
+ 91 Chesterlove   1827   IF 18 SCH          14:23:22  8/ 20  02:07  625.495   0
+ 92 Chesterlove    256   IF 18 SCH          14:27:09  9/ 20  02:10  617.913   0
+ 93 TAll Tree lof   17   IF 18 CMC   BBWF   15:05:02 17/ 25  02:28  612.184   0
+ 94 Creekside lof  874   IF 18 SCH   BB     14:57:52  7/ 16  02:26  610.044   0
+ 95 RONS LOFT     1257   IF 18 SCH   RC     14:36:25 14/ 25  02:17  609.644   0
+ 96 Hardluck Loft 1093   IF 18 SCH   BB   H 14:38:36  9/ 25  02:19  604.766   0
+ 97 Hardluck Loft  852   IF 18 SCH   SIL  C 14:47:45 10/ 25  02:28  588.137   0
+ 98 ERGLIS         817   IF 18 NHCF  BB   H 15:57:40 10/ 22  03:03  578.764   0
+ 99 KAZIK         1303   IF 18 SCH          15:09:09 12/ 24  02:46  564.936   0
+100 RONS LOFT     1244   IF 18 SCH   BC     15:03:54 15/ 25  02:44  561.621   0
+101 ERGLIS          16   IF 18 NHF   REDC H 16:15:19 11/ 22  03:21  554.454   0
+102 RONS LOFT     1246   IF 18 SCH   SIL    15:08:44 16/ 25  02:49  553.948   0
+103 Creekside lof 1816   IF 18 SCH   BC     15:35:18  8/ 16  03:03  549.996   0
+104 Sho-Time Loft 1628   IF 18 SCH   BB   H 16:14:28  9/ 16  03:25  542.293   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            08/20/18-13:30
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: SYRACUSE                     Young Bird Race            Flown: 08/19/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+105 TAll Tree lof  827   IF 18 SCH   BB     15:54:15 18/ 25  03:17  536.712   0
+106 Thank God 4/7  203   IF 18 CMC          17:03:05 137.299 04:01  516.245   0
+107 Creekside lof 1345   IF 18 SCH   BC     16:04:08  9/ 16  03:32  511.236   0
+108 Creekside lof 1884   IF 18 SCH   BB     16:04:27 10/ 16  03:32  510.841   0
+109 Creekside lof 1842   IF 18 SCH   RC     16:06:22 11/ 16  03:34  508.460   0
+110 Thank God 4 J 2008   IF 18 SCH          17:19:40  2/  7  04:17  498.581   0
+111 Hardluck Loft 1765   IF 18 SCH   BB   H 16:08:19 11/ 25  03:49  473.491   0
+112 Hardluck Loft 1933   IF 18 SCH   SIL  C 16:12:54 12/ 25  03:54  468.290   0
+113 Hardluck Loft 1070   IF 18 SCH   BB   C 16:18:11 13/ 25  03:59  462.443   0
+114 Hardluck Loft 1383   IF 18 SCH   BB   H 16:28:01 14/ 25  04:09  451.946   0
+115 TAll Tree lof 1017   IF 18 SCH   GRIZ   17:34:52 19/ 25  04:58  428.686   0
+116 Hardluck Loft 1384   IF 18 SCH   BB   H 16:54:46 15/ 25  04:35  425.667   0
+117 TAll Tree lof 1018   IF 18 SCH   SIL    17:55:56 20/ 25  05:19  411.348   0
+118 ERGLIS          33   IF 18 NHF   BC   H 18:44:10 12/ 22  05:50  409.459   0
+119 Hardluck Loft 1066   IF 18 SCH   BB   H 17:29:43 16/ 25  05:10  395.583   0
+120 D&L KNIGHTES  1821   IF 18 SCH   BLK  H 18:35:13  4/ 20  05:55  388.177   0
+121 Hardluck Loft  133   IF 18 SCH   BC   C 18:14:10 17/ 25  05:55  362.974   0
+122 Hardluck Loft 1063   IF 18 SCH   BB   H 18:36:36 18/ 25  06:17  348.474   0
+123 RONS LOFT     1267   IF 18 SCH   BB     18:43:59 17/ 25  06:24  344.386   0
+124 TAll Tree lof 1725   AU 18 ARPU  BCSP   20:08:05 21/ 25  07:31  328.115   0
+125 ERGLIS         106   IF 18 EMPR  ANDA H-07:40:10 13/ 22  08:55  309.020   0
+126 Sho-Time Loft 1061   IF 18 SCH   BBSP H-08:30:19 10/ 16  09:50  282.820   0

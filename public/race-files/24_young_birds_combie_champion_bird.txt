@@ -1,0 +1,82 @@
+WinSpeed-3                       NCC SCH COMBINE                  10/27/24-11:13
+                      Champion Bird Report (Customize Points)             Page 1
+                            Open and Junior Category
+                                    Young Birds
+
+Champion Bird includes: Hens & Cocks   C Releases
+Calculated on Short & Middle & Long Distance Races
+
+  1.   55   IF 24 NCC   BB   H    42.0 Pts  3 race(s)  803 Miles GEIGER BROS LOFT    
+  2.   38   IF 24 NCC   BB   C    33.0 Pts  2 race(s)  525 Miles GEIGER BROS LOFT    
+  3.   28   AU 24 NCC   BCWF H    31.0 Pts  2 race(s)  356 Miles BUTTON HILL LOFT    
+  4.  793   IF 24 SCH   BC   H    31.0 Pts  3 race(s)  741 Miles BUTTON HILL LOFT    
+  5.   53   IF 24 NCC   BC   C    30.0 Pts  3 race(s)  868 Miles GEIGER BROS LOFT    
+  6.  667   IF 24 SCH             30.0 Pts  2 race(s)  746 Miles DESSINGUE JR        
+  7.  415   IF 24 SCH   BC   H    29.0 Pts  2 race(s)  568 Miles HARDLUCK LOFT       
+  8.   46   IF 24 SCH   BC   H    28.0 Pts  2 race(s)  568 Miles HARDLUCK LOFT       
+  9.  153   IF 24 SCH   PNWF H    26.0 Pts  2 race(s)  568 Miles HARDLUCK LOFT       
+ 10.  549   IF 24 SCH   BB   H    24.0 Pts  2 race(s)  513 Miles NORTHCREST Loft     
+ 11.  556   IF 24 SCH   BC   C    24.0 Pts  2 race(s)  568 Miles HARDLUCK LOFT       
+ 12.   74   IF 24 NCC   BB   H    23.0 Pts  2 race(s)  621 Miles GEIGER BROS LOFT    
+ 13.   41   IF 24 SCHO  BBSP H    20.0 Pts  1 race(s)  297 Miles SHO-TIME            
+ 14.   76   IF 24 SCH   BC   H    20.0 Pts  1 race(s)  160 Miles BUTTON HILL LOFT    
+ 15. 4053   AU 24 ALOL  BBWF C    20.0 Pts  1 race(s)  341 Miles CRABAPPLE  LOFT     
+ 16.   17   AU 24 CRAB  BB   H    19.0 Pts  1 race(s)  341 Miles CRABAPPLE  LOFT     
+ 17.   23   AU 24 CRAB  BB   H    19.0 Pts  1 race(s)  274 Miles RONS LOFT           
+ 18.   59   IF 24 SCH   BB   C    19.0 Pts  1 race(s)  220 Miles HARDLUCK LOFT       
+ 19.   59   AU 24 NCC   BB   H    18.0 Pts  1 race(s)  306 Miles Dessingue Loft      
+ 20.   66   AU 24 NCC   BBWF H    17.0 Pts  1 race(s)  306 Miles Dessingue Loft      
+ 21.   71   IF 24 NCC   BB   H    17.0 Pts  3 race(s)  804 Miles GEIGER BROS LOFT    
+ 22.  441   IF 24 SCH   BB   H    17.0 Pts  1 race(s)  200 Miles EWA LOFT            
+ 23.  646   AU 24 NCC   BB   H    17.0 Pts  2 race(s)  621 Miles GEIGER BROS LOFT    
+ 24.  784   IF 24 SCH   GRIZ H    17.0 Pts  1 race(s)  324 Miles BUTTON HILL LOFT    
+ 25.  827   IF 24 SCH   BB   C    17.0 Pts  1 race(s)  360 Miles EWA LOFT            
+ 26.   11   IF 24 NCC   BB   C    16.0 Pts  2 race(s)  526 Miles GEIGER BROS LOFT    
+ 27.   32   AU 24 NCC   BBSP C    16.0 Pts  1 race(s)  184 Miles HARDLUCK LOFT       
+ 28.  172   IF 24 SCH   GRIZ C    16.0 Pts  1 race(s)  360 Miles EWA LOFT            
+ 29.  266   IF 24 SCH   BLK  H    16.0 Pts  1 race(s)  360 Miles EWA LOFT            
+ 30.   49   IF 24 SCHO  BB   H    15.0 Pts  1 race(s)  297 Miles SHO-TIME            
+ 31.   52   AU 24 NCC   SISP H    15.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+ 32.  217   AU 24 BMC   BB   H    15.0 Pts  1 race(s)  331 Miles 3 COUSINS LOFT      
+ 33.  285   IF 24 SCH   SIL  C    15.0 Pts  1 race(s)  184 Miles HARDLUCK LOFT       
+ 34.  306   IF 24 SCH   BC   H    15.0 Pts  2 race(s)  596 Miles EWA LOFT            
+ 35.  309   IF 24 SCH   GRIZ H    14.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+ 36.  414   IF 24 SCH   BB   H    14.0 Pts  1 race(s)  170 Miles BAJOR FAMLY LOFT    
+ 37.  563   IF 24 SCH   BB   C    14.0 Pts  2 race(s)  628 Miles HARDLUCK LOFT       
+ 38.  666   IF 24 SCH   BCK  H    14.0 Pts  1 race(s)  306 Miles DESSINGUE JR        
+ 39.   36   IF 24 NCC   BB   H    13.0 Pts  1 race(s)  278 Miles GEIGER BROS LOFT    
+ 40.  315   IF 24 SCH             13.0 Pts  1 race(s)  373 Miles Dessingue Loft      
+ 41.   50   IF 24 NCC   BB   H    12.0 Pts  1 race(s)  183 Miles GEIGER BROS LOFT    
+ 42.   77   AU 24 PJ    BB   C    12.0 Pts  1 race(s)  348 Miles HARDLUCK LOFT       
+ 43.  251   IF 24 SCH   BB   H    12.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+ 44.  310   IF 24 SCH   SIL  H    11.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+ 45.    7   AU 24 NCC   BB   H    10.0 Pts  1 race(s)  183 Miles GEIGER BROS LOFT    
+ 46.  174   IF 24 SCH   BB   H    10.0 Pts  1 race(s)  196 Miles BUTTON HILL LOFT    
+ 47.  422   IF 24 SCH   BB   H    10.0 Pts  1 race(s)  297 Miles SHO-TIME            
+ 48.  733   IF 24 SCH   BB   H    10.0 Pts  1 race(s)  346 Miles CHESTER LOVE        
+ 49.   13   AU 24 SHO   BBSP H     9.0 Pts  1 race(s)  297 Miles SHO-TIME            
+ 50.   79   AU 24 NCC   BB   H     9.0 Pts  1 race(s)  226 Miles NORTHCREST Loft     
+ 51.  145   IF 24 SCH   GRIZ H     9.0 Pts  1 race(s)  353 Miles NORTHCREST Loft     
+ 52.  647   AU 24 NCC   DC   H     9.0 Pts  1 race(s)  183 Miles GEIGER BROS LOFT    
+ 53.   27   AU 24 SHO   BB   H     8.0 Pts  1 race(s)  297 Miles SHO-TIME            
+ 54.  520   IF 24 SCH   BB   H     8.0 Pts  1 race(s)  190 Miles NORTHCREST Loft     
+ 55.  534   IF 24 SCH   BC   H     8.0 Pts  1 race(s)  353 Miles NORTHCREST Loft     
+ 56.   46   AU 24 NCC   DC   H     7.0 Pts  1 race(s)  265 Miles BAJOR FAMLY LOFT    
+ 57.  305   IF 24 SCH   BC   C     7.0 Pts  1 race(s)  236 Miles EWA LOFT            
+ 58.  526   IF 24 SCH   BCWF H     7.0 Pts  1 race(s)  190 Miles NORTHCREST Loft     
+ 59.  548   IF 24 SCH   BCWF H     7.0 Pts  2 race(s)  416 Miles NORTHCREST Loft     
+ 60.  705   IF 24 SCH   BCWF H     7.0 Pts  1 race(s)  346 Miles CHESTER LOVE        
+ 61.   11   AU 24 NCC   BB   C     5.0 Pts  1 race(s)  236 Miles EWA LOFT            
+                         CHAMPION BIRD REPORT(WinSpeed - 3)           page 2
+
+ 62.  306   AU 24 IMT   RC   H     5.0 Pts  1 race(s)  358 Miles IRON MOUNTAIN       
+ 63.    3   AU 24 EWA   BC   C     4.0 Pts  1 race(s)  236 Miles EWA LOFT            
+ 64.   48   AU 24 NCC   BB   H     4.0 Pts  1 race(s)  170 Miles BAJOR FAMLY LOFT    
+ 65.   87   IF 24 SCH              4.0 Pts  1 race(s)  348 Miles HARDLUCK LOFT       
+ 66.    1   AU 24 CRAB  BB   C     3.0 Pts  1 race(s)  278 Miles CRABAPPLE  LOFT     
+ 67.   14   AU 24 NCC   BB   H     3.0 Pts  1 race(s)  236 Miles EWA LOFT            
+ 68.  447   IF 24 SCH   BB   H     3.0 Pts  1 race(s)  171 Miles 3 COUSINS LOFT      
+ 69.   30   IF 24 SCH   BBSP C     2.0 Pts  1 race(s)  360 Miles EWA LOFT            
+ 70.  257   AU 24 BML   BC   H     2.0 Pts  1 race(s)  236 Miles EWA LOFT            
+ 71.  423   IF 24 SCH   BCK  H     2.0 Pts  1 race(s)  306 Miles Dessingue Loft      
+ 72.   56   IF 24 SCH              1.0 Pts  1 race(s)  373 Miles Dessingue Loft      

@@ -1,0 +1,167 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/20-17:47
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: KIT RACE                     Young Bird Race(Special)   Flown: 10/10/2020
+Release(B): 08:00  Birds: 229   Lofts: 17                 Station: WESTFIELD NY
+Weather (Rel) SUNNY, SSW 17 MPH, 58 degrees  (Arr) SUNNY, SW 11 MPH, 74 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT	BREEDER
+  1 Szady/18       199   IF 20 SCH   BC   H 13:06:05 287.291 00.00 1651.880  20	Shokri Enbawe
+  2 RONS LOFT/17   247   IF 20 SCH   BB   H 12:51:56 273.981 00.01 1651.749  19	Igor Kravchuk
+  3 Szady          200   IF 20 SCH   DC   H 13:06:07  2/ 18  00.02 1651.655  18	Shokri Enbawe
+  4 Szady          515   IF 20 SCH   BB   H 13:06:18  3/ 18  00.13 1650.712  17	Self - 1st ACES WILD
+  5 Szady          352   IF 20 SCH   BC   H 13:07:15  4/ 18  01.09 1645.626  16	Self
+  6 Szady          197   IF 20 SCH   BB   H 13:07:20  5/ 18  01.14 1645.188  15	Bob McKenna
+  7 Szady          411   IF 20 SCH   BC   H 13:07:20  6/ 18  01.14 1645.188  14	Bob Lehman
+  8 Szady          126   IF 20 SCH   BB   H 13:07:20  7/ 18  01.15 1645.135  13	Tom LaDuke
+  9 Sho-Time L/33  522   IF 20 SCH   BB   H 13:16:35 293.692 03.40 1632.662  12 Self - 2nd ACES WILD	
+ 10 Sho-Time Loft   45   IF 20 SCH   BB   H 13:16:37  2/ 33  03.42 1632.533  11	Clarence Pascua
+ 11 Sho-Time Loft  154   IF 20 SCH   CHOC H 13:16:38  3/ 33  03.43 1632.422  10	Scott Reese - 1st FREE BAND
+ 12 Sho-Time Loft  123   IF 20 SCH   BB   H 13:16:40  4/ 33  03.45 1632.276   9	Tom LaDuke
+ 13 Sho-Time Loft   79   IF 20 SCH   BB   H 13:16:40  5/ 33  03.45 1632.241   8	John Spodnick
+ 14 Sho-Time Loft  536   IF 20 SCH   BC   H 13:16:43  6/ 33  03.48 1632.035   7	Self - 3rd ACES WILD
+ 15 Sho-Time Loft  140   IF 20 SCH   DCWF H 13:16:45  7/ 33  03.50 1631.838   6	Keith Delpozza -SECONDCHANCE
+ 16 Sho-Time Loft   12   IF 20 SCH   BC   H 13:16:52  8/ 33  03.57 1631.280   5	Nicholas Zervas
+ 17 Sho-Time Loft  163   IF 20 SCH   PEN  H 13:16:58  9/ 33  04.03 1630.765   4	Jose Garcia
+ 18 Sho-Time Loft  249   AU 20 GSC   BB   H 13:18:34 10/ 33  05.39 1622.549   3	Clarence Pascua
+ 19 Sho-Time Loft  526   IF 20 SCH   RC   H 13:19:53 11/ 33  06.58 1615.871   2	Scott Reese
+ 20 Sho-Time Loft  164   IF 20 SCH   SIL  H 13:20:13 12/ 33  07.18 1614.189   1	Jose Garcia
+ 21 Kazik/17       227   IF 20 SCH   BC     13:09:17 283.395 07.20 1612.671   0	K. Pogorzelski
+ 22 Szady          152   IF 20 SCH   BC   H 13:13:53  8/ 18  07.47 1610.858   0	Scott Reese
+ 23 Sho-Time Loft   80   IF 20 SCH   BB   H 13:24:43 13/ 33  11.48 1591.844   0 John Spodnick
+--------------------------------- Above are 10 percent ------------------------
+ 24 Sho-Time Loft  527   IF 20 SCH   BC   H 13:24:43 14/ 33  11.48 1591.803   0	Self 
+ 25 Sho-Time Loft  138   IF 20 SCH   RED  H 13:24:44 15/ 33  11.49 1591.713   0	Keith Delpozzo
+ 26 Sho-Time Loft  582   IF 20 SCH   BC   H 13:24:46 16/ 33  11.51 1591.533   0	Tom Motyl
+ 27 MANGE MOOS/12  417   IF 20 SCH   CHOC H 13:20:51 288.541 13.25 1582.753   0	Derrick Esquerra
+ 28 Szady          506   IF 20 SCH   BB   H 13:22:44  9/ 18  16.39 1566.637   0	Self
+ 29 Hardluck L/13  517   IF 20 SCH   BB   H 13:15:19 280.629 16.19 1566.338   0 Self
+ 30 Hardluck Loft   71   IF 20 SCH   BC   C 13:15:32  2/ 13  16.33 1565.229   0 Dennis Rehrer
+ 31 RONS LOFT      354   IF 20 FOYS  SBB  H 13:11:45  2/ 17  19.50 1546.738   0 Henry Szady
+ 32 RONS LOFT      226   IF 20 SCH   BB   H 13:11:48  3/ 17  19.53 1546.515   0 K. Pogorzelski
+ 33 Szady          513   IF 20 SCH   BB   H 13:28:44 10/ 18  22.39 1538.060   0 Self
+ 34 Kazik          102   IF 20 SCH   BB     13:24:38  2/ 17  22.41 1536.417   0 Fred Pulifaco
+ 35 S&J Mulinio/4  204   IF 20 SCH   BB   H 13:50:12 305.035 25.13 1532.903   0 E.W. Fredrickson
+ 36 RONS LOFT      119   IF 20 SCH   BBSP H 13:15:35  4/ 17  23.40 1527.951   0 Self - 2nd FREE BAND
+ 37 Larrys Lof/19   65   IF 20 SCH   BB     14:24:35 331.766 31.06 1518.245   0 Mike Zuber
+ 38 Hardluck Loft  240   IF 20 SCH   VLVT H 13:27:13  3/ 13  28.13 1509.375   0 Ron Bachert
+ 39 Hardluck Loft  384   IF 20 SCH   BC   H 13:27:15  4/ 13  28.15 1509.229   0 Steve Mulino - 3rd FREE BAND
+ 40 Kazik           25   IF 20 SCH   BBWF   13:30:44  3/ 17  28.47 1508.079   0 John Tricomi
+ 41 Szady          503   IF 20 SCH   BB   H 13:35:17 11/ 18  29.12 1508.021   0 Self
+ 42 Hardluck Loft  264   IF 20 SCH   SIL  C 13:27:31  5/ 13  28.32 1507.955   0 Self
+ 43 Kazik          621   IF 20 SCH   BC     13:30:47  4/ 17  28.50 1507.851   0 Self
+ 44 Creekside l/6  255   F  20 SCH   BLCH C 13:37:42 287.945 30.54 1500.690   0 Shokri Enbawe
+ 45 Chesterlove/3  446   F  20 SCH   BLCK C 13:27:10 278.864 30.03 1500.143   0 Zayas Cisco
+ 46 Sho-Time Loft  350   IF 20 SCH   BB   H 13:44:53 17/ 33  31.58 1498.712   0 Henry Szady
+--------------------------------- Above are 20 percent ------------------------
+ 47 Kazik          464   IF 20 SCH   BC     13:33:14  5/ 17  31.17 1496.765   0 P. Lagowski
+ 48 Larrys Loft    618   IF 20 SCH   BBWF   14:30:50  2/ 19  37.22 1493.941   0 Self
+ 49 Sho-Time Loft   18   IF 20 SCH   BC   H 13:46:17 18/ 33  33.22 1492.696   0 Joe Rodriguez
+ 50 MANGE MOOSE    607   IF 20 SCH   BC   H 13:40:20  2/ 12  32.54 1492.137   0 Self
+ 51 LaDuke & So/2  133   IF 20 SCH   BBWF H 14:01:06 303.686 37.32 1480.114   0 Self 
+ 52 Szady          511   IF 20 SCH   SIL  H 13:44:42 12/ 18  38.37 1466.804   0 Self
+ 53 Szady           15   IF 20 SCH   DC   H 13:44:43 13/ 18  38.37 1466.769   0 Joe Rodriguez
+ 54 Chesterlove    373   IF 20 SCH   BB     13:35:30  2/  3  38.23 1462.882   0 Steve Mulino
+ 55 MANGE MOOSE    427   IF 20 SCH   BB   H 13:48:14  3/ 12  40.48 1458.287   0 Freydenfelt/Grantham
+ 56 ERGLIS/9        70   IF 20 SCH   BBWF H 14:03:50 300.429 43.45 1453.193   0 Dennis Rehrer
+ 57 Kazik         1547   IF 20 SCH   BB     13:43:19  6/ 17  41.22 1452.804   0 Self
+ 58 Szady          505   IF 20 SCH   BB   H 13:48:39 14/ 18  42.33 1450.214   0 Self
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/20-17:47
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: KIT RACE                     Young Bird Race(Special)   Flown: 10/10/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Szady          577   IF 20 SCH   BB   H 13:48:39 15/ 18  42.33 1450.214   0 Tom Motyl
+ 60 Hardluck Loft  338   IF 20 SCH   BB   H 13:44:17  6/ 13  45.17 1434.569   0 Larry Werth
+ 61 Hardluck Loft  518   IF 20 SCH   BB   H 13:46:19  7/ 13  47.19 1426.146   0 Self
+ 62 Sho-Time Loft  528   IF 20 SCH   BC   H 14:04:03 19/ 33  51.08 1419.829   0 Self
+ 63 Iron Mounta/6  456   IF 20 SCH   BBWF   14:09:22 295.885 54.06 1409.868   0 Self
+ 64 Kazik           26   IF 20 SCH   BC     13:55:36  7/ 17  53.39 1402.620   0 John Tricomi
+ 65 RONS LOFT      232   IF 20 SCH   BB   H 13:45:02  5/ 17  53.07 1397.530   0 George Derfler
+ 66 RONS LOFT      248   IF 20 SCH   DC   H 13:45:17  6/ 17  53.22 1396.538   0 Igor Kravchuk
+ 67 Kazik          451   IF 20 SCH   SIL    13:58:57  8/ 17  57.00 1389.529   0 Self
+ 68 LaDuke & Son   134   IF 20 SCH   CHOC H 14:24:42  2/  2  01:01 1389.298   0 Self
+ 69 MANGE MOOSE      5   IF 20 SCH   BC   H 14:06:12  4/ 12  58.46 1386.729   0 Bob Carney
+ 70 RONS LOFT      274   IF 20 SCH   BC   H 13:48:16  7/ 17  56.21 1384.549   0 Meletios Tsarouhtsis
+ 71 Kazik          104   IF 20 SCH   BB     14:01:19  9/ 17  59.22 1380.428   0 Fred Pulifaco
+ 72 Kazik           54   IF 20 SCH   BC     14:01:20 10/ 17  59.23 1380.364   0 Steve Saurus
+ 73 RONS LOFT      421   IF 20 SCH   WHTE H 13:52:05  8/ 17  01:00 1369.566   0 Peter Meca
+ 74 Creekside lof    4   F  20 SCH   BLBR C 14:11:18  2/  6  01:04 1364.888   0 Bob Carney
+ 75 Szady          151   IF 20 SCH   BB   H 14:15:10 16/ 18  01:09 1347.674   0 Scott Reese
+ 76 Sho-Time Loft  420   IF 20 SCH   BLK  H 14:27:32 20/ 33  01:14 1333.793   0 Derrick Esquerra
+ 77 Sho-Time Loft  429   IF 20 SCH   BC   H 14:27:33 21/ 33  01:14 1333.759   0 Freydenfelt/Grantham
+ 78 Sho-Time Loft  529   IF 20 SCH   BC   H 14:32:07 22/ 33  01:19 1318.197   0 Self
+ 79 Kazik          623   IF 20 SCH   BC     14:23:06 11/ 17  01:21 1301.935   0 Self
+ 80 Larrys Loft     66   IF 20 SCH   BC     15:29:32  3/ 19  01:36 1298.869   0 Mike Zuber
+ 81 Larrys Loft    289   IF 20 SCH   BB     15:29:33  4/ 19  01:36 1298.840   0 Wilberto Aponte
+ 82 Sho-Time Loft  158   IF 20 SCH   BC   H 14:37:59 23/ 33  01:25 1298.783   0 Jose Garcia
+ 83 Sho-Time Loft  532   IF 20 SCH   BB   H 14:38:02 24/ 33  01:25 1298.619   0 Self
+ 84 RONS LOFT      546   IF 20 SCH   GRIZ H 14:15:57  9/ 17  01:24 1282.582   0 Self
+ 85 Ranch Loft/18  320   IF 20 EMP   BB     14:51:02 295.249 01:36 1264.223   0 Steve Mulino
+ 86 Ranch Loft     570   IF 20 SCH   RED    14:57:18  2/ 18  01:42 1245.238   0 Self
+ 87 Kazik          627   IF 20 SCH   SPL    14:41:24 12/ 17  01:39 1242.578   0 Self
+ 88 Kazik          450   IF 20 SCH   GRIZ   14:42:21 13/ 17  01:40 1239.644   0 Self
+ 89 RONS LOFT      579   IF 20 SCH   BB   H 14:29:03 10/ 17  01:37 1239.429   0 Tom Motyl
+ 90 Sho-Time Loft  124   IF 20 SCH   GRIZ H 14:58:08 25/ 33  01:45 1236.160   0 Tom LaDuke
+ 91 Kazik         1557   IF 20 SCH   BLK    14:45:07 14/ 17  01:43 1231.178   0 Self
+ 92 RONS LOFT      364   IF 20 SCH   BB   H 14:32:45 11/ 17  01:40 1227.753   0 Norman Alfieri
+ 93 MANGE MOOSE    171   IF 20 SCH   SIL  H 14:58:55  5/ 12  01:51 1212.240   0 Ollie & Barb
+ 94 ERGLIS         312   IF 20 SCH   BCH  H 15:18:07  2/  9  01:58 1206.822   0 Self
+ 95 MANGE MOOSE      6   IF 20 SCH   BCWF H 15:10:27  6/ 12  02:03 1179.760   0 Bob Carney
+ 96 Iron Mountain  327   IF 20 SCH   BBSP   15:25:41  2/  6  02:10 1168.449   0 Self
+ 97 MANGE MOOSE    287   IF 20 SCH   PIED H 15:22:43  7/ 12  02:15 1147.046   0 Wilberto Aponte
+ 98 Ranch Loft     472   IF 20 SCH   BB     15:34:56  3/ 18  02:20 1142.228   0 Joe Tolpa
+ 99 Ewa Loft/42    187   IF 20 SCH   GRIZ   15:38:46 295.905 02:23 1135.201   0 Self
+100 Ewa Loft       291   IF 20 SCH   BB     15:41:44  2/ 42  02:26 1127.907   0 Wilberto Aponte
+101 Larrys Loft    341   IF 20 SCH   SIL    16:37:46  5/ 19  02:44 1127.700   0 Self
+102 RONS LOFT       22   IF 20 SCH   BC   H 15:07:56 12/ 17  02:16 1126.794   0 Larry Lossee
+103 Hardluck Loft   72   IF 20 SCH   VLVT C 15:18:51  8/ 13  02:19 1125.432   0 Dennis Rehrer
+104 MANGE MOOSE    441   IF 20 SCH   BC   H 15:32:24  8/ 12  02:24 1122.491   0 Zayas Cisco
+105 S&J Mulinio    435   IF 20 SCH   BB   H 16:02:38  2/  4  02:37 1112.308   0 Freydenfelt/Grantham
+106 Larrys Loft    290   IF 20 SCH   BB     16:52:43  6/ 19  02:59 1096.077   0 Wilberto Aponte
+107 DEAN LOFT/6    443   IF 20 SCH   BB     16:54:26 332.016 03:00 1093.399   0 Zayas Cisco
+108 Sho-Time Loft  145   IF 20 SCH   DC   H 16:06:14 26/ 33  02:53 1063.066   0 Scott Reese
+109 Sho-Time Loft  135   IF 20 SCH   BB   H 16:16:46 27/ 33  03:03 1040.497   0 Keith Delpozze
+110 Ewa Loft       492   IF 20 SCH   BB     16:29:39  3/ 42  03:14 1021.863   0 Self
+111 Larrys Loft    334   IF 20 SCH   BC     17:37:46  7/ 19  03:44 1010.594   0 Self
+112 RONS LOFT      567   IF 20 SCH   BB   H 16:01:13 13/ 17  03:09 1002.052   0 Self
+113 ERGLIS         542   IF 20 SCH   INDC H 17:02:53  3/  9  03:42  973.937   0 Self
+114 RONS LOFT       21   IF 20 SCH   RC   H 16:22:26 14/ 17  03:30  959.729   0 Larry Lossee
+115 Ranch Loft     317   IF 20 EMP   BB     17:11:47  4/ 18  03:57  941.742   0 Steve Mulino
+116 Ewa Loft       214   IF 20 SCH   BB     17:15:09  4/ 42  03:59  938.111   0 James Van Helden
+117 Ewa Loft       224   IF 20 SCH   BB     17:18:06  5/ 42  04:02  933.152   0 K. Pogorzelski
+118 Ewa Loft       252   IF 20 SCH   SIL    17:21:55  6/ 42  04:06  926.814   0 Igor Kravchuk
+119 Iron Mountain  328   IF 20 SCH   BCWF   17:25:37  3/  6  04:10  920.691   0 Self
+120 RONS LOFT      225   IF 20 SCH   WHTE H 16:44:14 15/ 17  03:52  919.819   0 K. Pogorzelski
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/20-17:47
+                                 Weekly Race Report                      Page 3
+                            Open and Junior Category
+Name: KIT RACE                     Young Bird Race(Special)   Flown: 10/10/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+121 Ranch Loft     257   IF 20 SCH   BB     17:33:22  5/ 18  04:18  906.292   0 Self
+122 MANGE MOOSE    166   IF 20 SCH   BCWF H 17:21:50  9/ 12  04:14  903.861   0 Jose Garcia
+123 Creekside lof    3   IF 20 SCH   BB     17:31:53  3/  6  04:25  886.165   0 Bob Carney
+124 Hardluck Loft  425   IF 20 SCH   BB   C 17:32:43  9/ 13  04:33  862.370   0 Peter Meca
+125 Larrys Loft    394   IF 20 SCH   BCSP  -07:44:19  8/ 19  06:05  811.734   0 Nondie Saurus
+126 Larrys Loft    329   IF 20 SCH   BB    -09:12:05  9/ 19  07:33  723.466   0 Self
+127 Larrys Loft     37   IF 20 SCH   BBWF  -09:14:46 10/ 19  07:36  721.061   0 Karl Peckenham
+128 Larrys Loft    615   IF 20 SCH   BC    -09:22:09 11/ 19  07:43  714.552   0 Self
+129 Ewa Loft       188   IF 20 SCH   CHOC  -08:12:44  7/ 42  07:12  696.495   0 Self
+130 Ranch Loft     575   IF 20 SCH   BCWF  -08:12:36  6/ 18  07:13  695.075   0 Self
+131 Sho-Time Loft  132   IF 20 SCH   GRIZ H-08:19:05 28/ 33  07:21  685.459   0 Tom LaDuke
+132 Ewa Loft       262   IF 20 SCH   BC    -08:48:54  8/ 42  07:48  664.361   0 Joe Costa
+133 Larrys Loft    614   IF 20 SCH   SPL   -10:35:22 12/ 19  08:56  655.785   0 Self
+134 Larrys Loft    390   IF 20 SCH   GRIZ  -11:27:29 13/ 19  09:49  619.525   0 Nondie Saurus
+135 Ewa Loft       216   IF 20 SCH   BLK   -10:09:50  9/ 42  09:09  602.188   0 James Van Helden
+136 Sho-Time Loft  419   IF 20 SCH   BC   H-10:50:30 29/ 33  09:52  570.836   0 Derrick Esquerra
+137 Ranch Loft     192   IF 20 SCH   BB    -11:04:44  7/ 18  10:05  564.987   0 Walter Sigda
+138 Larrys Loft    617   IF 20 SCH   BB    -13:20:11 14/ 19  11:41  553.360   0 Self
+139 Dessingue/4     58   IF 20 SCH   BB   H-12:16:00 306.698 11:04  544.691   0 Joe Perello
+140 ERGLIS         541   IF 20 SCH   BCH  H-11:58:31  4/  9  10:53  543.127   0 Self
+141 Ranch Loft     258   IF 20 SCH   BB    -11:55:52  8/ 18  10:56  535.231   0 Self
+142 Ewa Loft       251   IF 20 SCH   BB    -12:23:11 10/ 42  11:22  521.740   0 Igor Kravchuk
+143 ERGLIS         219   IF 20 SCH   BCH  H-12:39:31  5/  9  11:34  521.175   0 K. Pogorzelski
+144 Ewa Loft        36   IF 20 SCH   BB    -13:03:38 11/ 42  12:03  501.421   0 Self
+145 Ewa Loft        31   ID 20 SCH   BLK   -18:16:36 12/ 42  17:16  385.315   0 Self

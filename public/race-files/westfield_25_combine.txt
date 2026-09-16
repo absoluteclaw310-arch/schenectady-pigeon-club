@@ -1,0 +1,60 @@
+WinSpeed-1                       NCC - SCH - COMBINE             10/19/25-22:46
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD 2 10-11-25           Young Bird Race            Flown: 10/12/2025
+Release(C): 08:30  Birds: 61    Lofts: 10           Station: WESTFIELD 10-11-25
+Weather (Rel) PRTLY CLOU, SOUT 9 MPH, 48 degrees  (Arr) PRTLY CLOU, SOUTH  6, 66 degrees
+SUNNY
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 BUTTON HILL/8  248   IF 25 SCH   SIL  H 15:05:27 256.989 00.00 1143.761  20
+  2 SHO-TIME/4      32   IF 25 SCH   SIL  H 16:11:35 296.933 04.40 1132.195  19
+  3 EWA LOFT/12   4530   IF 25 CC    DUNB C 16:31:05 295.585 26.14 1081.372  18
+  4 EWA LOFT       491   IF 25 LIN   BB   C 16:31:09  2/ 12  26.18 1081.222  17
+  5 EWA LOFT        16   IF 25 SCH   BC   C 16:31:22  3/ 12  26.31 1080.736  16
+  6 GEIGER BRO/10   31   AU 25 GEIR  BC   C 16:14:55 278.391 36.31 1053.884  15
+  7 GEIGER BROS L   17   AU 25 GEIR  BB   H 16:19:10  2/ 10  40.46 1044.337  14
+--------------------------------- Above are 10 percent ------------------------
+  8 3 COUSINS /12  502   AU 25 NCC   BB   H 16:00:44 266.263 41.00 1039.688  13
+  9 EWA LOFT       122   AU 25 SHO   BC   H 16:55:15  4/ 12  50.24 1029.649  12
+ 10 SHO-TIME         8   IF 25 SCHO  BBWF H 17:05:42  2/  4  58.47 1013.385  11
+ 11 BUTTON HILL L  371   IF 25 SCH   ALMD H 16:01:14  2/  8  55.46 1002.365  10
+ 12 BUTTON HILL L  281   IF 25 SCH   BC   H 16:02:21  3/  8  56.54  999.890   9
+ 13 BUTTON HILL L  409   IF 25 SCHB  BC   H 16:02:24  4/  8  56.57  999.780   8
+--------------------------------- Above are 20 percent ------------------------
+ 14 HARDLUCK LO/2   97   IF 25 SCH   BBSP C 16:45:38 280.542 01:03  996.208   7
+ 15 HARDLUCK LOFT  304   IF 25 SCH   BB   H 16:46:02  2/  2  01:04  995.404   6
+ 16 EWA LOFT       630   IF 25 PGC   BC   H 17:13:54  5/ 12  01:09  992.995   5
+ 17 LaDuke & So/2   41   IF 25 SCH   BC   H 17:29:54 303.609 01:12  989.723   4
+ 18 GEIGER BROS L  303   AU 25 CRAB  BBSP C 16:48:11  3/ 10  01:09  983.510   3
+ 19 3 COUSINS LOF  347   IF 25 SCH   BB   H 16:29:19  2/ 12  01:09  977.688   2
+ 20 3 COUSINS LOF   51   IF 25 VLP   BBSP H 16:30:43  3/ 12  01:10  974.841   1
+ 21 3 COUSINS LOF   58   IF 25 VLP   DC   H 16:31:25  4/ 12  01:11  973.423   0
+ 22 3 COUSINS LOF   39   IF 25 VLP   BB   H 16:31:37  5/ 12  01:11  973.019   0
+ 23 3 COUSINS LOF  344   IF 25 SCH   BBWF H 16:33:31  6/ 12  01:13  969.195   0
+ 24 3 COUSINS LOF  342   IF 25 SCH   BB   H 16:35:37  7/ 12  01:15  965.004   0
+ 25 BUTTON HILL L  407   IF 25 SCHB  BB   H 16:23:19  5/  8  01:17  955.598   0
+ 26 EWA LOFT        68   IF 25 SCH   BB   C 17:35:32  6/ 12  01:30  953.617   0
+ 27 TOM SIT/8      608   AU 25 NCC   BB   H 17:21:45 287.773 01:28  952.477   0
+ 28 3 COUSINS LOF  341   IF 25 SCH   BBSP H 16:45:55  8/ 12  01:26  944.961   0
+ 29 TOM SIT        617   AU 25 NCC   SLT  H 17:32:32  2/  8  01:39  933.546   0
+ 30 TOM SIT        616   AU 25 NCC   BC   H 17:32:38  3/  8  01:39  933.374   0
+ 31 BUTTON HILL L  252   IF 25 H     SPLS H 16:37:42  6/  8  01:32  927.415   0
+ 32 TOM SIT        664   AU 25 NCC   BB   C 17:39:51  4/  8  01:47  921.123   0
+ 33 TOM SIT        666   AU 25 NCC   BB   H 17:39:54  5/  8  01:47  921.040   0
+ 34 EWA LOFT      4533   IF 25 CC    BBWF C 17:55:51  7/ 12  01:51  919.378   0
+ 35 GEIGER BROS L   27   AU 25 GEIR  BB   H 17:23:34  4/ 10  01:45  918.289   0
+ 36 GEIGER BROS L 36545  AU 25 JEDD  BBWF H 17:23:36  5/ 10  01:45  918.231   0
+ 37 SHO-TIME        25   IF 25 SCH   BB   H 18:06:25  3/  4  01:59  906.640   0
+ 38 LaDuke & Son    52   IF 25 SCH   BB   H 18:34:24  2/  2  02:17  884.102   0
+ 39 3 COUSINS LOF   45   IF 25 VLP   BB   H 18:10:11  9/ 12  02:50  807.714   0
+ 40 EWA LOFT       208   IF 25 SCH   DC   H-07:50:07  8/ 12  03:59  749.485   0
+ 41 EWA LOFT       475   IF 25 LIN   SIL  H-07:57:13  9/ 12  04:06  741.896   0
+ 42 EWA LOFT       277   IF 25 SCH   DC   H-08:15:45 10/ 12  04:24  722.793   0
+ 43 EWA LOFT        75   IF 25 SCH   BC   H-08:42:31 11/ 12  04:51  696.877   0
+ 44 TOM SIT        607   AU 25 NCC         -08:42:25  6/  8  05:03  678.548   0
+ 45 TOM SIT        648   AU 25 NCC   BBWF H-09:15:20  7/  8  05:36  649.888   0
+ 46 TOM SIT        649   AU 25 NCC   MLY  H-09:49:44  8/  8  06:10  622.415   0
+ 47 DESSINGUE J/1  141   IF 25 SCHB  SIL  H-11:50:37 306.621 07:42  577.407   0
+-------------------------------------------------------------------------------
+No clockings were reported from NYP LOFT out of 2 entries.

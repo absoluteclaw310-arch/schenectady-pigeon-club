@@ -1,0 +1,35 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/09/18-17:19
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: DANSVILLE DERBY              Young Bird Race            Flown: 09/08/2018
+Release(B): 08:30  Birds: 32    Lofts: 7                     Station: DANSVILLE
+Weather (Rel) P CLOUDY, E 7 MPH, 50 degrees  (Arr) CLOUDY, ENE 10 MPH, 70 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Sho-Time Lo/5 1327   IF 18 SCH   BB   C 13:38:37 196.447 00.00 1120.264  20
+  2 Sho-Time Loft 1005   IF 18 SCH   BC   H 13:38:38  2/  5  00.00 1120.210  19
+  3 Sho-Time Loft  703   IF 18 FSJ   BB   H 13:38:39  3/  5  00.01 1120.167  18
+  4 Sho-Time Loft  869   IF 18 SCH   BCSP C 13:38:41  4/  5  00.03 1120.028  17
+--------------------------------- Above are 10 percent ------------------------
+  5 TAll Tree l/2 1338   IF 18 SCH   BB     13:34:00 190.518 04.42 1102.918  16
+  6 TWO TOMS/5    97934  IF 18 T     GRIZ C 14:02:39 206.503 08.14 1092.520  15
+  7 D&L KNIGHTE/5 1805   IF 18 SCH   BC   H 13:46:44 192.434 14.26 1069.211  14
+--------------------------------- Above are 20 percent ------------------------
+  8 KAZIK/5        301   AU 18 UTK   BC     13:36:02 185.842 14.03 1068.776  13
+  9 Hardluck Lo/5  889   IF 18 SCH   BC   H 13:32:09 183.074 14.32 1066.354  12
+ 10 KAZIK          641   IF 18 SCH   BC     13:36:49  2/  5  14.50 1066.047  11
+ 11 Hardluck Loft 1087   IF 18 SCH   BB   H 13:32:22  2/  5  14.45 1065.567  10
+ 12 RONS LOFT/5   1235   IF 18 SCH   SIL    13:22:49 176.697 15.12 1062.050   9
+ 13 KAZIK          608   IF 18 SCH   BB     13:39:17  3/  5  17.18 1057.545   8
+ 14 D&L KNIGHTES   268   AU 18 SYR   BB   H 13:56:11  2/  5  23.53 1038.231   7
+ 15 D&L KNIGHTES  1896   IF 18 SCH   BC   H 13:56:40  3/  5  24.22 1036.705   6
+ 16 RONS LOFT     1239   IF 18 SCH   RED    13:32:22  2/  5  24.45 1028.506   5
+ 17 RONS LOFT     1267   IF 18 SCH   BB     13:32:42  3/  5  25.05 1027.373   4
+ 18 TWO TOMS      97928  IF 18 SCHOL GRIZ C 14:27:40  2/  5  33.14 1016.151   3
+ 19 RONS LOFT     1221   IF 18 SCH   RC     13:54:33  4/  5  46.56  958.206   2
+ 20 Hardluck Loft 24166  AU 18 ARPU  BC   C 14:35:20  3/  5  01:17  881.907   1
+ 21 Hardluck Loft 1382   IF 18 SCH   BB   H 14:35:23  4/  5  01:17  881.787   0
+ 22 Sho-Time Loft 1328   IF 18 SCH   BBWF C 15:10:25  5/  5  01:31  863.454   0
+ 23 RONS LOFT     1251   IF 18 SCH   BCWF   15:38:41  5/  5  02:31  725.444   0
+ 24 D&L KNIGHTES  1860   IF 18 SCH   BB   H-11:15:35  4/  5  11:19  345.034   0
+ 25 TAll Tree lof 1020   IF 18 SCH   BC    -15:26:47  2/  2  15:33  271.989   0

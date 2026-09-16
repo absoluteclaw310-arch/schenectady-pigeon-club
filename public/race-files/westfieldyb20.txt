@@ -1,0 +1,95 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/20-17:49
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: WESTFIELD                    Young Bird Race            Flown: 10/10/2020
+Release(A): 09:00  Birds: 92    Lofts: 7                  Station: WESTFIELD NY
+Weather (Rel) SUNNY, SSW 17 MPH, 58 degrees  (Arr) SUNNY, SW 11 MPH, 74 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Szady/25      1342   IF 20 SCH   CHOC H 14:04:01 287.291 00.00 1663.089  20
+  2 Szady         1393   IF 20 SCH   SIL  H 14:04:01  2/ 25  00.00 1663.089  19
+  3 Szady         1360   IF 20 SCH   CHOC H 14:04:02  3/ 25  00.00 1663.034  18
+  4 Szady         1392   IF 20 SCH   RC   H 14:04:03  4/ 25  00.02 1662.906  17
+  5 Szady         1323   IF 20 SCH   SBB  H 14:04:04  5/ 25  00.03 1662.806  16
+  6 Szady         1311   IF 20 SCH   BB   H 14:04:05  6/ 25  00.03 1662.761  15
+  7 Szady         1331   IF 20 SCH   BB   H 14:04:05  7/ 25  00.04 1662.715  14
+  8 Szady         1308   IF 20 SCH   BB   H 14:04:07  8/ 25  00.05 1662.578  13
+  9 Szady         1397   IF 20 SCH   BB   H 14:04:10  9/ 25  00.08 1662.314  12
+ 10 Kazik/17      1570   IF 20 SCH     BC C 14:01:21 283.395 01.26 1655.121  11
+--------------------------------- Above are 10 percent ------------------------
+ 11 Szady         1358   IF 20 SCH   BB   H 14:06:51 10/ 25  02.50 1647.715  10
+ 12 Kazik         1517   IF 20 SCH   BB     14:04:16  2/ 17  04.21 1639.255   9
+ 13 Kazik         1513   IF 20 SCH   BB     14:04:21  3/ 17  04.26 1638.806   8
+ 14 Kazik         1556   IF 20 SCH   BB     14:04:22  4/ 17  04.27 1638.717   7
+ 15 Kazik         1566   IF 20 SCH     BB C 14:04:25  5/ 17  04.30 1638.447   6
+ 16 Chesterlove/8 1487   IF 20 SCH   BB     14:00:01 278.864 04.54 1635.895   5
+ 17 Hardluck L/11 1819   IF 20 SCH   BB   C 14:02:01 280.629 05.03 1635.248   4
+ 18 Hardluck Loft 1808   IF 20 SCH   BB   H 14:02:02  2/ 11  05.04 1635.167   3
+ 19 Kazik         1519   IF 20 SCH    WHT C 14:06:09  6/ 17  06.14 1629.171   2
+--------------------------------- Above are 20 percent ------------------------
+ 20 Hardluck Loft 1805   IF 20 SCH   BB   H 14:03:11  3/ 11  06.13 1628.965   1
+ 21 Kazik         1567   IF 20 SCH   BB     14:06:19  7/ 17  06.24 1628.284   0
+ 22 Chesterlove   1460   F  20 SCH   BCWF C 14:01:28  2/  8  06.21 1628.026   0
+ 23 Chesterlove   1477   F  20 SCH   CHOC C 14:01:35  3/  8  06.28 1627.396   0
+ 24 Chesterlove   1457   F  20 SCH   BLAC C 14:01:51  4/  8  06.44 1625.959   0
+ 25 Chesterlove   1458   F  20 SCH   BLAC C 14:01:52  5/  8  06.45 1625.869   0
+ 26 Sho-Time L/10 1069   AU 20 PSF   CHOC H 14:18:07 293.692 07.19 1624.793   0
+ 27 Sho-Time Loft 1917   IF 20 SCH   BC   H 14:18:48  2/ 10  07.59 1621.370   0
+ 28 Kazik         1525   IF 20 SCH   BC     14:08:31  8/ 17  08.36 1616.673   0
+ 29 Kazik         1534   IF 20 SCH   BC     14:09:28  9/ 17  09.33 1611.710   0
+ 30 Szady         1829   IF 20 SCH   BB   H 14:14:52 11/ 25  10.51 1605.749   0
+ 31 Szady         1354   IF 20 SCH   BCWF H 14:15:17 12/ 25  11.15 1603.669   0
+ 32 Szady         1396   IF 20 SCH   BB   H 14:15:22 13/ 25  11.20 1603.245   0
+ 33 Kazik         1550   IF 20 SCH   BB     14:12:09 10/ 17  12.14 1597.856   0
+ 34 Kazik         1537   IF 20 SCH   SIL    14:12:12 11/ 17  12.17 1597.600   0
+ 35 Hardluck Loft 1815   IF 20 SCH   BB   C 14:17:15  4/ 11  20.16 1556.783   0
+ 36 Szady         1330   IF 20 SCH   BC   H 14:26:50 14/ 25  22.49 1546.967   0
+ 37 Szady         1352   IF 20 SCH   BB   H 14:26:51 15/ 25  22.49 1546.928   0
+ 38 Chesterlove   1478   F  20 SCH   BLCK C 14:19:59  6/  8  24.52 1533.815   0
+ 39 Szady         1324   IF 20 SCH   BB   H 14:31:06 16/ 25  27.05 1527.041   0
+ 40 Kazik         1541   IF 20 SCH   BB     14:29:47 12/ 17  29.52 1512.418   0
+ 41 Kazik         1555   IF 20 SCH   BC     14:29:47 13/ 17  29.52 1512.418   0
+ 42 Button Hil/17 1099   IF 20 SCH   BB   H 13:59:21 257.065 27.18 1511.348   0
+ 43 Button Hill L 1094   IF 20 SCH   SIL  H 13:59:24  2/ 17  27.21 1511.138   0
+ 44 Hardluck Loft 1847   IF 20 SCH   DC   H 14:27:16  5/ 11  30.17 1509.151   0
+ 45 Sho-Time Loft 1070   AU 20 PSF   CHOC H 14:45:46  3/ 10  34.57 1494.912   0
+ 46 Sho-Time Loft 1979   IF 20 SCH   BB   H 14:45:48  4/ 10  35.00 1494.760   0
+ 47 RONS LOFT/4    862   AU 20 UTK   GRIZ H 14:25:01 273.981 35.04 1483.620   0
+ 48 Sho-Time Loft 1909   IF 20 SCH   BBSP H 14:50:20  5/ 10  39.32 1475.405   0
+ 49 Sho-Time Loft 1918   IF 20 SCH   RC   H 14:52:42  6/ 10  41.53 1465.546   0
+ 50 Button Hill L 1864   IF 20 SCH   BLK  H 14:11:01  3/ 17  38.58 1454.696   0
+ 51 Szady         1385   IF 20 SCH   SIL  H 14:51:36 17/ 25  47.35 1438.011   0
+ 52 Button Hill L 1090   IF 20 SCH   SIL  H 14:15:05  4/ 17  43.02 1435.875   0
+ 53 Szady         1316   IF 20 SCH   BB   H 14:52:58 18/ 25  48.57 1432.444   0
+ 54 Szady         1333   IF 20 SCH   BBSP H 14:58:28 19/ 25  54.26 1410.493   0
+ 55 Szady         1313   IF 20 SCH   SIL  H 14:58:29 20/ 25  54.27 1410.427   0
+ 56 Szady         1338   IF 20 SCH   BB   H 15:00:31 21/ 25  56.30 1402.447   0
+ 57 Szady         1951   IF 20 SCH   SIL  H 15:25:47 22/ 25  01:21 1310.598   0
+ 58 Button Hill L 1086   IF 20 SCH   BB   H 14:46:57  5/ 17  01:14 1304.009   0
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         10/11/20-17:49
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: WESTFIELD                    Young Bird Race            Flown: 10/10/2020
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 Button Hill L 1862   IF 20 SCH   SIL  H 14:48:23  6/ 17  01:16 1298.632   0
+ 60 RONS LOFT     66217  AU 20 ARPU  WHTE H 15:11:49  2/  4  01:21 1296.874   0
+ 61 Button Hill L 1091   IF 20 SCH   RC   H 14:54:54  7/ 17  01:22 1274.823   0
+ 62 Button Hill L 1826   IF 20 SCH   BB   H 14:56:04  8/ 17  01:24 1270.634   0
+ 63 Kazik         1507   IF 20 SCH     BB C 15:40:05 14/ 17  01:40 1246.665   0
+ 64 Chesterlove   1489   F  20 SCH   BLCK C 15:37:51  7/  8  01:42 1233.617   0
+ 65 Hardluck Loft 1806   IF 20 SCH   BB   C 15:46:24  6/ 11  01:49 1215.262   0
+ 66 Hardluck Loft 1820   IF 20 SCH   BB   C 15:47:33  7/ 11  01:50 1211.838   0
+ 67 Szady         1346   IF 20 SCH   DC   H 16:03:27 23/ 25  01:59 1194.041   0
+ 68 Kazik         1573   IF 20 SCH   BLK    16:15:57 15/ 17  02:16 1144.098   0
+ 69 Kazik         1551   IF 20 SCH        C 16:16:09 16/ 17  02:16 1143.573   0
+ 70 Sho-Time Loft  262   AU 20 NCC   BB   H 16:33:24  7/ 10  02:22 1140.019   0
+ 71 Sho-Time Loft  742   IF 20 NCC   BB   H 16:57:24  8/ 10  02:46 1082.721   0
+ 72 RONS LOFT     14788  IF 20 FOYS  BB   H 16:26:56  3/  4  02:36 1078.918   0
+ 73 Sho-Time Loft 1912   IF 20 SCH   BC   H 17:00:26  9/ 10  02:49 1075.885   0
+ 74 Hardluck Loft 1812   IF 20 SCH   BCSP C 16:42:03  8/ 11  02:45 1068.923   0
+ 75 Sho-Time Loft 1957   IF 20 SCH   CHOC H 17:17:56 10/ 10  03:07 1038.070   0
+ 76 RONS LOFT      681   AU 20 UTK   DC   H 16:49:26  4/  4  02:59 1027.198   0
+ 77 Kazik         1523   IF 20 SCH   BC     17:14:57 17/ 17  03:15 1007.716   0
+ 78 Hardluck Loft 1855   IF 20 SCH   SIL  C 17:18:45  9/ 11  03:21  990.275   0
+ 79 Hardluck Loft 1807   IF 20 SCH   GRIZ C 17:32:39 10/ 11  03:35  963.407   0

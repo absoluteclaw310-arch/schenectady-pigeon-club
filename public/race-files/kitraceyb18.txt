@@ -1,0 +1,76 @@
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/23/18-18:24
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: KIT RACE                     Young Bird Race            Flown: 09/22/2018
+Release(B): 07:50  Birds: 101   Lofts: 13                 Station: NORTHEAST PA
+Weather (Rel) SUNNY, ENE 12 MPH, 50 degrees  (Arr) SUNNY, NNW 13 MPH, 65 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Ewa Loft/11   1748   IF 18 SCH          15:03:59 308.708 00.00 1251.951  20
+  2 Ewa Loft      1747   IF 18 SCH          15:04:02  2/ 11  00.03 1251.807  19
+  3 Szady/12      1925   IF 18 SCH   BB   H 15:08:43 300.657 16.04 1206.101  18
+  4 Szady         1881   IF 18 SCH   BB   H 15:08:44  2/ 12  16.05 1206.056  17
+  5 Szady         1913   IF 18 SCH   BB   H 15:08:47  3/ 12  16.07 1205.941  16
+  6 Szady          832   IF 18 SCH   BWF  H 15:08:49  4/ 12  16.10 1205.827  15
+  7 Szady         1813   IF 18 SCH   BC   H 15:08:50  5/ 12  16.11 1205.781  14
+  8 Szady         1914   IF 18 SCH   BB   H 15:08:56  6/ 12  16.16 1205.529  13
+  9 Szady         1873   IF 18 SCH   BB   H 15:08:56  7/ 12  16.17 1205.506  12
+ 10 Szady         1814   IF 18 SCH   BB   H 15:10:50  8/ 12  18.11 1200.301  11
+ 11 S&J Mulinio/4 1983   IF 18 SCH   BC   H 15:45:38 318.450 27.58 1178.305  10
+--------------------------------- Above are 10 percent ------------------------
+ 12 Szady         1916   IF 18 SCH   BB   H 15:21:20  9/ 12  28.41 1172.378   9
+ 13 D&L KNIGHTE/7 1819   IF 18 SCH   SIL  H 15:33:58 303.270 37.38 1150.390   8
+ 14 D&L KNIGHTES  1805   IF 18 SCH   BC   H 15:36:54  2/  7  40.34 1143.146   7
+ 15 D&L KNIGHTES  1812   IF 18 SCH   BC   H 15:36:58  3/  7  40.39 1142.970   6
+ 16 Creekside l/7 1816   IF 18 SCH   BLK    15:34:30 301.550 40.34 1142.578   5
+ 17 KAZIK/6       1715   IF 18 SCH   DC     15:27:41 297.054 40.04 1142.309   4
+ 18 LARRYS LOF/15 1768   IF 18 SCH   BBSP H 16:45:00 344.863 50.12 1134.478   3
+ 19 LARRYS LOFT   1771   IF 18 SCH   BC   H 16:45:01  2/ 15  50.13 1134.428   2
+ 20 KAZIK         1710   IF 18 SCH   BB     15:30:53  2/  6  43.16 1134.378   1
+ 21 Ewa Loft      1736   IF 18 SCH          15:51:32  3/ 11  47.33 1128.324   0
+--------------------------------- Above are 20 percent ------------------------
+ 22 D&L KNIGHTES  1896   IF 18 SCH   BC   H 15:45:36  4/  7  49.16 1122.231   0
+ 23 Dessingue/5   1744   IF 18 SCH   BB   C 16:22:34 320.158 01:02 1099.299   0
+ 24 KAZIK         1962   IF 18 SCH          15:49:56  3/  6  01:02 1089.351   0
+ 25 TAll Tree /10 1978   IF 18 SCH   BCSP H 16:02:53 301.350 01:09 1076.034   0
+ 26 D&L KNIGHTES  1860   IF 18 SCH   BB   H 16:08:56  5/  7  01:12 1069.768   0
+ 27 Creekside lof 1883   IF 18 SCH   BB     16:14:10  2/  7  01:20 1052.682   0
+ 28 LARRYS LOFT   1958   IF 18 SCH   BC   H 17:30:26  3/ 15  01:35 1045.687   0
+ 29 EGOR/2        1718   IF 18 SCH   SIL    18:06:42 364.706 01:43 1040.835   0
+ 30 Creekside lof 1884   IF 18 SCH   BB     16:28:11  3/  7  01:34 1024.208   0
+ 31 KAZIK         1961   IF 18 SCH   SIL    16:21:28  4/  6  01:33 1022.189   0
+ 32 Szady         1915   IF 18 SCH   BB   H 16:29:02 10/ 12  01:36 1019.457   0
+ 33 LARRYS LOFT   1957   IF 18 SCH   BC   H 17:47:06  4/ 15  01:52 1016.479   0
+ 34 KAZIK         1761   IF 18 SCH   BB     16:30:09  5/  6  01:42 1005.125   0
+ 35 EGOR          1970   IF 18 SCH   BC     18:34:38  2/  2  02:11  995.733   0
+ 36 Ewa Loft      1702   IF 18 SCH          17:01:56  4/ 11  01:57  984.405   0
+ 37 LARRYS LOFT   1769   IF 18 SCH   BC   H 18:51:20  5/ 15  02:56  917.763   0
+ 38 MANGE MOOSE/7 1778   IF 18 SCH   BBWF H 17:33:47 302.135 02:39  910.880   0
+ 39 S&J Mulinio     64   IF 18 SFL        H 18:07:28  2/  4  02:49  907.675   0
+ 40 Ewa Loft      1938   IF 18 SCH          18:18:11  5/ 11  03:14  864.916   0
+ 41 Ewa Loft      1789   IF 18 SCH          18:18:49  6/ 11  03:14  864.045   0
+ 42 TAll Tree lof 1910   IF 18 SCH   BB     18:31:44  2/ 10  03:38  826.463   0
+ 43 Hardluck Lo/6 1987   IF 18 SCH   BB   H 18:43:45 294.275 04:00  792.215   0
+ 44 D&L KNIGHTES  1951   IF 18 SCH   BB   H-07:02:10  6/  7  05:12  722.078   0
+ 45 LARRYS LOFT   1924   IF 18 SCH   BB   H-08:48:54  6/ 15  06:01  717.509   0
+ 46 MANGE MOOSE   1900   IF 18 SCH   BB   H-07:10:11  2/  7  05:22  711.668   0
+ 47 LARRYS LOFT   1848   IF 18 SCH   RED  H-09:05:28  7/ 15  06:17  703.730   0
+ 48 TOLPAS LOFT/9 1837   IF 18 SCH   BC    -10:08:17 368.670 06:47  701.255   0
+ 49 S&J Mulinio   1802   IF 18 SCH   BC   H-08:04:29  3/  4  05:53  699.277   0
+ 50 LARRYS LOFT   1922   IF 18 SCH   BCSP H-09:18:30  8/ 15  06:30  693.257   0
+WinSpeed-1                    SCHENECTADY PIGEON CLUB            09/23/18-18:24
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: KIT RACE                     Young Bird Race            Flown: 09/22/2018
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 51 TOLPAS LOFT   1867   IF 18 SCH   BB    -10:47:59  2/  9  07:26  672.405   0
+ 52 LARRYS LOFT   1974   IF 18 SCH   RC   H-09:54:49  9/ 15  07:07  665.646   0
+ 53 Dessingue     1996   IF 18 SCH   BLK  H-09:15:13  2/  5  07:02  646.010   0
+ 54 S&J Mulinio   1722   IF 18 SCH   BC   H-09:37:12  4/  4  07:26  626.771   0
+ 55 TAll Tree lof 1909   IF 18 SCH   SIL   -10:24:32  3/ 10  08:37  563.304   0
+ 56 Dessingue     1995   IF 18 SCH   BBWF H-11:37:25  3/  5  09:24  555.455   0
+ 57 Hardluck Loft 1831   IF 18 SCH   BB   C-10:52:35  2/  6  09:15  534.159   0
+ 58 TAll Tree lof 1902   IF 18 SCH   BB   H-11:16:38  4/ 10  09:30  533.767   0
+ 59 Hardluck Loft 1930   IF 18 SCH   BB   C-10:57:02  3/  6  09:20  531.720   0
+ 60 TAll Tree lof 1723   IF 18 SCH   BB   C-16:32:24  5/ 10  14:45  405.047   0

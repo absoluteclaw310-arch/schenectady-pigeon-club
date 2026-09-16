@@ -1,0 +1,104 @@
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/22/22-20:43
+                                 Weekly Race Report                      Page 1
+                            Open and Junior Category
+Name: CORTLAND B                   Young Bird Race(Special)   Flown: 08/21/2022
+Release(B): 10:05  Birds: 104   Lofts: 6                    Station: CORTLAND A
+Weather (Rel) PTLY SNNY, SE 7MPH, 67 degrees  (Arr) PTLY SNNY, SE7, 85 degrees
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+  1 Button Hil/15 22012  AU 22 ARPU  BC   H 12:05:06  83.916 00.00 1229.583 100
+  2 Button Hill L  202   IF 22 SCH   BB   H 12:05:07  2/ 15  00.00 1229.446  99
+  3 Button Hill L  234   AU 22 NCC   BB   H 12:05:08  3/ 15  00.01 1229.241  98
+  4 Button Hill L 5370   IF 22 SCH   RC   H 12:05:09  4/ 15  00.02 1229.071  97
+  5 Button Hill L  151   AU 22 NCC   BC   H 12:05:10  5/ 15  00.03 1229.037  96
+  6 Button Hill L  236   AU 22 NCC   GRIZ H 12:05:10  6/ 15  00.03 1228.918  95
+  7 Button Hill L  252   IF 22 SCH   BB   H 12:05:11  7/ 15  00.04 1228.849  94
+  8 Button Hill L 5782   IF 22 SCH   BB   H 12:05:11  8/ 15  00.04 1228.798  93
+  9 Button Hill L 5789   IF 22 SCH   DC   H 12:05:13  9/ 15  00.06 1228.424  92
+ 10 Button Hill L  205   IF 22 SCH   BC   H 12:05:13 10/ 15  00.06 1228.389  91
+ 11 Hardluck L/31  376   IF 22 SCH   BC   H 12:47:25 107.938 07.55 1169.619  90
+--------------------------------- Above are 10 percent ------------------------
+ 12 Hardluck Loft  362   IF 22 SCH   SIL  H 12:47:27  2/ 31  07.57 1169.343  89
+ 13 Hardluck Loft 5179   IF 22 SCH   SIL  H 12:47:30  3/ 31  08.00 1168.947  88
+ 14 Chesterlove/7   46   F  22 SCH   BLBR C 12:45:59 106.142 09.03 1160.432  87
+ 15 Dessingue/35  5767   IF 22 SCH   BB   H 13:32:39 133.306 16.51 1129.801  86
+ 16 Hardluck Loft  380   IF 22 SCH   RED  H 12:59:03  4/ 31  19.33 1091.393  85
+ 17 Hardluck Loft 5117   IF 22 SCH   BBWF H 12:59:40  5/ 31  20.10 1087.529  84
+ 18 Hardluck Loft  259   AU 22 NCC   BC   H 12:59:50  6/ 31  20.20 1086.493  83
+ 19 Hardluck Loft  371   IF 22 SCH   WGRZ H 12:59:56  7/ 31  20.26 1085.944  82
+ 20 Chesterlove    735   IF 22 SCH     bc C 12:58:27  2/  7  21.31 1077.026  81
+ 21 Dessingue     5095   IF 22 SCH   BBSP H 13:48:55  2/ 35  33.06 1047.793  80
+--------------------------------- Above are 20 percent ------------------------
+ 22 Dessingue      228   IF 22 EMP   PEN  H 13:49:17  3/ 35  33.28 1046.041  79
+ 23 Dessingue      509   IF 22 CC    RCH  H 13:49:24  4/ 35  33.36 1045.474  78
+ 24 Dessingue     5319   IF 22 SCH   SLTE H 13:51:42  5/ 35  35.53 1034.921  77
+ 25 Dessingue      251   AU 22 HALL  BB   H 13:57:11  6/ 35  41.22 1010.465  76
+ 26 Dessingue     5073   IF 22 SCH   BC   H 13:57:28  7/ 35  41.39 1009.219  75
+ 27 Dessingue     5916   IF 22 SCH   BB   H 13:57:35  8/ 35  41.46 1008.735  74
+ 28 Dessingue      293   IF 22 EMP   BCH  H 13:57:45  9/ 35  41.56 1007.991  73
+ 29 Dessingue     5320   IF 22 SCH   BBSP H 13:57:47 10/ 35  41.59 1007.817  72
+ 30 Dessingue     5768   IF 22 SCH   SIL  H 13:57:48 11/ 35  41.59 1007.781  71
+ 31 Hardluck Loft  185   AU 22 NCC   SIL  H 13:19:28  8/ 31  39.58  976.817  70
+ 32 Hardluck Loft 5194   IF 22 SCH   RCH  H 13:19:59  9/ 31  40.29  974.254  69
+ 33 Hardluck Loft  499   IF 22 SCH   SIL  H 13:22:34 10/ 31  43.03  961.556  68
+ 34 Hardluck Loft 5192   IF 22 SCH   RCH  H 13:23:44 11/ 31  44.13  955.911  67
+ 35 Hardluck Loft 22060  AU 22 ARPU  BC   H 13:34:30 12/ 31  55.00  906.778  66
+ 36 Northcrest/11 15481  AU 22 JEDD  BB   H 13:47:43 114.165 59.18  902.163  65
+ 37 Hardluck Loft 5178   IF 22 SCH   SIL  H 13:47:10 13/ 31  01:07  855.072  64
+ 38 Hardluck Loft  379   IF 22 SCH   WGRZ H 13:47:35 14/ 31  01:08  853.433  63
+ 39 Hardluck Loft  369   IF 22 SCH   WGRZ H 13:47:37 15/ 31  01:08  853.357  62
+ 40 Hardluck Loft  489   IF 22 SCH   DCCK H 13:47:40 16/ 31  01:08  853.108  61
+ 41 Hardluck Loft  381   IF 22 SCH   RCH  H 13:47:44 17/ 31  01:08  852.872  60
+ 42 Hardluck Loft  368   IF 22 SCH   WGRZ H 13:47:47 18/ 31  01:08  852.680  59
+ 43 Hardluck Loft  482   IF 22 SCH   RED  H 13:47:48 19/ 31  01:08  852.623  58
+ 44 Hardluck Loft  421   IF 22 PGC   BBWF H 13:47:55 20/ 31  01:08  852.151  57
+ 45 Hardluck Loft  220   AU 22 NCC   SIL  H 13:47:56 21/ 31  01:08  852.126  56
+ 46 Hardluck Loft 5103   IF 22 SCH   GRZZ H 13:47:59 22/ 31  01:08  851.928  55
+ 47 Northcrest Lo  325   IF 22 SCH   BB   H 14:01:04  2/ 11  01:12  851.115  54
+ 48 Hardluck Loft 5706   IF 22 SCH   BCH  H 13:49:09 23/ 31  01:09  847.469  53
+ 49 Chesterlove   5180   IF 22 SCH     bb C 13:45:40  3/  7  01:08  846.572  52
+ 50 S&J Mulinio/5  142   IF 22 EMP   BLCH H 14:43:33 131.573 01:30  831.284  51
+ 51 Hardluck Loft  161   IF 22 NCC   RED  H 13:53:37 24/ 31  01:14  830.961  50
+ 52 Hardluck Loft 5710   IF 22 SCH   BB   H 13:58:51 25/ 31  01:19  812.330  49
+ 53 Hardluck Loft  375   IF 22 SCH   BC   H 14:01:01 26/ 31  01:21  804.861  48
+ 54 Northcrest Lo 2404   IF 22 SCH   BC   H 14:22:37  3/ 11  01:34  779.941  47
+ 55 Dessingue     5156   IF 22 SCH   BC   H 15:10:14 12/ 35  01:54  768.644  46
+ 56 Dessingue     5125   IF 22 SCH   BB   H 15:14:14 13/ 35  01:58  758.673  45
+ 57 Hardluck Loft  364   IF 22 SCH   VEL  H 14:15:44 27/ 31  01:36  757.618  44
+ 58 Dessingue     5099   IF 22 SCH   BB   H 15:27:26 14/ 35  02:11  727.619  43
+WinSpeed-1                SCHENECTADY HOMING PIGEON CLUB         08/22/22-20:43
+                                 Weekly Race Report                      Page 2
+                            Open and Junior Category
+Name: CORTLAND B                   Young Bird Race(Special)   Flown: 08/21/2022
+ 
+POS NAME          BAND NUMBER        CLR  X ARRIVAL   MILES  TOWIN      YPM  PT
+ 59 S&J Mulinio   5374   IF 22 SCH   DKCH H 15:25:48  2/  5  02:12  721.823  42
+ 60 Dessingue      273   IF 22 EMP   BBWF H 15:32:26 15/ 35  02:16  716.523  41
+ 61 Dessingue      213   IF 22 EMP   BC   H 15:38:07 16/ 35  02:22  704.312  40
+ 62 Dessingue     5758   IF 22 SCH   GRIZ H 16:10:31 17/ 35  02:54  641.864  39
+ 63 Northcrest Lo 15476  AU 22 JEDD  BC   H 15:18:24  4/ 11  02:30  641.102  38
+ 64 Dessingue      234   IF 22 EMP   BBWF H 16:38:58 18/ 35  03:23  595.508  37
+ 65 Dessingue      765   IF 22 SCH   BCSP H 16:49:08 19/ 35  03:33  580.544  36
+ 66 Dessingue      270   AU 22 HALL  BB   H 17:04:52 20/ 35  03:49  558.774  35
+ 67 Dessingue      163   AU 22 NCC   RCH  H 17:05:57 21/ 35  03:50  557.350  34
+ 68 Dessingue     5124   IF 22 SCH   BB   H 17:09:44 22/ 35  03:53  552.387  33
+ 69 Hardluck Loft 2403   IF 22 CMC   BLCH H 16:16:09 28/ 31  03:36  511.845  32
+ 70 Hardluck Loft  484   IF 22 SCH   BLCH H 16:48:32 29/ 31  04:09  470.768  31
+ 71 Hardluck Loft 5191   IF 22 SCH   BB   H 16:50:45 30/ 31  04:11  468.185  30
+ 72 Hardluck Loft   52   IF 22 SCH   BB   H 16:50:48 31/ 31  04:11  468.129  29
+ 73 Northcrest Lo  329   IF 22 SCH   BB   H 17:39:31  5/ 11  04:51  442.072  28
+ 74 Northcrest Lo  338   IF 22 SCH   BB   H 18:08:26  6/ 11  05:20  415.628  27
+ 75 Northcrest Lo  316   IF 22 SCH        H 19:27:48  7/ 11  06:39  357.016  26
+ 76 Chesterlove      4   IF 22 SCH   1 BC C 18:48:16  4/  7  06:11  357.008  25
+ 77 Chesterlove   5321   IF 22 SCH     b  C 19:09:04  5/  7  06:32  343.359  24
+ 78 Dessingue     5770   IF 22 SCH   BB   H-07:17:36 23/ 35  08:37  331.095  23
+ 79 Dessingue     1466   IF 22 FOYS  RCH  H-07:27:34 24/ 35  08:47  326.508  22
+ 80 Dessingue     1492   IF 22 WTCM  BCH  H-07:28:17 25/ 35  08:48  326.183  21
+ 81 Dessingue      766   IF 22 EMP   GRIZ H-07:28:34 26/ 35  08:48  326.053  20
+ 82 S&J Mulinio    136   IF 22 EMP   BL   H-07:34:01  3/  5  08:56  319.389  19
+ 83 Dessingue      114   IF 22 CC    BC   H-08:44:42 27/ 35  10:04  294.856  18
+ 84 Northcrest Lo  331   IF 22 SCH   BB   H-07:49:13  8/ 11  09:36  271.446  17
+ 85 Dessingue     1258   IF 22 UTK   GRIZ H-09:53:37 28/ 35  11:13  271.352  16
+ 86 Northcrest Lo  336   IF 22 SCH   BB   H-07:58:50  9/ 11  09:46  267.963  15
+ 87 Dessingue     5182   IF 22 SCH   BB   H-11:24:24 29/ 35  12:44  245.568  14
+ 88 Northcrest Lo  315   IF 22 SCH   BB   H-10:23:09 10/ 11  12:10  224.713  13

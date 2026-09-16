@@ -1,0 +1,198 @@
+WinSpeed-2                SCHENECTADY HOMING PIGEON CLUB          10/18/20-11:24
+                                Average Speed Report                      Page 1
+                            Open and Junior Category
+                                Old and Young Birds
+
+Average speed includes: Hens & Cocks   A & B & C Releases
+Calculated on Short & Middle & Long Distance Races
+There are 16 Lofts Competing.  There are 12 races that meet the criteria
+ 
+ 1. Sho-Time Loft        Average speed:  1492.789 YPM         ToWin:  00:00:00
+    12 races.            Total distance: 2194.257 Miles  Total time:  43:07:02
+    -   46   IF 20 SCH   08/22/2020 CORTLAND NY A      119.055 MI  1440.873 YPM
+    -  533   IF 20 SCH   08/22/2020 CORTLAND NY B      119.055 MI  1444.980 YPM
+    -  522   IF 20 SCH   08/30/2020 ITHACA A           136.016 MI  1588.284 YPM
+    -  145   IF 20 SCH   08/30/2020 ITHACA B           136.016 MI  1834.023 YPM
+    -   45   IF 20 SCH   09/05/2020 WATKINS GLENN A    158.853 MI  1613.632 YPM
+    -  339   IF 20 SCH   09/05/2020 WATKINS GLENN B    158.853 MI  1584.236 YPM
+    - 1909   IF 20 SCH   09/12/2020 PENN YANN          162.967 MI  1275.367 YPM
+    -  145   IF 20 SCH   09/19/2020 DANSVILLE          196.748 MI  1287.045 YPM
+    -  140   IF 20 SCH   09/26/2020 ARCADE             233.259 MI  1290.737 YPM
+    -  748   IF 20 SCH   10/03/2020 SPRINGVILLE        247.091 MI  1557.593 YPM
+    - 1069   AU 20 PSF   10/10/2020 WESTFIELD          293.692 MI  1624.793 YPM
+    - 1070   AU 20 PSF   10/17/2020 ARCADE 10.17.20    232.652 MI  1597.765 YPM
+ 
+ 2. Hardluck Loft        Average speed:  1486.748 YPM         ToWin:  00:09:47
+    12 races.            Total distance: 2045.634 Miles  Total time:  40:21:36
+    - 1808   IF 20 SCH   08/22/2020 CORTLAND NY A      106.710 MI  1457.313 YPM
+    -  268   IF 20 SCH   08/22/2020 CORTLAND NY B      106.710 MI  1392.328 YPM
+    -  266   IF 20 SCH   08/30/2020 ITHACA A           125.005 MI  1460.738 YPM
+    -  240   IF 20 SCH   08/30/2020 ITHACA B           125.005 MI  1873.265 YPM
+    -   92   IF 20 SCH   09/05/2020 WATKINS GLENN A    148.169 MI  1588.187 YPM
+    - 1807   IF 20 SCH   09/05/2020 WATKINS GLENN B    148.169 MI  1593.163 YPM
+    -  971   IF 20 SCH   09/12/2020 PENN YANN          149.258 MI  1267.167 YPM
+    - 1820   IF 20 SCH   09/19/2020 DANSVILLE          183.425 MI  1303.248 YPM
+    -  769   IF 20 SCH   09/26/2020 ARCADE             219.734 MI  1279.397 YPM
+    - 1820   IF 20 SCH   10/03/2020 SPRINGVILLE        233.626 MI  1580.657 YPM
+    - 1819   IF 20 SCH   10/10/2020 WESTFIELD          280.629 MI  1635.248 YPM
+    - 1807   IF 20 SCH   10/17/2020 ARCADE 10.17.20    219.195 MI  1591.311 YPM
+ 
+ 3. Szady                Average speed:  1479.651 YPM         ToWin:  00:22:10
+    12 races.            Total distance: 2118.188 Miles  Total time:  41:59:31
+    -  512   IF 20 SCH   08/22/2020 CORTLAND NY A      112.629 MI  1321.472 YPM
+    - 1333   IF 20 SCH   08/22/2020 CORTLAND NY B      112.629 MI  1380.138 YPM
+    - 1333   IF 20 SCH   08/30/2020 ITHACA A           129.933 MI  1584.538 YPM
+    -  230   IF 20 SCH   08/30/2020 ITHACA B           129.933 MI  1678.733 YPM
+    -  515   IF 20 SCH   09/05/2020 WATKINS GLENN A    152.892 MI  1572.664 YPM
+    - 1331   IF 20 SCH   09/05/2020 WATKINS GLENN B    152.892 MI  1601.075 YPM
+    - 1314   IF 20 SCH   09/12/2020 PENN YANN          156.329 MI  1255.568 YPM
+    -  352   IF 20 SCH   09/19/2020 DANSVILLE          190.230 MI  1326.327 YPM
+    -  155   IF 20 SCH   09/26/2020 ARCADE             226.723 MI  1275.929 YPM
+    - 1321   IF 20 SCH   10/03/2020 SPRINGVILLE        240.577 MI  1566.463 YPM
+    - 1342   IF 20 SCH   10/10/2020 WESTFIELD          287.291 MI  1663.089 YPM
+    - 1398   IF 20 SCH   10/17/2020 ARCADE 10.17.20    226.131 MI  1607.813 YPM
+ 
+ 4. Chesterlove          Average speed:  1452.296 YPM         ToWin:  01:06:32
+    12 races.            Total distance: 2024.244 Miles  Total time:  40:53:08
+    - 1454   IF 20 SCH   08/22/2020 CORTLAND NY A      104.914 MI  1374.219 YPM
+    - 1460   IF 20 SCH   08/22/2020 CORTLAND NY B      104.914 MI  1380.039 YPM
+    - 1474   IF 20 SCH   08/30/2020 ITHACA A           123.200 MI  1430.600 YPM
+    - 1470   IF 20 SCH   08/30/2020 ITHACA B           123.200 MI  1574.093 YPM
+    - 1474   IF 20 SCH   09/05/2020 WATKINS GLENN A    146.363 MI  1585.058 YPM
+    - 1465   IF 20 SCH   09/05/2020 WATKINS GLENN B    146.363 MI  1586.848 YPM
+    - 1492   F  20 SCH   09/12/2020 PENN YANN          147.495 MI  1163.387 YPM
+    - 1460   F  20 SCH   09/19/2020 DANSVILLE          181.658 MI  1302.166 YPM
+    - 1458   F  20 SCH   09/26/2020 ARCADE             217.974 MI  1274.956 YPM
+    - 1465   F  20 SCH   10/03/2020 SPRINGVILLE        231.866 MI  1582.335 YPM
+    - 1487   IF 20 SCH   10/10/2020 WESTFIELD          278.864 MI  1635.895 YPM
+    - 1478   F  20 SCH   10/17/2020 ARCADE 10.17.20    217.434 MI  1572.792 YPM
+ 
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 2
+
+ 5. RONS LOFT            Average speed:  1412.402 YPM         ToWin:  02:11:24
+    12 races.            Total distance: 1958.201 Miles  Total time:  40:40:07
+    -  551   IF 20 SCH   08/22/2020 CORTLAND NY A       99.324 MI  1388.614 YPM
+    -  364   IF 20 SCH   08/22/2020 CORTLAND NY B       99.324 MI  1469.426 YPM
+    -  579   IF 20 SCH   08/30/2020 ITHACA A           116.445 MI  1313.105 YPM
+    -   22   IF 20 SCH   08/30/2020 ITHACA B           116.445 MI  1736.117 YPM
+    -  232   IF 20 SCH   09/05/2020 WATKINS GLENN A    139.363 MI  1537.233 YPM
+    -  421   IF 20 SCH   09/05/2020 WATKINS GLENN B    139.363 MI  1592.303 YPM
+    -  226   IF 20 SCH   09/12/2020 PENN YANN          143.199 MI  1140.195 YPM
+    -  226   IF 20 SCH   09/19/2020 DANSVILLE          177.000 MI  1296.163 YPM
+    -  247   IF 20 SCH   09/26/2020 ARCADE             213.508 MI  1279.372 YPM
+    -  119   IF 20 SCH   10/03/2020 SPRINGVILLE        227.345 MI  1398.316 YPM
+    -  862   AU 20 UTK   10/10/2020 WESTFIELD          273.981 MI  1483.620 YPM
+    -  546   IF 20 SCH   10/17/2020 ARCADE 10.17.20    212.904 MI  1553.027 YPM
+ 
+ 6. Button Hill Loft     Average speed:  1351.998 YPM         ToWin:  03:36:03
+    12 races.            Total distance: 1759.765 Miles  Total time:  38:10:49
+    - 1868   IF 20 SCH   08/22/2020 CORTLAND NY A       82.708 MI  1292.258 YPM
+    - 1087   IF 20 SCH   08/22/2020 CORTLAND NY B       82.708 MI  1441.322 YPM
+    - 1082   IF 20 SCH   08/30/2020 ITHACA A           100.778 MI  1260.670 YPM
+    - 1828   IF 20 SCH   08/30/2020 ITHACA B           100.778 MI  1934.522 YPM
+    - 1826   IF 20 SCH   09/05/2020 WATKINS GLENN A    123.926 MI  1556.929 YPM
+    - 1868   IF 20 SCH   09/05/2020 WATKINS GLENN B    123.926 MI  1382.267 YPM
+    - 1094   IF 20 SCH   09/12/2020 PENN YANN          125.802 MI  1168.549 YPM
+    - 1097   IF 20 SCH   09/19/2020 DANSVILLE          159.874 MI   932.264 YPM
+    - 1862   IF 20 SCH   09/26/2020 ARCADE             196.294 MI  1234.518 YPM
+    - 1862   IF 20 SCH   10/03/2020 SPRINGVILLE        210.175 MI  1517.467 YPM
+    - 1099   IF 20 SCH   10/10/2020 WESTFIELD          257.065 MI  1511.348 YPM
+    - 1919   IF 20 SCH   10/17/2020 ARCADE 10.17.20    195.729 MI  1480.717 YPM
+ 
+ -- Kazik                Average speed:  1451.083 YPM
+    11 races.            Total distance: 1951.425 Miles  Total time:  39:26:52
+    -  979   IF 20 SCH   08/22/2020 CORTLAND NY A      109.540 MI  1442.505 YPM
+    - 1525   IF 20 SCH   08/22/2020 CORTLAND NY B      109.540 MI  1368.119 YPM
+    - 10128  AU 20 JEDDS 08/30/2020 ITHACA A           127.862 MI  1461.750 YPM
+    - 1537   IF 20 SCH   09/05/2020 WATKINS GLENN A    151.027 MI  1497.784 YPM
+    - 1573   IF 20 SCH   09/05/2020 WATKINS GLENN B    151.027 MI  1585.644 YPM
+    -  977   IF 20 SCH   09/12/2020 PENN YANN          152.021 MI  1257.906 YPM
+    -  626   IF 20 SCH   09/19/2020 DANSVILLE          186.195 MI  1287.092 YPM
+    -  977   IF 20 SCH   09/26/2020 ARCADE             222.487 MI  1236.984 YPM
+    - 1567   IF 20 SCH   10/03/2020 SPRINGVILLE        236.380 MI  1581.557 YPM
+    - 1570   IF 20 SCH   10/10/2020 WESTFIELD          283.395 MI  1655.121 YPM
+    -  451   IF 20 SCH   10/17/2020 ARCADE 10.17.20    221.952 MI  1594.597 YPM
+ 
+ -- Larrys Loft          Average speed:  1432.943 YPM
+     9 races.            Total distance: 1763.062 Miles  Total time:  36:05:28
+    -   20   IF 20 SCH   08/22/2020 CORTLAND NY A      157.393 MI  1401.053 YPM
+    - 6508   IF 20 CLAS  08/22/2020 CORTLAND NY B      157.393 MI  1446.283 YPM
+    -   20   IF 20 SCH   08/30/2020 ITHACA A           173.745 MI  1599.331 YPM
+    - 1835   IF 20 SCH   08/30/2020 ITHACA B           173.745 MI  1780.621 YPM
+    -  394   IF 20 SCH   09/05/2020 WATKINS GLENN A    196.277 MI  1554.556 YPM
+    - 10300  IF 20 S     09/05/2020 WATKINS GLENN B    196.277 MI  1603.505 YPM
+    -  357   IF 20 SCH   09/12/2020 PENN YANN          201.527 MI  1218.999 YPM
+    - 10284  IF 20 S     09/19/2020 DANSVILLE          235.099 MI  1340.591 YPM
+    - 10299  IF 20 S     09/26/2020 ARCADE             271.605 MI  1271.285 YPM
+ 
+ -- ERGLIS               Average speed:  1321.550 YPM
+     9 races.            Total distance: 1484.746 Miles  Total time:  32:57:20
+    -  312   IF 20 SCH   08/22/2020 CORTLAND NY A      125.934 MI  1396.714 YPM
+    -  202   IF 20 SCH   08/22/2020 CORTLAND NY B      125.934 MI  1423.091 YPM
+    -  219   IF 20 SCH   08/30/2020 ITHACA A           143.658 MI  1443.609 YPM
+    -  206   IF 20 SCH   08/30/2020 ITHACA B           143.658 MI  1658.209 YPM
+    -  219   IF 20 SCH   09/05/2020 WATKINS GLENN A    166.723 MI  1447.122 YPM
+    -  199   IF 20 PJM   09/05/2020 WATKINS GLENN B    166.723 MI  1563.403 YPM
+    -  201   IF 20 SCH   09/12/2020 PENN YANN          169.187 MI  1105.292 YPM
+    -  204   IF 20 EMPR  09/19/2020 DANSVILLE          203.249 MI  1219.722 YPM
+                        AVERAGE SPEED REPORT (WinSpeed - 2)            page 3
+
+    -  219   IF 20 SCH   09/26/2020 ARCADE             239.678 MI  1103.870 YPM
+ 
+ -- LaDuke & Son         Average speed:  1409.712 YPM
+     8 races.            Total distance: 1566.652 Miles  Total time:  32:35:56
+    -  968   IF 20 SCH   08/22/2020 CORTLAND NY B      129.089 MI  1274.738 YPM
+    -  755   IF 20 SCH   08/30/2020 ITHACA B           145.893 MI  1785.676 YPM
+    -  744   IF 20 NCC   09/05/2020 WATKINS GLENN B    168.657 MI  1560.830 YPM
+    - 1056   IF 20 SCH   09/12/2020 PENN YANN          173.065 MI  1273.601 YPM
+    - 34489  AU 20 AA    09/19/2020 DANSVILLE          206.800 MI  1194.025 YPM
+    -  755   IF 20 SCH   09/26/2020 ARCADE             243.313 MI  1290.243 YPM
+    - 1056   IF 20 SCH   10/03/2020 SPRINGVILLE        257.135 MI  1545.005 YPM
+    - 1056   IF 20 SCH   10/17/2020 ARCADE 10.17.20    242.700 MI  1553.663 YPM
+ 
+ -- DEAN LOFT            Average speed:  1384.703 YPM
+     8 races.            Total distance: 1493.735 Miles  Total time:  31:38:35
+    - 2162   IF 20 CMC   08/22/2020 CORTLAND NY A      157.379 MI  1333.162 YPM
+    - 10267  IF 20 S     08/22/2020 CORTLAND NY B      157.379 MI  1378.843 YPM
+    -    1   IF 20 CMC   08/30/2020 ITHACA A           174.280 MI  1511.127 YPM
+    -   39   IF 20 SCH   08/30/2020 ITHACA B           174.280 MI  1702.499 YPM
+    - 2164   IF 20 CMC   09/05/2020 WATKINS GLENN A    197.051 MI  1448.361 YPM
+    - 2171   IF 20 CMC   09/05/2020 WATKINS GLENN B    197.051 MI  1483.256 YPM
+    - 2155   IF 20 CMC   09/12/2020 PENN YANN          201.249 MI  1126.527 YPM
+    - 2171   IF 20 CMC   09/19/2020 DANSVILLE          235.066 MI  1296.507 YPM
+ 
+ -- Schillinger loft     Average speed:  1427.074 YPM
+     7 races.            Total distance: 1047.341 Miles  Total time:  21:31:41
+    -    3   IF 20 EMP   08/22/2020 CORTLAND NY A      127.939 MI  1287.851 YPM
+    -   22   IF 20 EMP   08/22/2020 CORTLAND NY B      127.939 MI  1302.653 YPM
+    -   19   IF 20 EMP   08/30/2020 ITHACA A           143.663 MI  1518.924 YPM
+    -    1   IF 20 EMP   08/30/2020 ITHACA B           143.663 MI  1844.459 YPM
+    -   38   IF 20 EMP   09/05/2020 WATKINS GLENN A    165.951 MI  1606.445 YPM
+    -   36   IF 20 EMP   09/05/2020 WATKINS GLENN B    165.951 MI  1527.713 YPM
+    -   44   IF 20 EMP   09/12/2020 PENN YANN          172.235 MI  1133.502 YPM
+ 
+ -- MANGE MOOSE          Average speed:  1343.032 YPM
+     5 races.            Total distance: 1044.938 Miles  Total time:  22:49:21
+    - 1783   IF 20 SCH   09/12/2020 PENN YANN          157.195 MI  1123.323 YPM
+    -  417   IF 20 SCH   09/19/2020 DANSVILLE          191.332 MI  1255.364 YPM
+    - 1947   IF 20 SCH   09/26/2020 ARCADE             227.690 MI  1209.599 YPM
+    -  797   IF 20 SCH   10/03/2020 SPRINGVILLE        241.579 MI  1577.662 YPM
+    -    5   IF 20 SCH   10/17/2020 ARCADE 10.17.20    227.141 MI  1573.720 YPM
+ 
+ -- S&J Mulinio          Average speed:  1096.648 YPM
+     4 races.            Total distance:  797.065 Miles  Total time:  21:19:12
+    -  431   IF 20 EMP   09/05/2020 WATKINS GLENN A    170.827 MI  1531.981 YPM
+    -  204   IF 20 SCH   09/12/2020 PENN YANN          173.936 MI  1130.468 YPM
+    - 27567  IF 20 SCHL  09/19/2020 DANSVILLE          207.915 MI  1247.261 YPM
+    -  438   IF 20 EMP   09/26/2020 ARCADE             244.387 MI   829.123 YPM
+ 
+ -- Creekside loft       Average speed:  1258.237 YPM
+     3 races.            Total distance:  514.102 Miles  Total time:  11:59:07
+    -  255   IF 20 SCH   08/30/2020 ITHACA A           131.936 MI  1198.389 YPM
+    -  713   IF 20 SCH   09/05/2020 WATKINS GLENN A    155.082 MI  1290.617 YPM
+    -  713   F  20 SCH   09/26/2020 ARCADE             227.084 MI  1273.367 YPM
+ 
+ -- Dessingue            Average speed:  1093.354 YPM
+     2 races.            Total distance:  385.055 Miles  Total time:  10:19:50
+    - 1109   IF 20 SCH   09/12/2020 PENN YANN          175.513 MI  1032.872 YPM
+    -   67   IF 20 SCH   09/19/2020 DANSVILLE          209.542 MI  1149.747 YPM
