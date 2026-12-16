@@ -3,7 +3,7 @@ export default function MembersPage() {
     { role: "President", name: "Nick Verdicchio", loft: "Button Hill Loft", phone: "518-365-2591" },
     { role: "Secretary", name: "Shokri Enbawe", loft: "Sho-Time Loft", phone: "518-478-5968" },
     { role: "Vice President/Liberator", name: "Jason Dessingue", loft: null, phone: "518-858-3606" },
-    { role: "Treasurer", name: "Ron Fortes", loft: null, phone: "518-253-0924" },
+    { role: "Treasurer", name: "Vacant", loft: null, phone: null },
   ];
 
   const members = [
