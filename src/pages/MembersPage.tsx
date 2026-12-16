@@ -1,24 +1,20 @@
 export default function MembersPage() {
   const officers = [
     { role: "President", name: "Nick Verdicchio", loft: "Button Hill Loft", phone: "518-365-2591" },
-    { role: "Secretary", name: "Ron Warbach", loft: null, phone: "518-530-2859" },
+    { role: "Secretary", name: "Shokri Enbawe", loft: "Sho-Time Loft", phone: "518-478-5968" },
     { role: "Vice President/Liberator", name: "Jason Dessingue", loft: null, phone: "518-858-3606" },
     { role: "Treasurer", name: "Ron Fortes", loft: null, phone: "518-253-0924" },
   ];
 
   const members = [
-    { name: "Mike Derkhowski", loft: "Mangy Moose Loft", phone: "518-399-3910" },
-    { name: "Shokri Enbawe", loft: "Sho-Time Loft", phone: "518-478-5968" },
-    { name: "Tal Erglis", loft: "Erglis Loft", phone: "518-371-7949" },
+    { name: "Ron Warbach", loft: null, phone: "518-530-2859" },
     { name: "Frank Oringer", loft: null, phone: "845-821-3067" },
     { name: "Mark Bajor", loft: null, phone: "646-522-5019" },
     { name: "Tom LaDuke", loft: null, phone: "518-496-7425" },
     { name: "Bernie Gutowski", loft: "Hardluck Loft", phone: "518-842-7844" },
     { name: "Walter Sidga", loft: "Ewa Loft", phone: "518-391-8537" },
     { name: "Steve Mulino", loft: "S & J Mulino", phone: "518-235-1298" },
-    { name: "Tom Molle", loft: "3 Cousins Loft", phone: "518-827-5121" },
     { name: "Chester Skalski", loft: "Chester Love Loft", phone: "518-842-0637" },
-    { name: "Casmir Chrzanowski", loft: null, phone: "518-842-9891" },
   ];
 
   return (
