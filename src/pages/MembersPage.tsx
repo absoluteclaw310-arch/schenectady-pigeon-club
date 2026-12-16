@@ -12,9 +12,14 @@ export default function MembersPage() {
     { name: "Mark Bajor", loft: null, phone: "646-522-5019" },
     { name: "Tom LaDuke", loft: null, phone: "518-496-7425" },
     { name: "Bernie Gutowski", loft: "Hardluck Loft", phone: "518-842-7844" },
+    { name: "Lori Gutowski", loft: "Hardluck Loft", phone: null },
     { name: "Walter Sidga", loft: "Ewa Loft", phone: "518-391-8537" },
     { name: "Steve Mulino", loft: "S & J Mulino", phone: "518-235-1298" },
     { name: "Chester Skalski", loft: "Chester Love Loft", phone: "518-842-0637" },
+    { name: "Nabi Syed", loft: "Kinetic Lofts", phone: "518-330-4233" },
+    { name: "Sarah Muscato", loft: "Wings Of Peace", phone: "518-776-0771" },
+    { name: "Ed and Son", loft: null, phone: null },
+    { name: "Max Karker", loft: "The Max", phone: null },
   ];
 
   return (
