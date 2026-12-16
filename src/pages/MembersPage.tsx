@@ -20,6 +20,7 @@ export default function MembersPage() {
     { name: "Sarah Muscato", loft: "Wings Of Peace", phone: "518-776-0771" },
     { name: "Ed and Son", loft: null, phone: null },
     { name: "Max Karker", loft: "The Max", phone: null },
+    { name: "Sammy", loft: "Fancy Birds", phone: null },
   ];
 
   return (
